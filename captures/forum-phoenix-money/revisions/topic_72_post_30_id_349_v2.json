@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-17T12:35:57.295Z",
+  "post_id": 349,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": 3,
+  "last_revision": 3,
+  "current_version": 2,
+  "version_count": 3,
+  "username": "leninluna",
+  "display_username": "leninluna",
+  "acting_user_name": "leninluna",
+  "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p><del>Yes</del><del>,</del><del> </del><del>the </del><del>auditor</del><del>\u2019</del><del>s </del><del>report </del><del>will </del><del>already </del><del>lay </del><del>everything </del><del>bare</del><del>;</del><del> </del><del>who </del><del>is </del><del>right </del><del>and </del><del>who </del><del>is </del><del>wrong </del><del>will </del><del>all </del><del>come </del><del>to </del><del>light </del><del>new </del><del>things </del><del>should </del><del>have </del><del>been </del><del>cooking </del><del>for </del><del>Terra </del><ins>(</ins><ins>post </ins><ins>deleted </ins>by <del>this </del><del>time</del><del>.</del><ins>author</ins><ins>)</ins></p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p><del>Yes</del><del>,</del><del> </del><del>the </del><del>auditor</del><del>\u2019</del><del>s </del><del>report </del><del>will </del><del>already </del><del>lay </del><del>everything </del><del>bare</del><del>;</del><del> </del><del>who </del><del>is </del><del>right </del><del>and </del><del>who </del><del>is </del><del>wrong </del><del>will </del><del>all </del><del>come </del><del>to </del><del>light </del><del>new </del><del>things </del><del>should </del><del>have </del><del>been </del><del>cooking </del><del>for </del><del>Terra </del>by <del>this </del><del>time</del><del>.</del></p></div><div class=\"revision-content --current\"><p><ins>(</ins><ins>post </ins><ins>deleted </ins>by <ins>author</ins><ins>)</ins></p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\"><del>Yes, the auditor&#39;s report will already lay everything bare; who is right and who is wrong will all come to light new things should have been cooking for Terra </del>by <del>this time.</del></td><td class=\"--current\"><ins>(post deleted </ins>by <ins>author)</ins></td></tr></table>"
+  },
+  "can_edit": false
+}

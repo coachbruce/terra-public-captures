@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-27T03:14:19.726Z",
+  "post_id": 382,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": null,
+  "last_revision": 2,
+  "current_version": 2,
+  "version_count": 2,
+  "username": "usaf",
+  "display_username": "Usaf",
+  "acting_user_name": "Terra1sg09zu2xxp4sp0pg9qsfugjy4y060wvc7630ys",
+  "avatar_template": "/user_avatar/forum.phoenix.money/usaf/{size}/136_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>This is definitely needed, Id go one step further and raise both regular and expedited proposals to 50k to deter unnecessary <ins>or </ins><ins>malicious </ins><ins>proposals</ins><del>props</del><del>.</del></p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>This is definitely needed, Id go one step further and raise both regular and expedited proposals to 50k to deter unnecessary <del>props</del><del>.</del></p></div><div class=\"revision-content --current\"><p>This is definitely needed, Id go one step further and raise both regular and expedited proposals to 50k to deter unnecessary <ins>or </ins><ins>malicious </ins><ins>proposals</ins></p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">This is definitely needed, Id go one step further and raise both regular and expedited proposals to 50k to deter unnecessary <del>props.</del></td><td class=\"--current\">This is definitely needed, Id go one step further and raise both regular and expedited proposals to 50k to deter unnecessary <ins>or malicious proposals</ins></td></tr></table>"
+  },
+  "can_edit": false
+}

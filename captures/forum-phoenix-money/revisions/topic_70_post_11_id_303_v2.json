@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-11-06T23:49:30.491Z",
+  "post_id": 303,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": null,
+  "last_revision": 2,
+  "current_version": 2,
+  "version_count": 2,
+  "username": "maxp",
+  "display_username": "MaxP",
+  "acting_user_name": "Cordt",
+  "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+  "edit_reason": "Improve clarity, structure",
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>Sorry but can you explain to me how it would be possible to \u201chijack the [foundation+treasury]\u201d with 2 out of the 3 of 5?<br>\nThe likelihood of this happening is less than 2 of the existing 4 hijacking the whole thing if it were downgraded to a 2 of 3.</p><p>As for the veto, any legal structure the foundation operates insid of does not dictate what chain governance can or cannot do.<br>\nIf it truly is the case that the foundation is its own sovereign entity with the ultimate control over the network, which is not beholden to any other party(ies), you are opening yourself up to what I know for a fact is a legal nightmare.</p><p>Decentralization is one of the pillars of this type of platform and one of the major reasons they are not held to the same level of scrutiny as traditional financial institutions or service providers. This is actually the main reason virtually every major L1 network is or eventually makes the split into 2 separate teams; usually something like \u201clabs\u201d and \u201cfoundation\u201d (at least on paper, anyway).</p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>Sorry but can you explain to me how it would be possible to \u201chijack the [foundation+treasury]\u201d with 2 out of the 3 of 5?<br>\nThe likelihood of this happening is less than 2 of the existing 4 hijacking the whole thing if it were downgraded to a 2 of 3.</p><p>As for the veto, any legal structure the foundation operates insid of does not dictate what chain governance can or cannot do.<br>\nIf it truly is the case that the foundation is its own sovereign entity with the ultimate control over the network, which is not beholden to any other party(ies), you are opening yourself up to what I know for a fact is a legal nightmare.</p><p>Decentralization is one of the pillars of this type of platform and one of the major reasons they are not held to the same level of scrutiny as traditional financial institutions or service providers. This is actually the main reason virtually every major L1 network is or eventually makes the split into 2 separate teams; usually something like \u201clabs\u201d and \u201cfoundation\u201d (at least on paper, anyway).</p></div><div class=\"revision-content --current\"><p>Sorry but can you explain to me how it would be possible to \u201chijack the [foundation+treasury]\u201d with 2 out of the 3 of 5?<br>\nThe likelihood of this happening is less than 2 of the existing 4 hijacking the whole thing if it were downgraded to a 2 of 3.</p><p>As for the veto, any legal structure the foundation operates insid of does not dictate what chain governance can or cannot do.<br>\nIf it truly is the case that the foundation is its own sovereign entity with the ultimate control over the network, which is not beholden to any other party(ies), you are opening yourself up to what I know for a fact is a legal nightmare.</p><p>Decentralization is one of the pillars of this type of platform and one of the major reasons they are not held to the same level of scrutiny as traditional financial institutions or service providers. This is actually the main reason virtually every major L1 network is or eventually makes the split into 2 separate teams; usually something like \u201clabs\u201d and \u201cfoundation\u201d (at least on paper, anyway).</p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">Sorry but can you explain to me how it would be possible to &quot;hijack the [foundation+treasury]&quot; with 2 out of the 3 of 5?\nThe likelihood of this happening is less than 2 of the existing 4 hijacking the whole thing if it were downgraded to a 2 of 3.\n\nAs for the veto, any legal structure the foundation operates insid of does not dictate what chain governance can or cannot do.\nIf it truly is the case that the foundation is its own sovereign entity with the ultimate control over the network, which is not beholden to any other party(ies), you are opening yourself up to what I know for a fact is a legal nightmare.\n\nDecentralization is one of the pillars of this type of platform and one of the major reasons they are not held to the same level of scrutiny as traditional financial institutions or service providers. This is actually the main reason virtually every major L1 network is or eventually makes the split into 2 separate teams; usually something like &quot;labs&quot; and &quot;foundation&quot; (at least on paper, anyway).</td><td class=\"--current\">Sorry but can you explain to me how it would be possible to &quot;hijack the [foundation+treasury]&quot; with 2 out of the 3 of 5?\nThe likelihood of this happening is less than 2 of the existing 4 hijacking the whole thing if it were downgraded to a 2 of 3.\n\nAs for the veto, any legal structure the foundation operates insid of does not dictate what chain governance can or cannot do.\nIf it truly is the case that the foundation is its own sovereign entity with the ultimate control over the network, which is not beholden to any other party(ies), you are opening yourself up to what I know for a fact is a legal nightmare.\n\nDecentralization is one of the pillars of this type of platform and one of the major reasons they are not held to the same level of scrutiny as traditional financial institutions or service providers. This is actually the main reason virtually every major L1 network is or eventually makes the split into 2 separate teams; usually something like &quot;labs&quot; and &quot;foundation&quot; (at least on paper, anyway).</td></tr></table>"
+  },
+  "reply_to_post_number_changes": {
+    "previous": {
+      "post_number": 5,
+      "username": "leninluna",
+      "display_username": "leninluna",
+      "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png"
+    },
+    "current": null
+  },
+  "can_edit": false
+}

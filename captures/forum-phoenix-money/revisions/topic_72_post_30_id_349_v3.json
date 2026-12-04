@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-17T12:35:59.794Z",
+  "post_id": 349,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": 2,
+  "current_revision": 3,
+  "next_revision": null,
+  "last_revision": 3,
+  "current_version": 3,
+  "version_count": 3,
+  "username": "leninluna",
+  "display_username": "leninluna",
+  "acting_user_name": "leninluna",
+  "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p><ins>Yes</ins><ins>,</ins><ins> </ins><ins>the </ins><ins>auditor</ins><ins>\u2019</ins><ins>s </ins><ins>report </ins><ins>will </ins><ins>already </ins><ins>lay </ins><ins>everything </ins><ins>bare</ins><ins>;</ins><ins> </ins><ins>who </ins><ins>is </ins><ins>right </ins><ins>and </ins><ins>who </ins><ins>is </ins><ins>wrong </ins><ins>will </ins><ins>.</ins><ins> </ins><ins>By </ins><ins>the </ins><ins>way</ins><ins>,</ins><ins> </ins><ins>I </ins><ins>really </ins><ins>think </ins><ins>that </ins><ins>validators </ins><ins>don</ins><ins>\u2019</ins><ins>t </ins><ins>care </ins><ins>much </ins><ins>about </ins><ins>the </ins><ins>community</ins><ins>.</ins><del>(</del><del>post </del><del>deleted </del><del>by </del><del>author</del><del>)</del></p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p><del>(</del><del>post </del><del>deleted </del><del>by </del><del>author</del><del>)</del></p></div><div class=\"revision-content --current\"><p><ins>Yes</ins><ins>,</ins><ins> </ins><ins>the </ins><ins>auditor</ins><ins>\u2019</ins><ins>s </ins><ins>report </ins><ins>will </ins><ins>already </ins><ins>lay </ins><ins>everything </ins><ins>bare</ins><ins>;</ins><ins> </ins><ins>who </ins><ins>is </ins><ins>right </ins><ins>and </ins><ins>who </ins><ins>is </ins><ins>wrong </ins><ins>will </ins><ins>.</ins><ins> </ins><ins>By </ins><ins>the </ins><ins>way</ins><ins>,</ins><ins> </ins><ins>I </ins><ins>really </ins><ins>think </ins><ins>that </ins><ins>validators </ins><ins>don</ins><ins>\u2019</ins><ins>t </ins><ins>care </ins><ins>much </ins><ins>about </ins><ins>the </ins><ins>community</ins><ins>.</ins></p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\"><del>(post deleted by author)</del></td><td class=\"--current\"><ins>Yes, the auditor&#39;s report will already lay everything bare; who is right and who is wrong will . By the way, I really think that validators don&#39;t care much about the community.</ins></td></tr></table>"
+  },
+  "can_edit": false
+}

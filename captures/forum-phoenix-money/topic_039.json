@@ -1,0 +1,535 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 124,
+        "name": null,
+        "username": "rose",
+        "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+        "created_at": "2026-08-16T04:43:28.736Z",
+        "cooked": "<h1><a name=\"p-124-welcome-to-the-validator-directory-1\" class=\"anchor\" href=\"#p-124-welcome-to-the-validator-directory-1\" aria-label=\"Heading link\"></a><strong>Welcome to the Validator Directory!</strong></h1>\n<p>This space is dedicated to helping our community get to know the active validators securing the Terra network. Whether you\u2019re an established node operator or a newly active validator, you can create a thread here to share your team\u2019s contributions, technical efforts, and vision for Terra.</p>\n<p>To keep things consistent and easy for delegators to browse, we suggest roughly following this format:</p>\n<p><strong>[Validator Name] \u2013 Validator Profile</strong></p>\n<p><strong>Essential Links</strong></p>\n<ul>\n<li>\n<p><strong>Moniker / Validator Name:</strong></p>\n</li>\n<li>\n<p><strong>Website:</strong></p>\n</li>\n<li>\n<p><strong>Socials &amp; Channels:</strong> (X / Twitter, Telegram, Discord, Tiktok etc.)</p>\n</li>\n<li>\n<p><strong>Operator Address (<code>terravaloper...</code>):</strong></p>\n</li>\n</ul>\n<p><strong>About Us</strong> Provide a brief introduction to your team. You could share a little about your infrastructure setup, your experience operating validator nodes, and anything notable about your commission or approach to governance.</p>\n<p><strong>Ecosystem Contributions</strong> Share your projects, tools, content or other contributions that community members may find useful.</p>\n<p>Feel free to format your post to showcase your branding and link out to your team\u2019s projects. Thank you for securing and building on Terra!</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 1,
+        "updated_at": "2026-08-29T07:37:28.642Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 5,
+        "readers_count": 4,
+        "score": 31.0,
+        "yours": false,
+        "topic_id": 39,
+        "topic_slug": "about-the-validator-profiles-category",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 2
+          }
+        ],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 7,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/about-the-validator-profiles-category/39/1",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          },
+          {
+            "id": "clap",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 2,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      }
+    ],
+    "stream": [
+      124
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      109
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "[BoyGau] - Validator Profile",
+      "id": 41,
+      "title": "[BoyGau] - Validator Profile",
+      "slug": "boygau-validator-profile",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-08-31T04:05:55.251Z",
+      "last_posted_at": "2026-08-31T04:05:55.314Z",
+      "bumped": true,
+      "bumped_at": "2026-08-31T04:05:55.314Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Moniker / Validator Name: BoyGau \n\n\nWebsite: https://boygau.top \n \n\n\nX / Twitter: https://x.com/boygau[cite: 2] \n\n\nTelegram: @BoyGau[cite: 2] \n\n\nDiscord: BoyGau[cite: 2] \n\n\nOperator Address (Terra Mainnet): terravalope&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 44,
+      "category_id": 8,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 73,
+            "username": "BoyGau",
+            "name": "Terra1ahuu2ag403lkg24avx46su56s2htfaug9j9kp6",
+            "avatar_template": "/user_avatar/forum.phoenix.money/boygau/{size}/69_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "[Node39] - Validator Profile",
+      "id": 40,
+      "title": "[Node39] - Validator Profile",
+      "slug": "node39-validator-profile",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-08-30T10:17:23.512Z",
+      "last_posted_at": "2026-08-30T10:17:23.576Z",
+      "bumped": true,
+      "bumped_at": "2026-08-30T10:17:23.576Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Essential Links\n\nMoniker / Validator Name: Node39\nWebsite: https://node39.top\nX / Twitter: https://x.com/Node39\\_\nTelegram / Discord: @node39\nGitHub: Node39TOP (Node39) \u00b7 GitHub\nOperator Address: terravalcons1un76vlmutqc&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 70,
+      "category_id": 8,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 71,
+            "username": "node39",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/node39/{size}/62_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Increase Terra&rsquo;s expedited governance deposit to 50,000 LUNA",
+      "id": 71,
+      "title": "Increase Terra's expedited governance deposit to 50,000 LUNA",
+      "slug": "increase-terras-expedited-governance-deposit-to-50-000-luna",
+      "posts_count": 12,
+      "reply_count": 3,
+      "highest_post_number": 12,
+      "image_url": null,
+      "created_at": "2026-11-08T08:02:49.362Z",
+      "last_posted_at": "2026-11-28T22:24:03.504Z",
+      "bumped": true,
+      "bumped_at": "2026-11-28T22:24:03.504Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Increase Terra\u2019s expedited governance deposit to 50,000 LUNA\nCosmos Rescue proposes raising Terra\u2019s expedited governance deposit from 50 LUNA to 50,000 LUNA to deter spam and potentially malicious proposals from entering&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 5,
+      "views": 171,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 33,
+            "username": "cosmosrescue",
+            "name": "Terra1zr5a4asqa7l0994lypjrf8zrzafdxtv6ev9v9l",
+            "avatar_template": "/user_avatar/forum.phoenix.money/cosmosrescue/{size}/132_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 15,
+            "username": "cryptobull",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/c/e36b37/{size}.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 7,
+            "username": "rose",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Update: Terra Station Desktop Ill Bloom Compromise \u2014 Recovery Process",
+      "id": 60,
+      "title": "Update: Terra Station Desktop Ill Bloom Compromise \u2014 Recovery Process",
+      "slug": "update-terra-station-desktop-ill-bloom-compromise-recovery-process",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-10-24T07:29:49.253Z",
+      "last_posted_at": "2026-10-24T07:29:49.280Z",
+      "bumped": true,
+      "bumped_at": "2026-10-24T07:29:49.280Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Background\nFollowing the emergency v2.22.0 upgrade, which restricted transactions from identified compromised and attacker-associated wallets, Phoenix Foundation (PF) has continued investigating the incident and working &hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 178,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "[Discussion] Phoenix Foundation: remove 0xPhilipp and establish final on-chain governance authority",
+      "id": 72,
+      "title": "[Discussion] Phoenix Foundation: remove 0xPhilipp and establish final on-chain governance authority",
+      "slug": "discussion-phoenix-foundation-remove-0xphilipp-and-establish-final-on-chain-governance-authority",
+      "posts_count": 40,
+      "reply_count": 16,
+      "highest_post_number": 40,
+      "image_url": null,
+      "created_at": "2026-11-14T01:58:02.444Z",
+      "last_posted_at": "2026-11-22T05:27:18.690Z",
+      "bumped": true,
+      "bumped_at": "2026-11-22T05:27:18.690Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "TL;DR: Remove 0xPhilipp from the Foundation Board and Stewardship Multisig. Allow 2-of-3 operation while on-chain elections fill the seats, then require 3-of-4 and 3-of-5. Amend the bylaws so directors must implement pas&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 97,
+      "views": 573,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 2,
+            "username": "Rebel_Defi",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rebel_defi/{size}/9_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 61,
+            "username": "HighStakes",
+            "name": "Thomas",
+            "avatar_template": "/user_avatar/forum.phoenix.money/highstakes/{size}/46_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 88,
+            "username": "JustATerraUser",
+            "name": "JustATerraUser",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/j/f0a364/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 74,
+            "username": "QuietWillow11",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/q/258eb7/{size}.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "About the Validator Profiles category",
+  "id": 39,
+  "title": "About the Validator Profiles category",
+  "posts_count": 1,
+  "created_at": "2026-08-16T04:43:28.723Z",
+  "views": 70,
+  "reply_count": 0,
+  "like_count": 2,
+  "last_posted_at": "2026-08-16T04:43:28.736Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "about-the-validator-profiles-category",
+  "category_id": 8,
+  "word_count": 165,
+  "deleted_at": null,
+  "user_id": 7,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": "2026-08-16T04:43:28.698Z",
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_39",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": true,
+  "current_post_number": 1,
+  "highest_post_number": 1,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 1,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 7,
+        "username": "rose",
+        "name": null,
+        "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "admin": true,
+        "moderator": true,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 7,
+      "username": "rose",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png"
+    },
+    "last_poster": {
+      "id": 7,
+      "username": "rose",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png"
+    }
+  },
+  "bookmarks": []
+}

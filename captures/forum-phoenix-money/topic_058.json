@@ -1,0 +1,470 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 245,
+        "name": null,
+        "username": "0xPhilipp",
+        "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+        "created_at": "2026-10-24T07:20:58.201Z",
+        "cooked": "<p>We propose restricting CosmWasm code uploads on Terra to <strong>governance-approved wallet addresses</strong>, replacing the current permissionless system.</p>\n<p>This reduces the attack surface from malicious contract code while allowing approved developers to continue deploying contracts without unnecessary delays.</p>\n<p>Our core development team has already tested the upload permission changes locally against the latest Terra mainnet version.</p>\n<h2><a name=\"p-245-initial-whitelist-1\" class=\"anchor\" href=\"#p-245-initial-whitelist-1\" aria-label=\"Heading link\"></a><strong>Initial Whitelist</strong></h2>\n<p>We propose whitelisting the identified upload addresses of established Terra protocols, including Astroport, ERIS, Backbone Labs, WhiteWhale, Solid, Openfields and other active builders.</p>\n<p>Existing contracts remain unaffected, and contract instantiation remains permissionless.</p>\n<h2><a name=\"p-245-kyc-for-authorized-uploaders-2\" class=\"anchor\" href=\"#p-245-kyc-for-authorized-uploaders-2\" aria-label=\"Heading link\"></a><strong>KYC for Authorized Uploaders</strong></h2>\n<p>We would also like community feedback on whether <strong>Phoenix Foundation (PF) should coordinate a KYC process through an independent third-party service provider</strong> for authorized uploaders, including future developers requesting access.</p>\n<p>Under this approach:</p>\n<ul>\n<li><strong>KYC would be conducted exclusively by a third-party service provider</strong>, not PF.</li>\n<li>PF would only coordinate verification and confirm publicly in the relevant governance forum discussion whether KYC requirements have been fulfilled, without accessing or disclosing personal information.</li>\n<li>Neither PF nor the KYC provider would evaluate or approve developers or projects.</li>\n<li><strong>Governance retains full authority</strong> over approving new uploaders and modifying or revoking whitelist permissions.</li>\n<li>KYC verification would never independently grant upload permissions.</li>\n</ul>\n<h2><a name=\"p-245-community-feedback-3\" class=\"anchor\" href=\"#p-245-community-feedback-3\" aria-label=\"Heading link\"></a><strong>Community Feedback</strong></h2>\n<p><strong>Should Terra require third-party KYC verification for all authorized code uploaders, with PF coordinating the process?</strong></p>\n<p>We welcome feedback on this additional security measure. The initial whitelist can proceed without delaying implementation while a formal KYC process is established.</p>\n<h2><a name=\"p-245-proposed-governance-implementation-4\" class=\"anchor\" href=\"#p-245-proposed-governance-implementation-4\" aria-label=\"Heading link\"></a><strong>Proposed Governance Implementation</strong></h2>\n<p>The governance proposal would introduce an <strong>initial whitelist of authorized CosmWasm code uploaders</strong>, based on established Terra protocols and their existing deployment addresses.</p>\n<h3><a name=\"p-245-proposed-whitelisted-wallets-5\" class=\"anchor\" href=\"#p-245-proposed-whitelisted-wallets-5\" aria-label=\"Heading link\"></a><strong>Proposed Whitelisted Wallets</strong></h3>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th>Protocol / Project</th>\n<th>Uploader</th>\n<th>Wallet Address</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Astroport</td>\n<td>Andr\u00e9</td>\n<td><code>terra137d4mxc78fcsw70mfha0l63x030q6gr6gtxxyw</code></td>\n</tr>\n<tr>\n<td>BackBone Labs</td>\n<td>Thomas</td>\n<td><code>terra136k9wsvxg5gqdljydzyluepk4h8ufnlu5p9sy6</code></td>\n</tr>\n<tr>\n<td>ERIS / Creda / Votion</td>\n<td>Philipp</td>\n<td><code>terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl</code></td>\n</tr>\n<tr>\n<td>Openfields / Atrium / Solidcapa</td>\n<td>Daniel</td>\n<td><code>terra1cqc26lnatzxvu0z5nd4yx8m4ecllkm7jlj6nna</code></td>\n</tr>\n<tr>\n<td>Boost DAO</td>\n<td>Boost Intern</td>\n<td><code>terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z</code></td>\n</tr>\n<tr>\n<td>AetherVerge / Voxxelkitties</td>\n<td>REgeX</td>\n<td><code>terra1m5e8x8m60s4545kfqfzfxfqq78dxmcdjeeq3zq</code></td>\n</tr>\n<tr>\n<td>Lion DAO</td>\n<td>Usaf</td>\n<td><code>terra18gvnge5wvrmfynu6kep96hel9p8xmqzljerxqr</code></td>\n</tr>\n</tbody>\n</table>\n</div><p>We have confirmed these addresses with their respective owners. However protocols should still re-verify the following governance message.</p>\n<h3><a name=\"p-245-proposed-governance-message-6\" class=\"anchor\" href=\"#p-245-proposed-governance-message-6\" aria-label=\"Heading link\"></a><strong>Proposed Governance Message</strong></h3>\n<pre><code class=\"lang-auto\">{\n  \"messages\": [\n    {\n      \"@type\": \"/cosmwasm.wasm.v1.MsgUpdateParams\",\n      \"authority\": \"terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n\",\n      \"params\": {\n        \"code_upload_access\": {\n          \"permission\": \"AnyOfAddresses\",\n          \"addresses\": [\n            \"terra137d4mxc78fcsw70mfha0l63x030q6gr6gtxxyw\",\n            \"terra136k9wsvxg5gqdljydzyluepk4h8ufnlu5p9sy6\",\n            \"terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl\",\n            \"terra1cqc26lnatzxvu0z5nd4yx8m4ecllkm7jlj6nna\",\n            \"terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z\",\n            \"terra1m5e8x8m60s4545kfqfzfxfqq78dxmcdjeeq3zq\",\n            \"terra18gvnge5wvrmfynu6kep96hel9p8xmqzljerxqr\"\n          ]\n        },\n        \"instantiate_default_permission\": \"Everybody\"\n      }\n    }\n  ],\n  \"metadata\": \"\",\n  \"deposit\": \"5000000000uluna\",\n  \"title\": \"Restrict CosmWasm Code Uploads to Governance and Whitelisted Addresses\",\n  \"summary\": \"This proposal strengthens Terra network security by restricting CosmWasm code uploads to an initial whitelist of approved developer addresses. The change reduces the attack surface associated with unrestricted contract uploads while allowing established protocols to continue development. Existing smart contracts remain unaffected, and contract instantiation remains permissionless. Future additions or removals of authorized uploaders require governance approval. A potential third-party KYC process for uploaders is subject to separate community discussion and is not introduced by this proposal.\",\n  \"expedited\": false\n}\n\n</code></pre>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 1,
+        "updated_at": "2026-10-24T07:20:58.201Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 88,
+        "reads": 11,
+        "readers_count": 10,
+        "score": 422.0,
+        "yours": false,
+        "topic_id": 58,
+        "topic_slug": "phoenix-foundation-permissioned-cosmwasm-uploads-on-terra",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 3,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58/1",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      }
+    ],
+    "stream": [
+      245
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      40
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "Discussion: Stabilising Core Liquidity and Reduce Churn and build POL on Terra",
+      "id": 22,
+      "title": "Discussion: Stabilising Core Liquidity and Reduce Churn and build POL on Terra",
+      "slug": "discussion-stabilising-core-liquidity-and-reduce-churn-and-build-pol-on-terra",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-01-24T01:19:05.964Z",
+      "last_posted_at": "2026-01-27T22:02:53.722Z",
+      "bumped": true,
+      "bumped_at": "2026-01-27T22:02:53.722Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "This proposal seeks to stabilise Core Liquidity and Reduce Churn and build POL. \nPart 1 \u2014 TL;DR (Summary) \nProposal: Identify and governance-control a formalised and acknowledged Strategic Pool Set on TLA (Eris Liquidity&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 135,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42,
+            "username": "Elster",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/e/dbc845/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Terra BD &amp; Growth Program: for discussion and to be read in conjunction with earlier proposal 24/1",
+      "id": 23,
+      "title": "Terra BD & Growth Program: for discussion and to be read in conjunction with earlier proposal 24/1",
+      "slug": "terra-bd-growth-program-for-discussion-and-to-be-read-in-conjunction-with-earlier-proposal-24-1",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-01-27T04:35:14.587Z",
+      "last_posted_at": "2026-01-27T04:35:14.711Z",
+      "bumped": true,
+      "bumped_at": "2026-01-27T04:35:14.711Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Terra BD &amp; Growth Program: for discussion. \nStrategic Pools + Competition Pools + Terra Pulse \nPart 1 \u2014 TL;DR \nThis is the business development companion to Proposal 1 (mechanics) posted on the forum by the same author. &hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 93,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42,
+            "username": "Elster",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/e/dbc845/{size}.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Astroport \u00d7 Eris Collaboration &amp; Development: for discussion. Should be read in conjunction with proposals submitted 24/1 and 27/1",
+      "id": 24,
+      "title": "Astroport \u00d7 Eris Collaboration & Development: for discussion. Should be read in conjunction with proposals submitted 24/1 and 27/1",
+      "slug": "astroport-x-eris-collaboration-development-for-discussion-should-be-read-in-conjunction-with-proposals-submitted-24-1-and-27-1",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-01-27T04:36:36.275Z",
+      "last_posted_at": "2026-01-27T04:36:36.405Z",
+      "bumped": true,
+      "bumped_at": "2026-01-27T04:36:36.405Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Astroport \u00d7 Eris Collaboration &amp; Development: for discussion. \nReduce duplication, increase liquidity, increase volume (options for debate) \nPart 1 \u2014 TL;DR \nThis is the \u201ccollaboration &amp; development\u201d pillar. It should be n&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 60,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42,
+            "username": "Elster",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/e/dbc845/{size}.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "[EXECUTED] Terra Chain Upgrade 2.19",
+      "id": 29,
+      "title": "[EXECUTED] Terra Chain Upgrade 2.19",
+      "slug": "executed-terra-chain-upgrade-2-19",
+      "posts_count": 2,
+      "reply_count": 0,
+      "highest_post_number": 2,
+      "image_url": null,
+      "created_at": "2026-03-05T02:43:32.671Z",
+      "last_posted_at": "2026-10-28T20:38:42.186Z",
+      "bumped": true,
+      "bumped_at": "2026-10-28T20:38:42.186Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "This chain upgrade patches CometBFT and the Cosmos SDK. \nChanges: Comparing release/v2.18...upgrade/v2.19 \u00b7 phoenix-directive/core \u00b7 GitHub \nOn-chain proposal: Mintscan \nEstimated Time (UTC): Mar 12th 2026, 15:57:15+00:0&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [
+        {
+          "id": 2,
+          "name": "software-upgrade",
+          "slug": "software-upgrade"
+        }
+      ],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 213,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 7,
+            "username": "rose",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 74,
+            "username": "QuietWillow11",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/q/258eb7/{size}.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Changes to Grants Mechanism and Alignment to Delivery: for discussion. Should be read in conjunction with proposals submitted 24/1 and 27/1",
+      "id": 25,
+      "title": "Changes to Grants Mechanism and Alignment to Delivery: for discussion. Should be read in conjunction with proposals submitted 24/1 and 27/1",
+      "slug": "changes-to-grants-mechanism-and-alignment-to-delivery-for-discussion-should-be-read-in-conjunction-with-proposals-submitted-24-1-and-27-1",
+      "posts_count": 3,
+      "reply_count": 0,
+      "highest_post_number": 3,
+      "image_url": null,
+      "created_at": "2026-01-27T04:38:07.368Z",
+      "last_posted_at": "2026-01-27T22:06:40.471Z",
+      "bumped": true,
+      "bumped_at": "2026-01-27T22:06:40.471Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Changes to Grants Mechanism and Alignment to Delivery: for discussion. \nThese changes align to Proposals 1,2 &amp; 3 submitted previously by the same author. \nThis proposal means that all grants with existing funding lines b&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 95,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 42,
+            "username": "Elster",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/e/dbc845/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "Phoenix Foundation: Permissioned CosmWasm Uploads on Terra",
+  "id": 58,
+  "title": "Phoenix Foundation: Permissioned CosmWasm Uploads on Terra",
+  "posts_count": 1,
+  "created_at": "2026-10-24T07:20:58.160Z",
+  "views": 139,
+  "reply_count": 0,
+  "like_count": 0,
+  "last_posted_at": "2026-10-24T07:20:58.201Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "phoenix-foundation-permissioned-cosmwasm-uploads-on-terra",
+  "category_id": 5,
+  "word_count": 446,
+  "deleted_at": null,
+  "user_id": 3,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_58",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 1,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 1,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 3,
+        "username": "0xPhilipp",
+        "name": null,
+        "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+        "post_count": 1,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "admin": true,
+        "moderator": true,
+        "trust_level": 2
+      }
+    ],
+    "created_by": {
+      "id": 3,
+      "username": "0xPhilipp",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png"
+    },
+    "last_poster": {
+      "id": 3,
+      "username": "0xPhilipp",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png"
+    }
+  },
+  "bookmarks": []
+}
