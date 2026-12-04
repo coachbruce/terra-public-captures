@@ -1,0 +1,822 @@
+{
+  "post_stream": {
+    "posts": [
+      {
+        "id": 333,
+        "name": null,
+        "username": "Vegas",
+        "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+        "created_at": "2026-11-16T16:23:00.345Z",
+        "cooked": "<p><strong>Preparing Terra for the Post-Quantum Era  Network Security and potential Wallet Migration</strong></p>\n<p>I believe it is time for Terra to start seriously discussing how we prepare the blockchain for the next generation of security threats, particularly those coming from advances in quantum computing.</p>\n<p>Technology is moving incredibly fast. AI is already accelerating research and development across many fields, and quantum computing continues to progress. While nobody knows exactly when quantum computers will become powerful enough to break today\u2019s cryptographic systems, the threat is real and preparations are already underway.</p>\n<p>The question is not whether Terra is currently under attack from quantum computers. The question is whether we will be ready when that technology becomes capable of threatening the cryptography our wallets and blockchain rely on.</p>\n<p><strong>What we cannot afford to do is wait until every other major blockchain has already prepared, or worse, until the threat becomes a reality, before we start looking at this.</strong></p>\n<p>If we want Terra to have a future, security should be one of our priorities.</p>\n<p><strong>The problem</strong></p>\n<p>Like most blockchains, Terra currently relies on traditional cryptographic algorithms to secure transactions, wallets and validator operations.</p>\n<p>These algorithms are considered secure against existing practical computing attacks when properly implemented, but sufficiently powerful quantum computers could eventually compromise some of them.</p>\n<p>For example, a quantum computer capable of running Shor\u2019s algorithm at the required scale could potentially derive private keys from exposed public keys using current elliptic-curve cryptography.</p>\n<p>This could have serious consequences for:</p>\n<ul>\n<li>Wallets and funds controlled by traditional cryptographic keys</li>\n<li>Validator consensus keys and blockchain security</li>\n<li>Multisig wallets and community-controlled treasuries</li>\n<li>Applications relying on vulnerable signature algorithms</li>\n<li>Cross-chain infrastructure and IBC compatibility</li>\n</ul>\n<p>We should also consider whether the cryptographic standards and entropy levels used in today\u2019s wallets will provide sufficient security in a post-quantum environment.</p>\n<p>While current wallet generation methods are considered secure against conventional attacks, advances in quantum computing could change the security assumptions we rely on today. This includes both the cryptographic algorithms protecting wallet transactions and the long-term security margins of the keys themselves.Any future wallet migration should therefore not only introduce quantum-resistant signatures but also review key generation, entropy requirements and the overall security of the next generation of Terra wallets.</p>\n<p><strong>Cosmos SDK already provides a starting point</strong></p>\n<p>The good news is that we would not necessarily need to develop an entirely new cryptographic algorithm.</p>\n<p>The Cosmos SDK has already introduced post-quantum cryptographic support.</p>\n<p>Its latest release, <strong><a href=\"https://github.com/cosmos/cosmos-sdk/releases/tag/v0.55.1\" rel=\"noopener nofollow ugc\">Cosmos SDK v0.55.1</a></strong>, released on 14 November 2026, includes support for <strong>ML-DSA-65</strong>, a post-quantum digital signature algorithm standardized by NIST under FIPS 204.</p>\n<p>This introduces important capabilities, including:</p>\n<ul>\n<li>Post-quantum digital signatures for user accounts</li>\n<li>Post-quantum validator consensus keys</li>\n<li>Validator consensus-key rotation</li>\n<li>Infrastructure for transitioning towards stronger cryptographic security</li>\n</ul>\n<p>The SDK is open-source under the Apache 2.0 licence, so there is no requirement to purchase an enterprise licence to use these features.</p>\n<p>However, adopting the new SDK would not automatically make Terra quantum-resistant. These capabilities need to be integrated, tested and enabled, and existing wallets would still require a migration strategy.</p>\n<p>Terra\u2019s current codebase also relies on older Cosmos SDK components, so a full compatibility assessment would be necessary before considering an upgrade.</p>\n<p><strong>Wallet migration and protecting existing users</strong></p>\n<p>For me, this is one of the most important parts of the discussion.</p>\n<p>It is not enough to make the blockchain support quantum-resistant signatures if existing users continue holding funds in wallets using the old cryptographic system.</p>\n<p>We need to investigate how existing LUNA holders could safely move to a new generation of wallets.</p>\n<p>There are several things worth exploring:</p>\n<ul>\n<li>Creating new wallets using quantum-resistant cryptography and freshly generated secure keys</li>\n<li>Providing a simple and safe migration process for existing users</li>\n<li>Supporting the migration of staked LUNA, tokens and other assets</li>\n<li>Investigating whether future account designs could support changing cryptographic keys without changing the wallet address</li>\n<li>Ensuring multisig wallets, validator accounts and treasury funds can be migrated securely</li>\n<li>Providing clear information to users about the differences between old and new wallets</li>\n</ul>\n<p>One important point is that using a new cryptographic algorithm does not automatically fix a wallet that was created using weak randomness or a compromised seed phrase.</p>\n<p>New keys should be generated from fresh, secure entropy rather than simply reusing potentially compromised seed material.</p>\n<p>Ideally, we should also investigate a more flexible wallet architecture that allows cryptographic algorithms to be upgraded again in the future without forcing everyone to start from zero.</p>\n<p><strong>Validator security and IBC</strong></p>\n<p>Another important consideration is protecting the validator network itself.</p>\n<p>Cosmos SDK v0.55 introduces post-quantum validator signing capabilities, but moving to these keys would need careful coordination.</p>\n<p>Post-quantum signatures are considerably larger than existing signatures, and this could affect block sizes, network performance and validator infrastructure.</p>\n<p>There is also the question of IBC compatibility.</p>\n<p>For that reason, I believe any transition should be gradual, with extensive testing and coordination across the Cosmos ecosystem.</p>\n<p><strong>Why should Terra act now?</strong></p>\n<p>I believe we should look at this as a long-term investment in the security and credibility of the network.</p>\n<p>Terra has already experienced significant challenges, and rebuilding confidence is not simply about attracting more developers or launching new applications.</p>\n<p>We also need to demonstrate that the underlying blockchain is being maintained with the future in mind.</p>\n<p>Quantum-resistant cryptography will not suddenly bring mass adoption, and it will not solve every security problem. But preparing early could help protect users, strengthen confidence and make Terra more attractive to projects that require reliable long-term infrastructure.</p>\n<p>We have an opportunity to begin planning while the threat is still developing, rather than responding under pressure when it becomes urgent.</p>\n<p>Other organizations and blockchain networks are already preparing for the post-quantum transition. There is no reason Terra should be left behind.</p>",
+        "post_number": 1,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-11-17T09:19:49.139Z",
+        "reply_count": 0,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 3,
+        "reads": 12,
+        "readers_count": 11,
+        "score": 17.4,
+        "yours": false,
+        "topic_id": 77,
+        "topic_slug": "post-quantum-era",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 2,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://github.com/cosmos/cosmos-sdk/releases/tag/v0.55.1",
+            "internal": false,
+            "reflection": false,
+            "title": "Release v0.55.1 \u00b7 cosmos/cosmos-sdk \u00b7 GitHub",
+            "clicks": 1
+          }
+        ],
+        "read": true,
+        "user_title": null,
+        "bookmarked": false,
+        "actions_summary": [],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 79,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/post-quantum-era/77/1",
+        "reactions": [],
+        "current_user_reaction": null,
+        "reaction_users_count": 0,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null,
+        "can_vote": false
+      },
+      {
+        "id": 336,
+        "name": "Vini",
+        "username": "vini",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png",
+        "created_at": "2026-11-17T00:47:12.440Z",
+        "cooked": "<p>Yes, the risk is real! Nobody knows how this would go or how soon it would happen. I do agree we should prepare and get ready. Thanks for putting this up btw. I\u2019m one of the directors at Phoenix Foundation. While I don\u2019t speak for the board, here\u2019s how I see it.</p>\n<p>The Station Desktop crypto.js issue already exposed some signing material, so this isn\u2019t just theoretical for us. Any migration needs to get people onto fresh keys rather than reusing old seeds with a new algorithm. Cosmos SDK v0.55 already lets validators rotate consensus keys to ML-DSA in place, which covers the chain security side. Cosmos Labs wrote it up here: <a href=\"https://cosmos.network/blog/post-quantum-ledger-security-20261\">cosmos.network/blog/post-quantum-ledger-security-20261</a>. However, I don\u2019t know any particular Cosmos blockchain that runs that version or support key rotation yet.</p>\n<p>We\u2019ve already raised this internally and are looking at next steps with the chain developers. First thing would be getting it on pisco-1 to check the bigger signatures, IBC, and the rotation flow before mainnet. Moving users (staked LUNA, multisigs, etc.) is the harder part and still needs a real design, since enabling the key type doesn\u2019t move existing accounts.</p>\n<p>Thanks again for bringing the idea up, open to more discussion and looking forward to catch-up on post-quantum-era!</p>",
+        "post_number": 2,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-11-17T00:47:12.440Z",
+        "reply_count": 1,
+        "reply_to_post_number": null,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 11,
+        "readers_count": 10,
+        "score": 22.2,
+        "yours": false,
+        "topic_id": 77,
+        "topic_slug": "post-quantum-era",
+        "display_username": "Vini",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "link_counts": [
+          {
+            "url": "https://cosmos.network/blog/post-quantum-ledger-security-20261",
+            "internal": false,
+            "reflection": false,
+            "clicks": 0
+          }
+        ],
+        "read": true,
+        "user_title": "",
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1
+          }
+        ],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 1,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/post-quantum-era/77/2",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null
+      },
+      {
+        "id": 339,
+        "name": null,
+        "username": "Vegas",
+        "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+        "created_at": "2026-11-17T09:11:54.308Z",
+        "cooked": "<p>Thanks Vini, really appreciate you taking the time to look into this.</p>\n<p>I agree this needs heavy testing on testnet. This is not a small upgrade.</p>\n<p>I\u2019ve been checking other chains, and while I couldn\u2019t confirm any Cosmos chain running SDK v0.55.1 on mainnet yet, Algorand seems to already have post-quantum accounts running on mainnet, which is encouraging.</p>\n<p>I think the biggest challenge will be migrating existing wallets and assets safely, without making the process too complicated for users.</p>\n<p>One thing I would really like to see is the community being involved from the beginning. We should openly show that we are working on this, share progress and brainstorm ideas together. This kind of transparency could help rebuild the trust Terra needs for a comeback. And from a marketing perspective, being one of the first chains properly prepared for the post-quantum era could be a massive opportunity for Terra.</p>",
+        "post_number": 3,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-11-17T09:11:54.308Z",
+        "reply_count": 1,
+        "reply_to_post_number": 2,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 9,
+        "readers_count": 8,
+        "score": 51.8,
+        "yours": false,
+        "topic_id": 77,
+        "topic_slug": "post-quantum-era",
+        "display_username": null,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": null,
+        "reply_to_user": {
+          "id": 1,
+          "username": "vini",
+          "name": "Vini",
+          "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1
+          }
+        ],
+        "moderator": false,
+        "admin": false,
+        "staff": false,
+        "user_id": 79,
+        "hidden": false,
+        "trust_level": 1,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/post-quantum-era/77/3",
+        "reactions": [
+          {
+            "id": "+1",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null
+      },
+      {
+        "id": 340,
+        "name": "Vini",
+        "username": "vini",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png",
+        "created_at": "2026-11-17T09:17:33.384Z",
+        "cooked": "<p>Fully agree!! Feel free to move this post into <a class=\"hashtag-cooked\" href=\"/c/ideas/6\" data-type=\"category\" data-slug=\"ideas\" data-id=\"6\" data-style-type=\"square\"><span class=\"hashtag-icon-placeholder\"><svg class=\"fa d-icon d-icon-square-full svg-icon svg-node\"><use href=\"#square-full\"></use></svg></span><span>Ideas</span></a> for us to revisit this topic soon! Looking back ~5yr ago I didn\u2019t expect to be dealing with post-quantum talks soo soon <img src=\"https://forum.phoenix.money/images/emoji/twitter/distorted_face.png?v=16\" title=\":distorted_face:\" class=\"emoji\" alt=\":distorted_face:\" loading=\"lazy\" width=\"20\" height=\"20\">! Thank you once again for posting into the forum.</p>",
+        "post_number": 4,
+        "post_type": 1,
+        "posts_count": 4,
+        "updated_at": "2026-11-17T09:17:33.384Z",
+        "reply_count": 0,
+        "reply_to_post_number": 3,
+        "quote_count": 0,
+        "incoming_link_count": 0,
+        "reads": 9,
+        "readers_count": 8,
+        "score": 16.8,
+        "yours": false,
+        "topic_id": 77,
+        "topic_slug": "post-quantum-era",
+        "display_username": "Vini",
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_bg_color": null,
+        "flair_color": null,
+        "flair_group_id": null,
+        "badges_granted": [],
+        "version": 1,
+        "can_edit": false,
+        "can_delete": false,
+        "can_recover": false,
+        "can_see_hidden_post": false,
+        "can_wiki": false,
+        "read": true,
+        "user_title": "",
+        "reply_to_user": {
+          "id": 79,
+          "username": "Vegas",
+          "name": null,
+          "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png"
+        },
+        "bookmarked": false,
+        "actions_summary": [
+          {
+            "id": 2,
+            "count": 1
+          }
+        ],
+        "moderator": true,
+        "admin": true,
+        "staff": true,
+        "user_id": 1,
+        "hidden": false,
+        "trust_level": 2,
+        "deleted_at": null,
+        "user_deleted": false,
+        "edit_reason": null,
+        "can_view_edit_history": true,
+        "wiki": false,
+        "post_url": "/t/post-quantum-era/77/4",
+        "reactions": [
+          {
+            "id": "heart",
+            "type": "emoji",
+            "count": 1
+          }
+        ],
+        "current_user_reaction": null,
+        "reaction_users_count": 1,
+        "current_user_used_main_reaction": false,
+        "can_accept_answer": false,
+        "can_unaccept_answer": false,
+        "accepted_answer": false,
+        "topic_accepted_answer": null
+      }
+    ],
+    "stream": [
+      333,
+      336,
+      339,
+      340
+    ]
+  },
+  "timeline_lookup": [
+    [
+      1,
+      16
+    ]
+  ],
+  "suggested_topics": [
+    {
+      "fancy_title": "Native Subscription Payment Module for Terra",
+      "id": 76,
+      "title": "Native Subscription Payment Module for Terra",
+      "slug": "native-subscription-payment-module-for-terra",
+      "posts_count": 5,
+      "reply_count": 1,
+      "highest_post_number": 5,
+      "image_url": null,
+      "created_at": "2026-11-16T13:59:01.458Z",
+      "last_posted_at": "2026-11-20T13:01:04.219Z",
+      "bumped": true,
+      "bumped_at": "2026-11-20T13:01:04.219Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Native Subscription Payment Module for Terra\nI believe Terra needs to start looking seriously at developing unique products and functionality that could attract new builders, businesses and users to the ecosystem. \nWe al&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 87,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 79,
+            "username": "Vegas",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 1,
+            "username": "vini",
+            "name": "Vini",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 22,
+            "username": "David",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/d/aeb1de/{size}.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "Phoenix Foundation: community selection of a fifth director and future appointments",
+      "id": 70,
+      "title": "Phoenix Foundation: community selection of a fifth director and future appointments",
+      "slug": "phoenix-foundation-community-selection-of-a-fifth-director-and-future-appointments",
+      "posts_count": 11,
+      "reply_count": 4,
+      "highest_post_number": 11,
+      "image_url": null,
+      "created_at": "2026-11-03T02:27:15.619Z",
+      "last_posted_at": "2026-11-06T23:47:41.169Z",
+      "bumped": true,
+      "bumped_at": "2026-11-06T23:47:41.169Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Phoenix Foundation: community selection of a fifth director and future appointments \nI propose that Terra governance select a fifth Phoenix Foundation director through open nominations and separate candidate votes. The r&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 11,
+      "views": 261,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 15,
+            "username": "cryptobull",
+            "name": null,
+            "avatar_template": "/letter_avatar_proxy/v4/letter/c/e36b37/{size}.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 94,
+            "username": "Lorddonkeykong",
+            "name": "Lorddonkeykong",
+            "avatar_template": "/user_avatar/forum.phoenix.money/lorddonkeykong/{size}/118_2.png",
+            "trust_level": 2
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "The Phoenix Directive",
+      "id": 45,
+      "title": "The Phoenix Directive",
+      "slug": "the-phoenix-directive",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": "https://forum.phoenix.money/uploads/default/optimized/1X/516ef0adf4767da82a08528144756251228cbec3_2_1024x715.png",
+      "created_at": "2026-10-04T12:41:25.283Z",
+      "last_posted_at": "2026-10-04T12:41:25.323Z",
+      "bumped": true,
+      "bumped_at": "2026-10-04T12:41:25.323Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": true,
+      "unpinned": null,
+      "excerpt": "2026-10-04: This proposal is a backup of the originally posted The Phoenix Directive Proposal on Commonwealth, which at the time of writing is offline: https://common.xyz/terra/discussion/23826-the-phoenix-directive, an&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 2,
+      "views": 134,
+      "category_id": 4,
+      "featured_link": null,
+      "op_like_count": 2,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 3,
+            "username": "0xPhilipp",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+            "admin": true,
+            "moderator": true,
+            "trust_level": 2
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "[Node39] - Validator Profile",
+      "id": 40,
+      "title": "[Node39] - Validator Profile",
+      "slug": "node39-validator-profile",
+      "posts_count": 1,
+      "reply_count": 0,
+      "highest_post_number": 1,
+      "image_url": null,
+      "created_at": "2026-08-30T10:17:23.512Z",
+      "last_posted_at": "2026-08-30T10:17:23.576Z",
+      "bumped": true,
+      "bumped_at": "2026-08-30T10:17:23.576Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Essential Links\n\nMoniker / Validator Name: Node39\nWebsite: https://node39.top\nX / Twitter: https://x.com/Node39\\_\nTelegram / Discord: @node39\nGitHub: Node39TOP (Node39) \u00b7 GitHub\nOperator Address: terravalcons1un76vlmutqc&hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 1,
+      "views": 70,
+      "category_id": 8,
+      "featured_link": null,
+      "op_like_count": 1,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": "latest single",
+          "description": "Original Poster, Most Recent Poster",
+          "user": {
+            "id": 71,
+            "username": "node39",
+            "name": null,
+            "avatar_template": "/user_avatar/forum.phoenix.money/node39/{size}/62_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    },
+    {
+      "fancy_title": "[Discussion] Hyperlane Integration on Terra: Community-Owned Cross-Chain Bridges for LUNA to Ethereum, BNB Chain, and Solana",
+      "id": 86,
+      "title": "[Discussion] Hyperlane Integration on Terra: Community-Owned Cross-Chain Bridges for LUNA to Ethereum, BNB Chain, and Solana",
+      "slug": "discussion-hyperlane-integration-on-terra-community-owned-cross-chain-bridges-for-luna-to-ethereum-bnb-chain-and-solana",
+      "posts_count": 16,
+      "reply_count": 9,
+      "highest_post_number": 16,
+      "image_url": null,
+      "created_at": "2026-11-27T21:39:58.744Z",
+      "last_posted_at": "2026-11-29T01:02:10.499Z",
+      "bumped": true,
+      "bumped_at": "2026-11-29T01:02:10.499Z",
+      "archetype": "regular",
+      "unseen": false,
+      "pinned": false,
+      "unpinned": null,
+      "excerpt": "Author: Igor Soares \u00b7 Pre-proposal for discussion \u00b7 2026-11-27 \nThe forum limits a post to 10,000 characters, so the proposal is in three posts: this one has the summary, payment, timeline and the questions for you; the &hellip;",
+      "visible": true,
+      "closed": false,
+      "archived": false,
+      "bookmarked": null,
+      "liked": null,
+      "tags": [],
+      "tags_descriptions": {},
+      "like_count": 0,
+      "views": 83,
+      "category_id": 5,
+      "featured_link": null,
+      "op_like_count": 0,
+      "has_accepted_answer": false,
+      "posters": [
+        {
+          "extras": null,
+          "description": "Original Poster",
+          "user": {
+            "id": 102,
+            "username": "Igorsoares62",
+            "name": "Terra1g7ra3zpuy08px796rvqwrqhqg6n4xhnnzdy9ae",
+            "avatar_template": "/letter_avatar_proxy/v4/letter/i/df788c/{size}.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 77,
+            "username": "leninluna",
+            "name": "leninluna",
+            "avatar_template": "/user_avatar/forum.phoenix.money/leninluna/{size}/141_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Frequent Poster",
+          "user": {
+            "id": 90,
+            "username": "terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "name": "Terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8",
+            "avatar_template": "/user_avatar/forum.phoenix.money/terra1hr7svdp2rga9vf3ry95sx7g5wyspgwmg94qac8/{size}/113_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": null,
+          "description": "Recent Poster",
+          "user": {
+            "id": 80,
+            "username": "MaxP",
+            "name": "Cordt",
+            "avatar_template": "/user_avatar/forum.phoenix.money/maxp/{size}/81_2.png",
+            "trust_level": 1
+          }
+        },
+        {
+          "extras": "latest",
+          "description": "Most Recent Poster",
+          "user": {
+            "id": 103,
+            "username": "Igor_Veras",
+            "name": "Igor Veras",
+            "avatar_template": "/user_avatar/forum.phoenix.money/igor_veras/{size}/143_2.png",
+            "trust_level": 1
+          }
+        }
+      ]
+    }
+  ],
+  "tags": [],
+  "tags_descriptions": {},
+  "fancy_title": "Post-Quantum Era",
+  "id": 77,
+  "title": "Post-Quantum Era",
+  "posts_count": 4,
+  "created_at": "2026-11-16T16:23:00.314Z",
+  "views": 49,
+  "reply_count": 2,
+  "like_count": 3,
+  "last_posted_at": "2026-11-17T09:17:33.384Z",
+  "visible": true,
+  "closed": false,
+  "archived": false,
+  "has_summary": false,
+  "archetype": "regular",
+  "slug": "post-quantum-era",
+  "category_id": 6,
+  "word_count": 1434,
+  "deleted_at": null,
+  "user_id": 79,
+  "featured_link": null,
+  "pinned_globally": false,
+  "pinned_at": null,
+  "pinned_until": null,
+  "image_url": null,
+  "slow_mode_seconds": 0,
+  "draft": null,
+  "draft_key": "topic_77",
+  "draft_sequence": null,
+  "unpinned": null,
+  "pinned": false,
+  "current_post_number": 1,
+  "highest_post_number": 4,
+  "deleted_by": null,
+  "actions_summary": [
+    {
+      "id": 4,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 8,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 10,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    },
+    {
+      "id": 7,
+      "count": 0,
+      "hidden": false,
+      "can_act": false
+    }
+  ],
+  "chunk_size": 20,
+  "bookmarked": false,
+  "topic_timer": null,
+  "message_bus_last_id": 0,
+  "participant_count": 2,
+  "show_read_indicator": false,
+  "thumbnails": null,
+  "slow_mode_enabled_until": null,
+  "board_memberships": [],
+  "summarizable": false,
+  "has_cached_summary": false,
+  "valid_reactions": [
+    "heart",
+    "+1",
+    "laughing",
+    "open_mouth",
+    "clap",
+    "confetti_ball",
+    "hugs"
+  ],
+  "has_accepted_answer": false,
+  "can_create_shared_issue": false,
+  "shared_issue_visible": false,
+  "can_vote": false,
+  "vote_count": 0,
+  "user_voted": false,
+  "details": {
+    "can_edit": false,
+    "notification_level": 1,
+    "participants": [
+      {
+        "id": 1,
+        "username": "vini",
+        "name": "Vini",
+        "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png",
+        "post_count": 2,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "admin": true,
+        "moderator": true,
+        "trust_level": 2
+      },
+      {
+        "id": 79,
+        "username": "Vegas",
+        "name": null,
+        "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png",
+        "post_count": 2,
+        "primary_group_name": null,
+        "flair_name": null,
+        "flair_url": null,
+        "flair_color": null,
+        "flair_bg_color": null,
+        "flair_group_id": null,
+        "trust_level": 1
+      }
+    ],
+    "created_by": {
+      "id": 79,
+      "username": "Vegas",
+      "name": null,
+      "avatar_template": "/user_avatar/forum.phoenix.money/vegas/{size}/77_2.png"
+    },
+    "last_poster": {
+      "id": 1,
+      "username": "vini",
+      "name": "Vini",
+      "avatar_template": "/letter_avatar_proxy/v4/letter/v/c77e96/{size}.png"
+    },
+    "links": [
+      {
+        "url": "https://github.com/cosmos/cosmos-sdk/releases/tag/v0.55.1",
+        "title": "Release v0.55.1 \u00b7 cosmos/cosmos-sdk \u00b7 GitHub",
+        "internal": false,
+        "attachment": false,
+        "reflection": false,
+        "clicks": 1,
+        "user_id": 79,
+        "domain": "github.com",
+        "root_domain": "github.com"
+      }
+    ]
+  },
+  "bookmarks": []
+}
