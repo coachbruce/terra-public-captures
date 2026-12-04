@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-10-19T03:38:18.748Z",
+  "post_id": 167,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": 3,
+  "last_revision": 3,
+  "current_version": 2,
+  "version_count": 3,
+  "username": "0xphilipp",
+  "display_username": "0xPhilipp",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>There is no contradiction. On 16 October, I had not yet verified the position and treated it as a separate issue. After Vini raised it, we checked the corporate documents and confirmed that a standing Supervisor was appointed under the Articles from incorporation.<ins> </ins><ins>My </ins><ins>second </ins><ins>message </ins><ins>just </ins><ins>makes </ins><ins>sure </ins><ins>the </ins><ins>community </ins><ins>is </ins><ins>informed </ins><ins>that </ins><ins>bylaws </ins><ins>are </ins><ins>followed </ins><ins>properly</ins><ins>.</ins></p><p>I\u2019m not going to publish non-public corporate details beyond that. The standing Cayman-law Supervisor is also separate from the Emergency Supervisor process under the Bylaws.</p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>There is no contradiction. On 16 October, I had not yet verified the position and treated it as a separate issue. After Vini raised it, we checked the corporate documents and confirmed that a standing Supervisor was appointed under the Articles from incorporation.</p><p>I\u2019m not going to publish non-public corporate details beyond that. The standing Cayman-law Supervisor is also separate from the Emergency Supervisor process under the Bylaws.</p></div><div class=\"revision-content --current\"><p>There is no contradiction. On 16 October, I had not yet verified the position and treated it as a separate issue. After Vini raised it, we checked the corporate documents and confirmed that a standing Supervisor was appointed under the Articles from incorporation.<ins> </ins><ins>My </ins><ins>second </ins><ins>message </ins><ins>just </ins><ins>makes </ins><ins>sure </ins><ins>the </ins><ins>community </ins><ins>is </ins><ins>informed </ins><ins>that </ins><ins>bylaws </ins><ins>are </ins><ins>followed </ins><ins>properly</ins><ins>.</ins></p><p>I\u2019m not going to publish non-public corporate details beyond that. The standing Cayman-law Supervisor is also separate from the Emergency Supervisor process under the Bylaws.</p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">There is no contradiction. On 16 October, I had not yet verified the position and treated it as a separate issue. After Vini raised it, we checked the corporate documents and confirmed that a standing Supervisor was appointed under the Articles from incorporation.\n\n</td><td class=\"--current\">There is no contradiction. On 16 October, I had not yet verified the position and treated it as a separate issue. After Vini raised it, we checked the corporate documents and confirmed that a standing Supervisor was appointed under the Articles from incorporation.<ins> My second message just makes sure the community is informed that bylaws are followed properly.</ins>\n\n</td></tr><tr><td class=\"--previous\">I\u2019m not going to publish non-public corporate details beyond that. The standing Cayman-law Supervisor is also separate from the Emergency Supervisor process under the Bylaws.</td><td class=\"--current\">I\u2019m not going to publish non-public corporate details beyond that. The standing Cayman-law Supervisor is also separate from the Emergency Supervisor process under the Bylaws.</td></tr></table>"
+  },
+  "can_edit": false
+}

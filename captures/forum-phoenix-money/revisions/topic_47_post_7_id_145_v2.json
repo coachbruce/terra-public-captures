@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-10-16T11:38:23.726Z",
+  "post_id": 145,
+  "previous_hidden": false,
+  "current_hidden": true,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": 4,
+  "last_revision": 7,
+  "current_version": 2,
+  "version_count": 6,
+  "username": "0xphilipp",
+  "display_username": "0xPhilipp",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+  "body_changes": null,
+  "can_edit": false
+}

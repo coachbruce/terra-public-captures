@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-07-16T10:02:46.107Z",
+  "post_id": 122,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": 2,
+  "current_revision": 3,
+  "next_revision": 4,
+  "last_revision": 5,
+  "current_version": 3,
+  "version_count": 5,
+  "username": "rose",
+  "display_username": "rose",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>This chain upgrade contains important upgrades for blockchain stability and security.</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0\" class=\"inline-onebox\">Comparing v2.19.0...v2.20.0 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>Core Dependency Upgrades</strong><br>\nCosmWasm/wasmd v0.54.3 \u2192 v0.54.9<br>\nCosmWasm/wasmvm v2.2.4 \u2192 v2.2.8<br>\ncosmos/ibc-go v8.5.2 \u2192 v8.8.0</p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4849\">Proposal 4849</a><br>\n<strong>Upgrade height:</strong> 22,050,000<br>\n<strong>Estimated Time:</strong>  24/07/26 13:00 UTC - block height 22,050,000 (updated time estimates on <a href=\"https://www.mintscan.io/terra/block/22055000\" class=\"inline-onebox\">Mintscan</a>)</p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>This chain upgrade contains important upgrades for blockchain stability and security.</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0\" class=\"inline-onebox\">Comparing v2.19.0...v2.20.0 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>Core Dependency Upgrades</strong><br>\nCosmWasm/wasmd v0.54.3 \u2192 v0.54.9<br>\nCosmWasm/wasmvm v2.2.4 \u2192 v2.2.8<br>\ncosmos/ibc-go v8.5.2 \u2192 v8.8.0</p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4849\">Proposal 4849</a><br>\n<strong>Upgrade height:</strong> 22,050,000<br>\n<strong>Estimated Time:</strong>  24/07/26 13:00 UTC - block height 22,050,000 (updated time estimates on <a href=\"https://www.mintscan.io/terra/block/22055000\" class=\"inline-onebox\">Mintscan</a>)</p></div><div class=\"revision-content --current\"><p>This chain upgrade contains important upgrades for blockchain stability and security.</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0\" class=\"inline-onebox\">Comparing v2.19.0...v2.20.0 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>Core Dependency Upgrades</strong><br>\nCosmWasm/wasmd v0.54.3 \u2192 v0.54.9<br>\nCosmWasm/wasmvm v2.2.4 \u2192 v2.2.8<br>\ncosmos/ibc-go v8.5.2 \u2192 v8.8.0</p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4849\">Proposal 4849</a><br>\n<strong>Upgrade height:</strong> 22,050,000<br>\n<strong>Estimated Time:</strong>  24/07/26 13:00 UTC - block height 22,050,000 (updated time estimates on <a href=\"https://www.mintscan.io/terra/block/22055000\" class=\"inline-onebox\">Mintscan</a>)</p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">This chain upgrade contains important upgrades for blockchain stability and security.\n\n**Changes:** https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0\n\n**Core Dependency Upgrades**\nCosmWasm/wasmd v0.54.3 \u2192 v0.54.9\nCosmWasm/wasmvm v2.2.4 \u2192 v2.2.8\ncosmos/ibc-go v8.5.2 \u2192 v8.8.0\n\n**On-chain proposal:** [Proposal 4849](https://www.mintscan.io/terra/proposals/4849)\n**Upgrade height:** 22,050,000\n**Estimated Time:**  24/07/26 13:00 UTC - block height 22,050,000 (updated time estimates on https://www.mintscan.io/terra/block/22055000)</td><td class=\"--current\">This chain upgrade contains important upgrades for blockchain stability and security.\n\n**Changes:** https://github.com/phoenix-directive/core/compare/v2.19.0...v2.20.0\n\n**Core Dependency Upgrades**\nCosmWasm/wasmd v0.54.3 \u2192 v0.54.9\nCosmWasm/wasmvm v2.2.4 \u2192 v2.2.8\ncosmos/ibc-go v8.5.2 \u2192 v8.8.0\n\n**On-chain proposal:** [Proposal 4849](https://www.mintscan.io/terra/proposals/4849)\n**Upgrade height:** 22,050,000\n**Estimated Time:**  24/07/26 13:00 UTC - block height 22,050,000 (updated time estimates on https://www.mintscan.io/terra/block/22055000)</td></tr></table>"
+  },
+  "title_changes": {
+    "inline": "<div class=\"inline-diff\"><div><del>[</del><del>VOTING</del><del>]</del><del> </del>Terra Chain Upgrade 2.20</div></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><div><del>[</del><del>VOTING</del><del>]</del><del> </del>Terra Chain Upgrade 2.20</div></div><div class=\"revision-content --current\"><div>Terra Chain Upgrade 2.20</div></div>"
+  },
+  "can_edit": false
+}

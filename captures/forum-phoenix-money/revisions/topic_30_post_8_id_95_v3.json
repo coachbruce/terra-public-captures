@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-03-08T17:17:26.404Z",
+  "post_id": 95,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": 2,
+  "current_revision": 3,
+  "next_revision": 4,
+  "last_revision": 5,
+  "current_version": 3,
+  "version_count": 5,
+  "username": "phoenixpinion",
+  "display_username": "PhoenixPinion",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/phoenixpinion/{size}/49_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>That\u2019s pretty irrelevant to the discussion at hand. Can people please stay on topic? This proposal is only for the removal of one pool, and I am only interested in getting the LUNA price back up. Adding more stuff won\u2019t help if you don\u2019t address the toxins first. The only thing we can argue about is whether this pool is a toxin or not. For me it\u2019s pretty clear, but I can\u2019t speak for anyone else.<ins> </ins><ins>(</ins><ins>And </ins><ins>it </ins><ins>has </ins><ins>nothing </ins><ins>to </ins><ins>do </ins><ins>with </ins><ins>bitcoin </ins><ins>by </ins><ins>the </ins><ins>way</ins><ins>.</ins><ins> </ins><ins>If </ins><ins>this </ins><ins>pool </ins><ins>was </ins><ins>any </ins><ins>other </ins><ins>1</ins><ins>:</ins><ins>1 </ins><ins>external </ins><ins>blue </ins><ins>chip</ins><ins>,</ins><ins> </ins><ins>I</ins><ins>\u2019</ins><ins>d </ins><ins>evaluate </ins><ins>and </ins><ins>treat </ins><ins>it </ins><ins>the </ins><ins>exact </ins><ins>same</ins><ins>.</ins><ins>)</ins></p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>That\u2019s pretty irrelevant to the discussion at hand. Can people please stay on topic? This proposal is only for the removal of one pool, and I am only interested in getting the LUNA price back up. Adding more stuff won\u2019t help if you don\u2019t address the toxins first. The only thing we can argue about is whether this pool is a toxin or not. For me it\u2019s pretty clear, but I can\u2019t speak for anyone else.</p></div><div class=\"revision-content --current\"><p>That\u2019s pretty irrelevant to the discussion at hand. Can people please stay on topic? This proposal is only for the removal of one pool, and I am only interested in getting the LUNA price back up. Adding more stuff won\u2019t help if you don\u2019t address the toxins first. The only thing we can argue about is whether this pool is a toxin or not. For me it\u2019s pretty clear, but I can\u2019t speak for anyone else.<ins> </ins><ins>(</ins><ins>And </ins><ins>it </ins><ins>has </ins><ins>nothing </ins><ins>to </ins><ins>do </ins><ins>with </ins><ins>bitcoin </ins><ins>by </ins><ins>the </ins><ins>way</ins><ins>.</ins><ins> </ins><ins>If </ins><ins>this </ins><ins>pool </ins><ins>was </ins><ins>any </ins><ins>other </ins><ins>1</ins><ins>:</ins><ins>1 </ins><ins>external </ins><ins>blue </ins><ins>chip</ins><ins>,</ins><ins> </ins><ins>I</ins><ins>\u2019</ins><ins>d </ins><ins>evaluate </ins><ins>and </ins><ins>treat </ins><ins>it </ins><ins>the </ins><ins>exact </ins><ins>same</ins><ins>.</ins><ins>)</ins></p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">That\u2019s pretty irrelevant to the discussion at hand. Can people please stay on topic? This proposal is only for the removal of one pool, and I am only interested in getting the LUNA price back up. Adding more stuff won\u2019t help if you don\u2019t address the toxins first. The only thing we can argue about is whether this pool is a toxin or not. For me it\u2019s pretty clear, but I can\u2019t speak for anyone else.</td><td class=\"--current\">That\u2019s pretty irrelevant to the discussion at hand. Can people please stay on topic? This proposal is only for the removal of one pool, and I am only interested in getting the LUNA price back up. Adding more stuff won\u2019t help if you don\u2019t address the toxins first. The only thing we can argue about is whether this pool is a toxin or not. For me it\u2019s pretty clear, but I can\u2019t speak for anyone else.<ins> (And it has nothing to do with bitcoin by the way. If this pool was any other 1:1 external blue chip, I\u2019d evaluate and treat it the exact same.)</ins></td></tr></table>"
+  },
+  "can_edit": false
+}

@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-03-13T22:41:27.554Z",
+  "post_id": 105,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": 3,
+  "last_revision": 3,
+  "current_version": 2,
+  "version_count": 3,
+  "username": "phoenixpinion",
+  "display_username": "PhoenixPinion",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/phoenixpinion/{size}/49_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>Thank you dragon. I don\u2019t have any other proposals on my mind no. They only come to me once every red moon. If I deem it important, I\u2019ll be sure to post about it.</p><p class=\"diff-ins\">(My mind is usually occupied about liquidity. I think the liquidity alliance is a great product, but it has to be calibrated correctly, because it\u2019s a double-edged sword. I first wanna see what this product is capable of when it\u2019s actually working as intended before I wanna jump to something else.)</p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>Thank you dragon. I don\u2019t have any other proposals on my mind no. They only come to me once every red moon. If I deem it important, I\u2019ll be sure to post about it.</p></div><div class=\"revision-content --current\"><p>Thank you dragon. I don\u2019t have any other proposals on my mind no. They only come to me once every red moon. If I deem it important, I\u2019ll be sure to post about it.</p><p class=\"diff-ins\">(My mind is usually occupied about liquidity. I think the liquidity alliance is a great product, but it has to be calibrated correctly, because it\u2019s a double-edged sword. I first wanna see what this product is capable of when it\u2019s actually working as intended before I wanna jump to something else.)</p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">Thank you dragon. I don\u2019t have any other proposals on my mind no. They only come to me once every red moon. If I deem it important, I\u2019ll be sure to post about it.</td><td class=\"--current\">Thank you dragon. I don\u2019t have any other proposals on my mind no. They only come to me once every red moon. If I deem it important, I\u2019ll be sure to post about it.<ins>\n\n(My mind is usually occupied about liquidity. I think the liquidity alliance is a great product, but it has to be calibrated correctly, because it\u2019s a double-edged sword. I first wanna see what this product is capable of when it\u2019s actually working as intended before I wanna jump to something else.)</ins></td></tr></table>"
+  },
+  "can_edit": false
+}

@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-10-19T09:36:34.231Z",
+  "post_id": 180,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": null,
+  "last_revision": 2,
+  "current_version": 2,
+  "version_count": 2,
+  "username": "0xphilipp",
+  "display_username": "0xPhilipp",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>Why are you avoiding the question about your motivation here?</p><p>As far as I know, you are neither a LUNA holder nor an active member of the Terra community, while having previously posted a now-deleted personal attack about me on Twitter, so what exactly is driving this level of involvement?</p><p class=\"diff-ins\">This is not a personal attack, but readers might want to understand who the Person is we are dealing with here and what he says about Cosmos ecosystem: <a href=\"https://x.com/Rarma_/status/1976852371558031451\" class=\"inline-onebox\">Rarma on X: \"Hahahahaahahahah, sorry for those holding the bag. You have had more warning and notice than anyonE. And no, I\u2019m not a buyer of your shitcoins at these prices. LMFAO\" / X</a></p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>Why are you avoiding the question about your motivation here?</p><p>As far as I know, you are neither a LUNA holder nor an active member of the Terra community, while having previously posted a now-deleted personal attack about me on Twitter, so what exactly is driving this level of involvement?</p></div><div class=\"revision-content --current\"><p>Why are you avoiding the question about your motivation here?</p><p>As far as I know, you are neither a LUNA holder nor an active member of the Terra community, while having previously posted a now-deleted personal attack about me on Twitter, so what exactly is driving this level of involvement?</p><p class=\"diff-ins\">This is not a personal attack, but readers might want to understand who the Person is we are dealing with here and what he says about Cosmos ecosystem: <a href=\"https://x.com/Rarma_/status/1976852371558031451\" class=\"inline-onebox\">Rarma on X: \"Hahahahaahahahah, sorry for those holding the bag. You have had more warning and notice than anyonE. And no, I\u2019m not a buyer of your shitcoins at these prices. LMFAO\" / X</a></p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">Why are you avoiding the question about your motivation here?\n\n</td><td class=\"--current\">Why are you avoiding the question about your motivation here?\n\n</td></tr><tr><td class=\"--previous\">As far as I know, you are neither a LUNA holder nor an active member of the Terra community, while having previously posted a now-deleted personal attack about me on Twitter, so what exactly is driving this level of involvement?</td><td class=\"--current\">As far as I know, you are neither a LUNA holder nor an active member of the Terra community, while having previously posted a now-deleted personal attack about me on Twitter, so what exactly is driving this level of involvement?<ins>\n\nThis is not a personal attack, but readers might want to understand who the Person is we are dealing with here and what he says about Cosmos ecosystem: https://x.com/Rarma_/status/1976852371558031451</ins></td></tr></table>"
+  },
+  "can_edit": false
+}

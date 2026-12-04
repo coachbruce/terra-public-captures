@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-10-19T09:56:59.545Z",
+  "post_id": 182,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": null,
+  "last_revision": 2,
+  "current_version": 2,
+  "version_count": 2,
+  "username": "rebel_defi",
+  "display_username": "Rebel_Defi",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/rebel_defi/{size}/9_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><blockquote class=\"diff-ins\">\n<p>My suggestion of three independent supervisors</p>\n</blockquote><p class=\"diff-ins\">Has anyone put any names forward?</p><blockquote class=\"diff-ins\">\n<p>We just want transparency, fairness and what\u2019s best for Terra.</p>\n</blockquote><p>This is what the Emergency Supervisor will be able to provide.</p><p>If people are unhappy with PF, they can put up a governance proposal to disband it.</p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>This is what the Emergency Supervisor will be able to provide.</p><p>If people are unhappy with PF, they can put up a governance proposal to disband it.</p></div><div class=\"revision-content --current\"><blockquote class=\"diff-ins\">\n<p>My suggestion of three independent supervisors</p>\n</blockquote><p class=\"diff-ins\">Has anyone put any names forward?</p><blockquote class=\"diff-ins\">\n<p>We just want transparency, fairness and what\u2019s best for Terra.</p>\n</blockquote><p>This is what the Emergency Supervisor will be able to provide.</p><p>If people are unhappy with PF, they can put up a governance proposal to disband it.</p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\"></td><td class=\"--current diff-ins\">&gt; My suggestion of three independent supervisors\n\nHas anyone put any names forward?\n\n&gt; We just want transparency, fairness and what\u2019s best for Terra.\n\n</td></tr><tr><td class=\"--previous\">This is what the Emergency Supervisor will be able to provide.\n\nIf people are unhappy with PF, they can put up a governance proposal to disband it.</td><td class=\"--current\">This is what the Emergency Supervisor will be able to provide.\n\nIf people are unhappy with PF, they can put up a governance proposal to disband it.</td></tr></table>"
+  },
+  "can_edit": false
+}

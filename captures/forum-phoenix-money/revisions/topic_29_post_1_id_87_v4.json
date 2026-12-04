@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-03-13T11:17:56.577Z",
+  "post_id": 87,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": 3,
+  "current_revision": 4,
+  "next_revision": null,
+  "last_revision": 4,
+  "current_version": 4,
+  "version_count": 4,
+  "username": "rose",
+  "display_username": "rose",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>This chain upgrade patches CometBFT and the Cosmos SDK.</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/release/v2.18...upgrade/v2.19\" class=\"inline-onebox\">Comparing release/v2.18...upgrade/v2.19 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4846\" class=\"inline-onebox\">Mintscan</a></p><p><strong>Estimated Time (UTC):</strong> Mar 12th 2026, 15:57:15+00:00 - block height 20060000 (updated time estimates on <a href=\"https://www.mintscan.io/terra/block/20060000\" class=\"inline-onebox\">Mintscan</a> )</p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>This chain upgrade patches CometBFT and the Cosmos SDK.</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/release/v2.18...upgrade/v2.19\" class=\"inline-onebox\">Comparing release/v2.18...upgrade/v2.19 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4846\" class=\"inline-onebox\">Mintscan</a></p><p><strong>Estimated Time (UTC):</strong> Mar 12th 2026, 15:57:15+00:00 - block height 20060000 (updated time estimates on <a href=\"https://www.mintscan.io/terra/block/20060000\" class=\"inline-onebox\">Mintscan</a> )</p></div><div class=\"revision-content --current\"><p>This chain upgrade patches CometBFT and the Cosmos SDK.</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/release/v2.18...upgrade/v2.19\" class=\"inline-onebox\">Comparing release/v2.18...upgrade/v2.19 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4846\" class=\"inline-onebox\">Mintscan</a></p><p><strong>Estimated Time (UTC):</strong> Mar 12th 2026, 15:57:15+00:00 - block height 20060000 (updated time estimates on <a href=\"https://www.mintscan.io/terra/block/20060000\" class=\"inline-onebox\">Mintscan</a> )</p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">This chain upgrade patches CometBFT and the Cosmos SDK.\n\n**Changes:** https://github.com/phoenix-directive/core/compare/release/v2.18...upgrade/v2.19\n\n**On-chain proposal:** https://www.mintscan.io/terra/proposals/4846\n\n**Estimated Time (UTC):** Mar 12th 2026, 15:57:15+00:00 - block height 20060000 (updated time estimates on https://www.mintscan.io/terra/block/20060000 )</td><td class=\"--current\">This chain upgrade patches CometBFT and the Cosmos SDK.\n\n**Changes:** https://github.com/phoenix-directive/core/compare/release/v2.18...upgrade/v2.19\n\n**On-chain proposal:** https://www.mintscan.io/terra/proposals/4846\n\n**Estimated Time (UTC):** Mar 12th 2026, 15:57:15+00:00 - block height 20060000 (updated time estimates on https://www.mintscan.io/terra/block/20060000 )</td></tr></table>"
+  },
+  "title_changes": {
+    "inline": "<div class=\"inline-diff\"><div>[<ins>EXECUTED</ins><del>VOTING</del>] Terra Chain Upgrade 2.19</div></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><div>[<del>VOTING</del>] Terra Chain Upgrade 2.19</div></div><div class=\"revision-content --current\"><div>[<ins>EXECUTED</ins>] Terra Chain Upgrade 2.19</div></div>"
+  },
+  "can_edit": false
+}

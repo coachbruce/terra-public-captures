@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-09-11T08:57:14.751Z",
+  "post_id": 127,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": 3,
+  "last_revision": 4,
+  "current_version": 2,
+  "version_count": 4,
+  "username": "0xphilipp",
+  "display_username": "0xPhilipp",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>This chain upgrade contains important upgrades for blockchain stability and security.</p><p><strong>Changes will be published by the end of the month.</strong></p><p><strong>On-chain proposal:</strong> TBD<br>\n<strong>Upgrade height:</strong> <a href=\"https://www.mintscan.io/terra/block/22942000\" class=\"diff-ins inline-onebox\"><ins>Mintscan</ins></a></strong><del> </del><del>TBD</del></p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>This chain upgrade contains important upgrades for blockchain stability and security.</p><p><strong>Changes will be published by the end of the month.</strong></p><p><strong>On-chain proposal:</strong> TBD<br>\n<strong>Upgrade height:</strong><del> </del><del>TBD</del></p></div><div class=\"revision-content --current\"><p>This chain upgrade contains important upgrades for blockchain stability and security.</p><p><strong>Changes will be published by the end of the month.</strong></p><p><strong>On-chain proposal:</strong> TBD<br>\n<strong>Upgrade height:</strong> <a href=\"https://www.mintscan.io/terra/block/22942000\" class=\"diff-ins inline-onebox\"><ins>Mintscan</ins></a></p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">This chain upgrade contains important upgrades for blockchain stability and security.\n\n**Changes will be published by the end of the month.**\n\n**On-chain proposal:** TBD\n</td><td class=\"--current\">This chain upgrade contains important upgrades for blockchain stability and security.\n\n**Changes will be published by the end of the month.**\n\n**On-chain proposal:** TBD\n</td></tr><tr><td class=\"--previous\">**Upgrade height:** <del>TBD</del></td><td class=\"--current\">**Upgrade height:** <ins>https://www.mintscan.io/terra/block/22942000</ins></td></tr></table>"
+  },
+  "title_changes": {
+    "inline": "<div class=\"inline-diff\"><div>Terra Chain Upgrade 2.21.0</div></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><div>Terra Chain Upgrade 2.21.0</div></div><div class=\"revision-content --current\"><div>Terra Chain Upgrade 2.21.0</div></div>"
+  },
+  "can_edit": false
+}

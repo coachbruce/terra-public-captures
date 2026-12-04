@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-10-16T14:14:31.142Z",
+  "post_id": 151,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": null,
+  "last_revision": 2,
+  "current_version": 2,
+  "version_count": 2,
+  "username": "0xphilipp",
+  "display_username": "0xPhilipp",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/0xphilipp/{size}/7_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p class=\"diff-ins\">Thank you for the input. The proposal A272 shows a clear internal dysfunction, that will not be resolved internally, updated the proposal text to make that more clear.</p><p><del>Thank </del><del>you </del><del>for </del><del>the </del><del>input</del><del>.</del><del> </del><del>The </del><del>proposal </del><del>A272 </del><del>shows </del><del>a </del><del>clear </del><del>internal </del><del>dysfunction</del><del>,</del><del> </del><del>that </del><del>will </del><del>not </del><del>be </del><del>resolved </del><del>internally</del><del>.</del><del> </del>We are following the Bylaws to appoint an independent Emergency Supervisor. Other PF members have already engaged with this process and agreed with the options being put forward, acknowledging the need for an independent review and resolution.</p><p>Separately, I think, your Neutron governance attack report omitted that MB and I were the ones who identified and reported the issue and triggered the process for an immediate Neutron chain halt, while roughly $4.4M of Terra liquidity was exposed.</p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p><del>Thank </del><del>you </del><del>for </del><del>the </del><del>input</del><del>.</del><del> </del><del>The </del><del>proposal </del><del>A272 </del><del>shows </del><del>a </del><del>clear </del><del>internal </del><del>dysfunction</del><del>,</del><del> </del><del>that </del><del>will </del><del>not </del><del>be </del><del>resolved </del><del>internally</del><del>.</del><del> </del>We are following the Bylaws to appoint an independent Emergency Supervisor. Other PF members have already engaged with this process and agreed with the options being put forward, acknowledging the need for an independent review and resolution.</p><p>Separately, I think, your Neutron governance attack report omitted that MB and I were the ones who identified and reported the issue and triggered the process for an immediate Neutron chain halt, while roughly $4.4M of Terra liquidity was exposed.</p></div><div class=\"revision-content --current\"><p class=\"diff-ins\">Thank you for the input. The proposal A272 shows a clear internal dysfunction, that will not be resolved internally, updated the proposal text to make that more clear.</p><p>We are following the Bylaws to appoint an independent Emergency Supervisor. Other PF members have already engaged with this process and agreed with the options being put forward, acknowledging the need for an independent review and resolution.</p><p>Separately, I think, your Neutron governance attack report omitted that MB and I were the ones who identified and reported the issue and triggered the process for an immediate Neutron chain halt, while roughly $4.4M of Terra liquidity was exposed.</p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">Thank you for the input. The proposal A272 shows a clear internal dysfunction, that will not be resolved internally. We are following the Bylaws to appoint an independent Emergency Supervisor. Other PF members have already engaged with this process and agreed with the options being put forward, acknowledging the need for an independent review and resolution.\n\n</td><td class=\"--current\">Thank you for the input. The proposal A272 shows a clear internal dysfunction, that will not be resolved internally<ins>, updated the proposal text to make that more clear</ins>. <ins>\n\n</ins>We are following the Bylaws to appoint an independent Emergency Supervisor. Other PF members have already engaged with this process and agreed with the options being put forward, acknowledging the need for an independent review and resolution.\n\n</td></tr><tr><td class=\"--previous\">Separately, I think, your Neutron governance attack report omitted that MB and I were the ones who identified and reported the issue and triggered the process for an immediate Neutron chain halt, while roughly $4.4M of Terra liquidity was exposed.</td><td class=\"--current\">Separately, I think, your Neutron governance attack report omitted that MB and I were the ones who identified and reported the issue and triggered the process for an immediate Neutron chain halt, while roughly $4.4M of Terra liquidity was exposed.</td></tr></table>"
+  },
+  "can_edit": false
+}
