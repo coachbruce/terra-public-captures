@@ -1,0 +1,112 @@
+[
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": null,
+    "topic_id": 385,
+    "post_number": 1,
+    "topic_title": "Deploy 2M OSMO to the ampOSMO/OSMO Pool",
+    "created_at": "2023-09-24T11:33:56.284Z",
+    "updated_at": null,
+    "url": "https://forum.osmosis.zone/t/deploy-2m-osmo-to-the-amposmo-osmo-pool/385/1",
+    "raw_markdown": "Edits \n2023-09-25: based on the feedback the size of the proposal has been reduced to 2 M OSMO \n2023-10-05: added multisig \n2023-10-05: changed to concentrated liquidity \nProposal posted on chain: <a href=\"https://wallet.keplr.app/chains/osmosis/proposals/650\" rel=\"noopener nofollow ugc\">https://wallet.keplr.app/chains/osmosis/proposals/650</a> \n<a name=\"p-1395-proposal-summary-1\" class=\"anchor\" href=\"#p-1395-proposal-summary-1\" aria-label=\"Heading link\"></a>Proposal Summary\nThis proposal seeks the support&hellip;"
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 1431,
+    "topic_id": 385,
+    "post_number": 6,
+    "topic_title": "Deploy 2M OSMO to the ampOSMO/OSMO Pool",
+    "created_at": "2023-09-25T04:42:28.498Z",
+    "updated_at": "2023-09-25T05:14:23.425Z",
+    "url": "https://forum.osmosis.zone/t/deploy-2m-osmo-to-the-amposmo-osmo-pool/385/6",
+    "raw_markdown": "Hi @RoboMcGobo \n\nthank you for taking the time to respond to the proposal. I always believed your opinion on Osmosis would be Osmosis first, but I might have misjudged your involvement in Stride.\n\nI do believe protocols should pick winners. However they should not depend on a single protocol, due to systematic / single point of failure risks.\n\n[quote=\"RoboMcGobo, post:2, topic:385\"]\nthey didn\u2019t do so, and instead sent those funds to competitors\n[/quote]\n\nThe proposal that you are referencing btw. is where Stride asked the Terra community to deploy liquidity to Astroport on Terra. Similar how they deployed their ICS liquidity to Astroport on Neutron. So wondering where this question is on the Stride proposal if you want to go down that rabbit hole.\n\n[quote=\"RoboMcGobo, post:2, topic:385\"]\nthe ampOSMO pool would have neither a the liquidity nor the necessary redemption rate scaling factor adjustment contract\n[/quote]\n\nThat statement is not correct. \n\n[quote=\"RoboMcGobo, post:2, topic:385\"]\nWhile Eris\u2019s proposal is smaller, the investment returns are far smaller for what is being asked as well.\n[/quote]\n\nAlso incorrect.\n\nThe ampOSMO proposal is costing the community **10M OSMO * 0.5 (half deployed to Amplifier) * 10% APY * 5% reward fee = 25000 OSMO (7500$ per year)** which will get distributed to $ERIS holders after the token launch. In return Osmosis stakers get a share of $ERIS, an additional product stabilizing liquid staking tokens that are natively redeemable and all benefits listed in the proposal.\n\nThe recent depegs on many stAssets is worrying and clearly shows the need for more options and stabilized alternatives. [stATOM depeg 10%](https://x.com/HashiiMot0/status/1706155839235436666?s=20), [stJUNO, stLUNA, stUMEE depeg 5%](https://twitter.com/airdropglideapp/status/1705864226932195658)\n\nIt's not an either-or-question, and both projects provide value in different ways to Osmosis. \n\n**Closing Thoughts**\n\nAs you outlined, Stride is spending a lot of funds on Osmosis compared to Terra, so the Osmosis community providing community owned liquidity is totally fine and this proposal is not a \"jab at stride\" @yoggsaron. Protocols providing value to an ecosystem should be supported, especially if the internal cost of it is low - like providing liquidity using the CP.\n\nWe at ERIS are not Chain maxis, but Cosmos ecosystem maxis and just want to provide the best value for users of Cosmos chains. We don't have the deep VC bags of Stride to bribe people, neither have a token launched yet, nor do we believe in bribing liquidity (similar way Osmosis is shifting right now). Product first, token later.\n\nCommitment goes both ways and this proposal will be our question if Osmosis is also commited to us. If the Osmosis community thinks that the investment of $ 7500 per year (while creating $ 150k for the community pool) is a bad spend to bring more of our \"cool things\" over and allows us to get things started around ampOSMO, we can accept it. \n\nBut, in my honest opinion the proposal has a lot more positive outcomes for almost no cost. So I hope I was able to change your mind and for you to see the benefits for the **Osmosis community**."
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 1457,
+    "topic_id": 385,
+    "post_number": 10,
+    "topic_title": "Deploy 2M OSMO to the ampOSMO/OSMO Pool",
+    "created_at": "2023-09-25T14:00:12.764Z",
+    "updated_at": "2023-09-25T14:00:12.764Z",
+    "url": "https://forum.osmosis.zone/t/deploy-2m-osmo-to-the-amposmo-osmo-pool/385/10",
+    "raw_markdown": "I do not believe that 500k - 1M OSMO will make an impact and is not enough to getting listed on our partner protocols, so the minimum liquidity required would be around 2-5 M OSMO. It is certainly possible to make it milestone based. Start with 2 M and review after 3 months if integrations are successful."
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 1458,
+    "topic_id": 385,
+    "post_number": 11,
+    "topic_title": "Deploy 2M OSMO to the ampOSMO/OSMO Pool",
+    "created_at": "2023-09-25T14:01:04.073Z",
+    "updated_at": "2023-09-25T14:01:38.166Z",
+    "url": "https://forum.osmosis.zone/t/deploy-2m-osmo-to-the-amposmo-osmo-pool/385/11",
+    "raw_markdown": "[quote=\"RoboMcGobo, post:9, topic:385\"]\nEris contributors and their friends from Terra have shown active hostility to Osmosis\n[/quote]\n\n@RoboMcGobo please reference me where you have taken something we have published as active hostility against Osmosis. I question your intentions based on your wrong statements like the ones I quoted here and before.\n\nWhile you are spinning your narrative about a feud, we have announced to the Osmosis team some time ago, that we will be posting a proposal like this. Both proposals should be evaluated based on their own merits and this allows Osmosis to make the best decision. It is very clear that you have a strong conflict of interest.\n\nThere will certainly be a proposal going on chain from ERIS protocol, but we see these governance forums as an open way to communicate and discuss things and do not only post proposals that have been agreed upon behind closed doors. So we take your feedback in, that the grant size is outweighted for our past contribution and will be reducing the ask size to 2 M OSMO liquidity to be reevaluated after 3 months."
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 1893,
+    "topic_id": 479,
+    "post_number": 4,
+    "topic_title": "Reduce Pool Creation fee",
+    "created_at": "2023-11-02T11:59:06.283Z",
+    "updated_at": "2023-11-02T11:59:06.283Z",
+    "url": "https://forum.osmosis.zone/t/reduce-pool-creation-fee/479/4",
+    "raw_markdown": "In total support. Current fee is too high, for providing value to Osmosis."
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 6791,
+    "topic_id": 2926,
+    "post_number": 5,
+    "topic_title": "Time to cut the SAILS",
+    "created_at": "2024-07-13T22:29:35.804Z",
+    "updated_at": "2024-07-13T22:31:36.453Z",
+    "url": "https://forum.osmosis.zone/t/time-to-cut-the-sails/2926/5",
+    "raw_markdown": "Dude @RoboMcGobo you are being paid $ 300k+ a year to attack and shit post about your competition and extract community pools. You are slandering.\n\nTake a step back and excuse yourself from the discussion and come back when Stride has returned the funds from Osmosis, dYdX, Cosmos Hub and rest.\n\n---\n\nBack to topic. @Rarma I understand that the SAIL price action is not as anyone would like, but I don't understand the focus on the price action. Governance tokens should not have any price associated. It is a multi-sig plain and simple and this was the decision by Osmosis governance.\n\nI have recommended multiple times to the Migaloo Foundation, that they and Osmosis Foundation should return SAIL pro-rata to the claim amount, to make it truely a DAO. The main issue of centralization as far as I remember was the low claim rate of the SAIL airdrop, which led to an overallocation to these two entities.\n\nI think that the core tasks of Sail \"DAO\" have been executed as defined in the initial creation proposal, I would just say that the initially decided allocation is not good, which is also your main argumentation for \"cancelling SAIL DAO\" as far as I can understand it?\n\nSo I am suggesting to fixing the issue instead of just cancelling it."
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 6909,
+    "topic_id": 2938,
+    "post_number": 46,
+    "topic_title": "Claw Back SAIL DAO Funding",
+    "created_at": "2024-07-17T09:15:26.697Z",
+    "updated_at": "2024-07-17T09:38:14.439Z",
+    "url": "https://forum.osmosis.zone/t/claw-back-sail-dao-funding/2938/46",
+    "raw_markdown": "This proposal is just peak corruption.\n\n@RoboMcGobo stop spreading lies. It is not the Osmosis community speaking through you, it is your own opinion with slanderous lies, to get your own agenda through.\n\nLet's start with reviewing SAIl DAO creation proposal:\n\nhttps://forum.osmosis.zone/t/sail-with-the-whale-v2-sail-dao-updated/1041\n\n1. Fulfilled\n2. Fulfilled\n3. Fulfilled\n4. Fulfilled\n5. Fullfilled\n\nBenefits\n1. Fulfilled\n2. Fulfilled\n3. Fulfilled\n4. In progress\n5. Partially Fulfilled\n\n@RoboMcGobo is questioning a loss of around 77k OSMO ($ 45k). \nBut the numbers are a lie and here is why:\n\nTotal worth of the provided 3.5 M OSMO today: $ 1.9 M\nTotal worth of the LPs @RoboMcGobo wants to clawback: $1,992,053\n[quote=\"RoboMcGobo, post:1, topic:2938\"]\n* 818,567 OSMO [worth appx. $449,207]\n* WHALE / OSMO LP Shares worth appx. $96,000\n* ampOSMO / OSMO LP Shares worth appx. <s>$612,000</s> -> $696,974\n* bOSMO / OSMO LP Shares worth appx. <s>$607,000</s> -> $691,872\n* Lab / OSMO LP Shares worth appx. $28,000\n* ROAR / OSMO LP Shares worth appx. $30,000\n\n[/quote]\n\nTotal worth still in SAIL DAO: $ 339,891\n* 642,776,560 SAIL worth appx. $169,493 [excluded]\n* 3,601,755 WHALE worth appx. $26,398\n* SAIL / WHALE LP Shares worth appx. $130,000\n* WHALE / RSTK LP Shares worth appx. $14,000\n\nThis comes to a total treasury value of SAIL DAO of $2,331,944\n\n**Comparing this to the \"do nothing\" case, since the inception of SAIL DAO on 10th January, it created an RoI (Return on Investment) of $431,944. Leading to a yearly APR of 45 % as of today!**\n\n[not counting Apps, Dev Work, Utility, Trading Activity, Arb Vaults, Mad Scientists, Mad Lab, Airdrops for SAIL holders, circulating SAIL, treasury SAIL, future airdrops for Osmosis, bad token price action]\n\nNumbers don't lie. @RoboMcGobo does."
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 6948,
+    "topic_id": 2984,
+    "post_number": 5,
+    "topic_title": "Veto SAIL DAO Proposal-A23",
+    "created_at": "2024-07-18T10:58:52.908Z",
+    "updated_at": "2024-07-18T10:58:52.908Z",
+    "url": "https://forum.osmosis.zone/t/veto-sail-dao-proposal-a23/2984/5",
+    "raw_markdown": "Supporting that veto. On the other hand, Osmosis Foundation could just easily vote no as the major voter."
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 7565,
+    "topic_id": 3230,
+    "post_number": 10,
+    "topic_title": "Recovery of Funds - RyanLion",
+    "created_at": "2024-10-18T09:35:23.597Z",
+    "updated_at": "2024-10-18T09:35:23.597Z",
+    "url": "https://forum.osmosis.zone/t/recovery-of-funds-ryanlion/3230/10",
+    "raw_markdown": "I am in total support of:\n1. Doing a chain upgrade to lock the account.\n2. Allowing the wallet owner to come forward and make their case (~1 month)\n3. After no public arguments, transferring the funds back to Ryan.\n\nBeing on a blockchain and having self-custody over your assets, doesn't mean we should build an ecosystem that makes grifters, scammers and thieves flourish. It shouldnt be the wild west and each dollar we loose from the ecosystem in this way, will be removed from the ecosystem permanently while also decreasing the users that leave due to getting burnt.\n\nPeople in Cosmos love bringing up Juno Prop 16, any time the self-custody aspect is touched. An airdrop going wrong and gamed is certainly different to people getting professionally scammed and funds stolen.\n\nGetting funds back shouldn't be a popularity contest though and this is something that needs to be thought about. There should be a security council reviewing these cases, funded partially by users putting up claims (e.g. flat fee of 1k $ to stop bogus claims)\n\nIt needs to be a statement, that Cosmos chains say no to scammers and thieves. We will never reach mainstream, if illegal activity flourishes and we just sit here and say \"but Prop 16\"."
+  },
+  {
+    "forum": "forum.osmosis.zone",
+    "post_id": 7572,
+    "topic_id": 3230,
+    "post_number": 13,
+    "topic_title": "Recovery of Funds - RyanLion",
+    "created_at": "2024-10-19T07:12:25.045Z",
+    "updated_at": "2024-10-19T07:12:25.045Z",
+    "url": "https://forum.osmosis.zone/t/recovery-of-funds-ryanlion/3230/13",
+    "raw_markdown": "You are not getting my point. There is a significant need to have an external security council that manages these cases.\n\n[quote=\"RoboMcGobo, post:12, topic:3230\"]\nAre validators prepared to accept any civil / criminal liability on the DAO\u2019s behalf in the event that the true ownership of these funds isn\u2019t as it\u2019s been described here?\n[/quote]\n\nIt is not your decision if something is civil / criminal liable and trying to scare validators. You are suggesting that one action will inevitably lead to extreme consequences without evidence. The same question can be asked the other way around.\n\nAre validators prepared to accept civil / criminal liability for enabling theft on Osmosis. Is the dev team of Osmosis prepared to face charges as they build a system that enables theft of 100ks of $ ?\n\nI want to see a case be won by a thieve that thinks he has rights to the stolen funds in traditional courts.\n\nThis is a slippery slope you are putting up.\n\nAre we building the next generation financial system or just an ecosystem that enables rugs, theft and grift?"
+  }
+]

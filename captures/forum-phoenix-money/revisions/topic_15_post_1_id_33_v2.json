@@ -1,0 +1,30 @@
+{
+  "created_at": "2025-11-27T10:57:00.261Z",
+  "post_id": 33,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": null,
+  "last_revision": 2,
+  "current_version": 2,
+  "version_count": 2,
+  "username": "rose",
+  "display_username": "rose",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/rose/{size}/10_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p>This chain upgrade contains important upgrades for blockchain stability and security.<br>\nIn correspondance with the Astroport Team, this upgrade also burns all ASTRO held in terra12ncurr62xe93xrsh2drp4zvehj0gn32lfnshr8k0p4xfyju2knwq2qgmh2, to restore proper IBC balances (issue from the IBC Exploit)</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/v2.17.3...v2.18.0\" class=\"inline-onebox\">Comparing v2.17.3...v2.18.0 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>Core Dependency Upgrades</strong><br>\nCosmWasm/wasmd v0.54.1 \u2192 v0.54.3<br>\ncosmos/cosmos-sdk v0.50.13 \u2192 v0.50.14</p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4845\" class=\"inline-onebox\">Mintscan</a></p><p><strong>Estimated Time (UTC):</strong> Dec 8th 2025, 13:05:34+00:00 <ins>-</ins><ins> </ins><ins>block </ins><ins>height </ins><ins>18660000 </ins><ins>(</ins><ins>updated </ins><ins>time </ins><ins>estimates </ins><ins>on </ins><a href=\"https://www.mintscan.io/terra/block/18660000\" class=\"inline-onebox\">Mintscan</a><ins> </ins><ins>)</ins></p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p>This chain upgrade contains important upgrades for blockchain stability and security.<br>\nIn correspondance with the Astroport Team, this upgrade also burns all ASTRO held in terra12ncurr62xe93xrsh2drp4zvehj0gn32lfnshr8k0p4xfyju2knwq2qgmh2, to restore proper IBC balances (issue from the IBC Exploit)</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/v2.17.3...v2.18.0\" class=\"inline-onebox\">Comparing v2.17.3...v2.18.0 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>Core Dependency Upgrades</strong><br>\nCosmWasm/wasmd v0.54.1 \u2192 v0.54.3<br>\ncosmos/cosmos-sdk v0.50.13 \u2192 v0.50.14</p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4845\" class=\"inline-onebox\">Mintscan</a></p><p><strong>Estimated Time (UTC):</strong> Dec 8th 2025, 13:05:34+00:00 <a href=\"https://www.mintscan.io/terra/block/18660000\" class=\"inline-onebox\">Mintscan</a></p></div><div class=\"revision-content --current\"><p>This chain upgrade contains important upgrades for blockchain stability and security.<br>\nIn correspondance with the Astroport Team, this upgrade also burns all ASTRO held in terra12ncurr62xe93xrsh2drp4zvehj0gn32lfnshr8k0p4xfyju2knwq2qgmh2, to restore proper IBC balances (issue from the IBC Exploit)</p><p><strong>Changes:</strong> <a href=\"https://github.com/phoenix-directive/core/compare/v2.17.3...v2.18.0\" class=\"inline-onebox\">Comparing v2.17.3...v2.18.0 \u00b7 phoenix-directive/core \u00b7 GitHub</a></p><p><strong>Core Dependency Upgrades</strong><br>\nCosmWasm/wasmd v0.54.1 \u2192 v0.54.3<br>\ncosmos/cosmos-sdk v0.50.13 \u2192 v0.50.14</p><p><strong>On-chain proposal:</strong> <a href=\"https://www.mintscan.io/terra/proposals/4845\" class=\"inline-onebox\">Mintscan</a></p><p><strong>Estimated Time (UTC):</strong> Dec 8th 2025, 13:05:34+00:00 <ins>-</ins><ins> </ins><ins>block </ins><ins>height </ins><ins>18660000 </ins><ins>(</ins><ins>updated </ins><ins>time </ins><ins>estimates </ins><ins>on </ins><a href=\"https://www.mintscan.io/terra/block/18660000\" class=\"inline-onebox\">Mintscan</a><ins> </ins><ins>)</ins></p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\">This chain upgrade contains important upgrades for blockchain stability and security.\nIn correspondance with the Astroport Team, this upgrade also burns all ASTRO held in terra12ncurr62xe93xrsh2drp4zvehj0gn32lfnshr8k0p4xfyju2knwq2qgmh2, to restore proper IBC balances (issue from the IBC Exploit)\n\n**Changes:** https://github.com/phoenix-directive/core/compare/v2.17.3...v2.18.0\n\n**Core Dependency Upgrades**\nCosmWasm/wasmd v0.54.1 \u2192 v0.54.3\ncosmos/cosmos-sdk v0.50.13 \u2192 v0.50.14\n\n**On-chain proposal:** https://www.mintscan.io/terra/proposals/4845\n\n</td><td class=\"--current\">This chain upgrade contains important upgrades for blockchain stability and security.\nIn correspondance with the Astroport Team, this upgrade also burns all ASTRO held in terra12ncurr62xe93xrsh2drp4zvehj0gn32lfnshr8k0p4xfyju2knwq2qgmh2, to restore proper IBC balances (issue from the IBC Exploit)\n\n**Changes:** https://github.com/phoenix-directive/core/compare/v2.17.3...v2.18.0\n\n**Core Dependency Upgrades**\nCosmWasm/wasmd v0.54.1 \u2192 v0.54.3\ncosmos/cosmos-sdk v0.50.13 \u2192 v0.50.14\n\n**On-chain proposal:** https://www.mintscan.io/terra/proposals/4845\n\n</td></tr><tr><td class=\"--previous\">**Estimated Time (UTC):** Dec 8th 2025, 13:05:34+00:00 https://www.mintscan.io/terra/block/<del>18660000</del></td><td class=\"--current\">**Estimated Time (UTC):** Dec 8th 2025, 13:05:34+00:00 <ins>- block height 18660000 (updated time estimates on </ins>https://www.mintscan.io/terra/block/<ins>18660000 )</ins></td></tr></table>"
+  },
+  "title_changes": {
+    "inline": "<div class=\"inline-diff\"><div>Terra Chain Upgrade - v2.18</div></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><div>Terra Chain Upgrade - v2.18</div></div><div class=\"revision-content --current\"><div>Terra Chain Upgrade - v2.18</div></div>"
+  },
+  "can_edit": false
+}

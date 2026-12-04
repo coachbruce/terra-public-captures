@@ -1,0 +1,26 @@
+{
+  "created_at": "2025-10-17T05:26:38.127Z",
+  "post_id": 27,
+  "previous_hidden": false,
+  "current_hidden": false,
+  "unlisted": false,
+  "unlisted_revision_count": 0,
+  "first_revision": 2,
+  "previous_revision": null,
+  "current_revision": 2,
+  "next_revision": 3,
+  "last_revision": 4,
+  "current_version": 2,
+  "version_count": 4,
+  "username": "dragon",
+  "display_username": "dragon",
+  "acting_user_name": null,
+  "avatar_template": "/user_avatar/forum.phoenix.money/dragon/{size}/50_2.png",
+  "edit_reason": null,
+  "body_changes": {
+    "inline": "<div class=\"inline-diff\"><p><del>This </del><del>proposal </del><del>definitely </del><del>has </del><del>merit </del><del>BUT </del><del>we </del><del>need </del><del>additions </del><del>and </del><del>SAFEGUARDS </del><del>like</del><del>:</del><del> </del><del>Transparent </del><del>on</del><del>-</del><del>chain </del><del>dashboard </del><del>/</del><del> </del><del>audit </del><del>/</del><del> </del><del>monitoring </del><del>of </del><del>revenue</del><del>,</del><del> </del><del>LP </del><del>performance</del><del>.</del><del> </del><del>Clear </del><del>rules </del><del>for </del><del>burn </del><del>vs </del><del>reinvest </del><del>thresholds </del><del>that </del><del>reduce </del><del>discretionary </del><del>control </del>(<del>so </del><del>governance </del><del>can</del><del>\u2019</del><del>t </del><del>easily </del><del>override </del><del>them</del><ins>post </ins><ins>deleted </ins><ins>by </ins><ins>author</ins>)<del>.</del><del> </del><del>Caps </del><del>on </del><del>how</del><del>\u2026</del></p></div>",
+    "side_by_side": "<div class=\"revision-content --previous\"><p><del>This </del><del>proposal </del><del>definitely </del><del>has </del><del>merit </del><del>BUT </del><del>we </del><del>need </del><del>additions </del><del>and </del><del>SAFEGUARDS </del><del>like</del><del>:</del><del> </del><del>Transparent </del><del>on</del><del>-</del><del>chain </del><del>dashboard </del><del>/</del><del> </del><del>audit </del><del>/</del><del> </del><del>monitoring </del><del>of </del><del>revenue</del><del>,</del><del> </del><del>LP </del><del>performance</del><del>.</del><del> </del><del>Clear </del><del>rules </del><del>for </del><del>burn </del><del>vs </del><del>reinvest </del><del>thresholds </del><del>that </del><del>reduce </del><del>discretionary </del><del>control </del>(<del>so </del><del>governance </del><del>can</del><del>\u2019</del><del>t </del><del>easily </del><del>override </del><del>them</del>)<del>.</del><del> </del><del>Caps </del><del>on </del><del>how</del><del>\u2026</del></p></div><div class=\"revision-content --current\"><p>(<ins>post </ins><ins>deleted </ins><ins>by </ins><ins>author</ins>)</p></div>",
+    "side_by_side_markdown": "<table class=\"markdown\"><tr><td class=\"--previous\"><del>This proposal definitely has merit BUT we need additions and SAFEGUARDS like: Transparent on-chain dashboard / audit / monitoring of revenue, LP performance. Clear rules for burn vs reinvest thresholds that reduce discretionary control </del>(<del>so governance can\u2019t easily override them</del>)<del>. Caps on how\u2026</del></td><td class=\"--current\">(<ins>post deleted by author</ins>)</td></tr></table>"
+  },
+  "can_edit": false
+}
