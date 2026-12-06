@@ -1,0 +1,1899 @@
+{
+  "eris_protocol/1885630313612837210": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/eris_protocol/status/1885630313612837210",
+      "id": "1885630313612837210",
+      "text": "🚀 We’re thrilled to see @Boost_DAO launching on Terra with a Lock Marketplace for Terra Liquidity Alliance! 🔥 \n\nThis is a game-changer for unlocking liquidity.\n\n🌍 Check it out\n\nhttps://x.com/Boost_DAO/status/1884587322441711675",
+      "raw_text": {
+        "text": "🚀 We’re thrilled to see @Boost_DAO launching on Terra with a Lock Marketplace for Terra Liquidity Alliance! 🔥 \n\nThis is a game-changer for unlocking liquidity.\n\n🌍 Check it out\n\nhttps://t.co/5O7Jj2ZJxF",
+        "display_text_range": [
+          0,
+          200
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              24,
+              34
+            ],
+            "original": "Boost_DAO",
+            "id": "1851493298646437888"
+          },
+          {
+            "type": "url",
+            "indices": [
+              177,
+              200
+            ],
+            "original": "https://t.co/5O7Jj2ZJxF",
+            "replacement": "https://x.com/Boost_DAO/status/1884587322441711675",
+            "display": "x.com/Boost_DAO/stat…"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "eris_protocol",
+        "url": "https://x.com/eris_protocol",
+        "id": "1514135029588402179",
+        "followers": 6434,
+        "following": 70,
+        "likes": 2517,
+        "media_count": 371,
+        "name": "Eris Protocol",
+        "description": "Liquid Staking and Slow Burn Arbitrage Protocol built on #Terra and #TerraClassic.\n   TG: http://t.me/eris_protocol\n   DOC: http://docs.erisprotocol.com",
+        "raw_description": {
+          "text": "Liquid Staking and Slow Burn Arbitrage Protocol built on #Terra and #TerraClassic.\n   TG: https://t.co/cqfIpelqbk\n   DOC: https://t.co/IG6QLjg3iL",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                90,
+                113
+              ],
+              "original": "https://t.co/cqfIpelqbk",
+              "replacement": "http://t.me/eris_protocol",
+              "display": "t.me/eris_protocol"
+            },
+            {
+              "type": "url",
+              "indices": [
+                122,
+                145
+              ],
+              "original": "https://t.co/IG6QLjg3iL",
+              "replacement": "http://docs.erisprotocol.com",
+              "display": "docs.erisprotocol.com"
+            }
+          ]
+        },
+        "location": "Building on Eris",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1514135029588402179/1664280212",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1570754103642394624/Ol30ZtXM_200x200.jpg",
+        "joined": "Wed Apr 13 06:55:10 +0000 2022",
+        "protected": false,
+        "website": {
+          "url": "https://www.erisprotocol.com",
+          "display_url": "erisprotocol.com"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 2,
+      "retweets": 4,
+      "likes": 21,
+      "bookmarks": 2,
+      "quotes": 0,
+      "created_at": "Sat Feb 01 10:04:34 +0000 2025",
+      "created_timestamp": 1738404274,
+      "possibly_sensitive": false,
+      "views": 1852,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "quote": {
+        "url": "https://x.com/Boost_DAO/status/1884587322441711675",
+        "id": "1884587322441711675",
+        "text": "🌕 Introducing Ignite token exchange portal on Terra 🌕\n\nWhat is Ignite?\n\nIgnite is the most advanced and feature rich token launchpad & OTC desk in Cosmos!\n\nhttps://www.boostdao.io/ignite/permissionless-terra\n\nOur OTC desk brings much needed functionality to Terra. Today, we shall focus upon NFT listings.\n\nMakers can list NFTs they would like to trade. Takers can then browse listings and purchase attractive offers.\n\nSpecific advantages of Ignite OTC for NFTs:\n\n➡️ Buy/Sell Liquidity Alliance lock NFTs\n\nBoth @BackBone_Labs locks and @eris_protocol locks can be traded OTC on Ignite.\n\n➡️ Transfer NFTs between Terra wallets\n➡️ Transfer 'foreign' NFTs between Terra and home chain\n➡️ Stake/unstake NFTs to collection DAO on @DA0_DA0\n➡️ List NFTs for sale in any token\n➡️ List NFTs for sale to only white listed wallets (advanced config) = private OTC\n➡️ Break @The_AllianceDAO NFTs\n\nMany of these features are appearing on Terra for the first time!\n\nOur @arkprotocol integration means collections can request for transfers to Terra to be enabled, in order to take advantage of Ignite OTC 🧨\n\nAlong with renowned Terra NFT collections, the first non-Terra collection available on Ignite is @NucleusCouncil 🧬\n\nEarly adopters of Ignite OTC may become eligible for $FUEL token airdrop 🪂\n\nFinally we would like to thank @phoenix_dir for the support we have received to date. We look forward to a strong partnership with the Terra community 🌕",
+        "raw_text": {
+          "text": "🌕 Introducing Ignite token exchange portal on Terra 🌕\n\nWhat is Ignite?\n\nIgnite is the most advanced and feature rich token launchpad & OTC desk in Cosmos!\n\nhttps://t.co/x5G9u6SE4I\n\nOur OTC desk brings much needed functionality to Terra. Today, we shall focus upon NFT listings.\n\nMakers can list NFTs they would like to trade. Takers can then browse listings and purchase attractive offers.\n\nSpecific advantages of Ignite OTC for NFTs:\n\n➡️ Buy/Sell Liquidity Alliance lock NFTs\n\nBoth @BackBone_Labs locks and @eris_protocol locks can be traded OTC on Ignite.\n\n➡️ Transfer NFTs between Terra wallets\n➡️ Transfer 'foreign' NFTs between Terra and home chain\n➡️ Stake/unstake NFTs to collection DAO on @DA0_DA0\n➡️ List NFTs for sale in any token\n➡️ List NFTs for sale to only white listed wallets (advanced config) = private OTC\n➡️ Break @The_AllianceDAO NFTs\n\nMany of these features are appearing on Terra for the first time!\n\nOur @arkprotocol integration means collections can request for transfers to Terra to be enabled, in order to take advantage of Ignite OTC 🧨\n\nAlong with renowned Terra NFT collections, the first non-Terra collection available on Ignite is @NucleusCouncil 🧬\n\nEarly adopters of Ignite OTC may become eligible for $FUEL token airdrop 🪂\n\nFinally we would like to thank @phoenix_dir for the support we have received to date. We look forward to a strong partnership with the Terra community 🌕",
+          "display_text_range": [
+            0,
+            1414
+          ],
+          "facets": [
+            {
+              "type": "bold",
+              "indices": [
+                57,
+                72
+              ]
+            },
+            {
+              "type": "url",
+              "indices": [
+                156,
+                179
+              ],
+              "original": "https://t.co/x5G9u6SE4I",
+              "replacement": "https://www.boostdao.io/ignite/permissionless-terra",
+              "display": "boostdao.io/ignite/permiss…"
+            },
+            {
+              "type": "media",
+              "indices": [
+                282,
+                305
+              ],
+              "id": "1884273364593750017",
+              "display": "pic.x.com/Ku4vkKiWx8",
+              "original": "https://t.co/Ku4vkKiWx8",
+              "replacement": "https://x.com/Boost_DAO/status/1884587322441711675/photo/1"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                483,
+                497
+              ],
+              "original": "BackBone_Labs",
+              "id": "1574617997687152641"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                508,
+                522
+              ],
+              "original": "eris_protocol",
+              "id": "1514135029588402179"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                697,
+                705
+              ],
+              "original": "DA0_DA0",
+              "id": "244737852"
+            },
+            {
+              "type": "italic",
+              "indices": [
+                829,
+                833
+              ]
+            },
+            {
+              "type": "mention",
+              "indices": [
+                833,
+                849
+              ],
+              "original": "The_AllianceDAO",
+              "id": "1719448279568539648"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                927,
+                939
+              ],
+              "original": "arkprotocol",
+              "id": "1527202769303740418"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                1161,
+                1176
+              ],
+              "original": "NucleusCouncil",
+              "id": "1696821734966513665"
+            },
+            {
+              "type": "symbol",
+              "indices": [
+                1233,
+                1238
+              ],
+              "original": "FUEL"
+            },
+            {
+              "type": "mention",
+              "indices": [
+                1287,
+                1299
+              ],
+              "original": "phoenix_dir",
+              "id": "1801589309461368832"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Boost_DAO",
+          "url": "https://x.com/Boost_DAO",
+          "id": "1851493298646437888",
+          "followers": 242,
+          "following": 17,
+          "likes": 199,
+          "media_count": 77,
+          "name": "Boost DAO",
+          "description": "Ignite OTC desk & token launchpad:  https://www.boostdao.io/ignite",
+          "raw_description": {
+            "text": "Ignite OTC desk & token launchpad:  https://t.co/c8JCOcYRA7",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  36,
+                  59
+                ],
+                "original": "https://t.co/c8JCOcYRA7",
+                "replacement": "https://www.boostdao.io/ignite",
+                "display": "boostdao.io/ignite"
+              }
+            ]
+          },
+          "location": "Cosmos",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1851493298646437888/1737726073",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1853235104241664000/g1qv-s8r_200x200.jpg",
+          "joined": "Wed Oct 30 05:17:08 +0000 2024",
+          "protected": false,
+          "website": {
+            "url": "https://www.boostdao.io/",
+            "display_url": "boostdao.io"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "avatar_color": null
+        },
+        "replies": 3,
+        "retweets": 20,
+        "likes": 55,
+        "bookmarks": 4,
+        "quotes": 7,
+        "created_at": "Wed Jan 29 13:00:06 +0000 2025",
+        "created_timestamp": 1738155606,
+        "possibly_sensitive": false,
+        "views": 12491,
+        "is_note_tweet": true,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "replying_to_status": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "1884273364593750017",
+              "url": "https://pbs.twimg.com/media/GiZIpExXMAEtthJ.jpg?name=orig",
+              "width": 1600,
+              "height": 900,
+              "tagged_users": [
+                {
+                  "id": "1490812048749563911",
+                  "name": "Galactic Mining Club🏴‍☠️🫡",
+                  "screen_name": "Galactic_Mining"
+                },
+                {
+                  "id": "1520921921608634370",
+                  "name": "Skeleton Punks 🏴‍☠️🌖",
+                  "screen_name": "Skeleton_Punks"
+                },
+                {
+                  "id": "1686871394204721154",
+                  "name": "PixeLions DAO",
+                  "screen_name": "PixeLionsDAO"
+                },
+                {
+                  "id": "1428833597457375235",
+                  "name": "Galactic Punks",
+                  "screen_name": "galactic_punks"
+                }
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "1884273364593750017",
+              "url": "https://pbs.twimg.com/media/GiZIpExXMAEtthJ.jpg?name=orig",
+              "width": 1600,
+              "height": 900,
+              "tagged_users": [
+                {
+                  "id": "1490812048749563911",
+                  "name": "Galactic Mining Club🏴‍☠️🫡",
+                  "screen_name": "Galactic_Mining"
+                },
+                {
+                  "id": "1520921921608634370",
+                  "name": "Skeleton Punks 🏴‍☠️🌖",
+                  "screen_name": "Skeleton_Punks"
+                },
+                {
+                  "id": "1686871394204721154",
+                  "name": "PixeLions DAO",
+                  "screen_name": "PixeLionsDAO"
+                },
+                {
+                  "id": "1428833597457375235",
+                  "name": "Galactic Punks",
+                  "screen_name": "galactic_punks"
+                }
+              ]
+            }
+          ]
+        },
+        "twitter_card": "summary_large_image",
+        "color": null,
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "source": "Twitter Web App",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "Boost_DAO/1884587322441711675": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/Boost_DAO/status/1884587322441711675",
+      "id": "1884587322441711675",
+      "text": "🌕 Introducing Ignite token exchange portal on Terra 🌕\n\nWhat is Ignite?\n\nIgnite is the most advanced and feature rich token launchpad & OTC desk in Cosmos!\n\nhttps://www.boostdao.io/ignite/permissionless-terra\n\nOur OTC desk brings much needed functionality to Terra. Today, we shall focus upon NFT listings.\n\nMakers can list NFTs they would like to trade. Takers can then browse listings and purchase attractive offers.\n\nSpecific advantages of Ignite OTC for NFTs:\n\n➡️ Buy/Sell Liquidity Alliance lock NFTs\n\nBoth @BackBone_Labs locks and @eris_protocol locks can be traded OTC on Ignite.\n\n➡️ Transfer NFTs between Terra wallets\n➡️ Transfer 'foreign' NFTs between Terra and home chain\n➡️ Stake/unstake NFTs to collection DAO on @DA0_DA0\n➡️ List NFTs for sale in any token\n➡️ List NFTs for sale to only white listed wallets (advanced config) = private OTC\n➡️ Break @The_AllianceDAO NFTs\n\nMany of these features are appearing on Terra for the first time!\n\nOur @arkprotocol integration means collections can request for transfers to Terra to be enabled, in order to take advantage of Ignite OTC 🧨\n\nAlong with renowned Terra NFT collections, the first non-Terra collection available on Ignite is @NucleusCouncil 🧬\n\nEarly adopters of Ignite OTC may become eligible for $FUEL token airdrop 🪂\n\nFinally we would like to thank @phoenix_dir for the support we have received to date. We look forward to a strong partnership with the Terra community 🌕",
+      "raw_text": {
+        "text": "🌕 Introducing Ignite token exchange portal on Terra 🌕\n\nWhat is Ignite?\n\nIgnite is the most advanced and feature rich token launchpad & OTC desk in Cosmos!\n\nhttps://t.co/x5G9u6SE4I\n\nOur OTC desk brings much needed functionality to Terra. Today, we shall focus upon NFT listings.\n\nMakers can list NFTs they would like to trade. Takers can then browse listings and purchase attractive offers.\n\nSpecific advantages of Ignite OTC for NFTs:\n\n➡️ Buy/Sell Liquidity Alliance lock NFTs\n\nBoth @BackBone_Labs locks and @eris_protocol locks can be traded OTC on Ignite.\n\n➡️ Transfer NFTs between Terra wallets\n➡️ Transfer 'foreign' NFTs between Terra and home chain\n➡️ Stake/unstake NFTs to collection DAO on @DA0_DA0\n➡️ List NFTs for sale in any token\n➡️ List NFTs for sale to only white listed wallets (advanced config) = private OTC\n➡️ Break @The_AllianceDAO NFTs\n\nMany of these features are appearing on Terra for the first time!\n\nOur @arkprotocol integration means collections can request for transfers to Terra to be enabled, in order to take advantage of Ignite OTC 🧨\n\nAlong with renowned Terra NFT collections, the first non-Terra collection available on Ignite is @NucleusCouncil 🧬\n\nEarly adopters of Ignite OTC may become eligible for $FUEL token airdrop 🪂\n\nFinally we would like to thank @phoenix_dir for the support we have received to date. We look forward to a strong partnership with the Terra community 🌕",
+        "display_text_range": [
+          0,
+          1414
+        ],
+        "facets": [
+          {
+            "type": "bold",
+            "indices": [
+              57,
+              72
+            ]
+          },
+          {
+            "type": "url",
+            "indices": [
+              156,
+              179
+            ],
+            "original": "https://t.co/x5G9u6SE4I",
+            "replacement": "https://www.boostdao.io/ignite/permissionless-terra",
+            "display": "boostdao.io/ignite/permiss…"
+          },
+          {
+            "type": "media",
+            "indices": [
+              282,
+              305
+            ],
+            "id": "1884273364593750017",
+            "display": "pic.x.com/Ku4vkKiWx8",
+            "original": "https://t.co/Ku4vkKiWx8",
+            "replacement": "https://x.com/Boost_DAO/status/1884587322441711675/photo/1"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              483,
+              497
+            ],
+            "original": "BackBone_Labs",
+            "id": "1574617997687152641"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              508,
+              522
+            ],
+            "original": "eris_protocol",
+            "id": "1514135029588402179"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              697,
+              705
+            ],
+            "original": "DA0_DA0",
+            "id": "244737852"
+          },
+          {
+            "type": "italic",
+            "indices": [
+              829,
+              833
+            ]
+          },
+          {
+            "type": "mention",
+            "indices": [
+              833,
+              849
+            ],
+            "original": "The_AllianceDAO",
+            "id": "1719448279568539648"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              927,
+              939
+            ],
+            "original": "arkprotocol",
+            "id": "1527202769303740418"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              1161,
+              1176
+            ],
+            "original": "NucleusCouncil",
+            "id": "1696821734966513665"
+          },
+          {
+            "type": "symbol",
+            "indices": [
+              1233,
+              1238
+            ],
+            "original": "FUEL"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              1287,
+              1299
+            ],
+            "original": "phoenix_dir",
+            "id": "1801589309461368832"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Boost_DAO",
+        "url": "https://x.com/Boost_DAO",
+        "id": "1851493298646437888",
+        "followers": 242,
+        "following": 17,
+        "likes": 199,
+        "media_count": 77,
+        "name": "Boost DAO",
+        "description": "Ignite OTC desk & token launchpad:  https://www.boostdao.io/ignite",
+        "raw_description": {
+          "text": "Ignite OTC desk & token launchpad:  https://t.co/c8JCOcYRA7",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                36,
+                59
+              ],
+              "original": "https://t.co/c8JCOcYRA7",
+              "replacement": "https://www.boostdao.io/ignite",
+              "display": "boostdao.io/ignite"
+            }
+          ]
+        },
+        "location": "Cosmos",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1851493298646437888/1737726073",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1853235104241664000/g1qv-s8r_200x200.jpg",
+        "joined": "Wed Oct 30 05:17:08 +0000 2024",
+        "protected": false,
+        "website": {
+          "url": "https://www.boostdao.io/",
+          "display_url": "boostdao.io"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 3,
+      "retweets": 20,
+      "likes": 55,
+      "bookmarks": 4,
+      "quotes": 7,
+      "created_at": "Wed Jan 29 13:00:06 +0000 2025",
+      "created_timestamp": 1738155606,
+      "possibly_sensitive": false,
+      "views": 12491,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1884273364593750017",
+            "url": "https://pbs.twimg.com/media/GiZIpExXMAEtthJ.jpg?name=orig",
+            "width": 1600,
+            "height": 900,
+            "tagged_users": [
+              {
+                "id": "1490812048749563911",
+                "name": "Galactic Mining Club🏴‍☠️🫡",
+                "screen_name": "Galactic_Mining"
+              },
+              {
+                "id": "1520921921608634370",
+                "name": "Skeleton Punks 🏴‍☠️🌖",
+                "screen_name": "Skeleton_Punks"
+              },
+              {
+                "id": "1686871394204721154",
+                "name": "PixeLions DAO",
+                "screen_name": "PixeLionsDAO"
+              },
+              {
+                "id": "1428833597457375235",
+                "name": "Galactic Punks",
+                "screen_name": "galactic_punks"
+              }
+            ]
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1884273364593750017",
+            "url": "https://pbs.twimg.com/media/GiZIpExXMAEtthJ.jpg?name=orig",
+            "width": 1600,
+            "height": 900,
+            "tagged_users": [
+              {
+                "id": "1490812048749563911",
+                "name": "Galactic Mining Club🏴‍☠️🫡",
+                "screen_name": "Galactic_Mining"
+              },
+              {
+                "id": "1520921921608634370",
+                "name": "Skeleton Punks 🏴‍☠️🌖",
+                "screen_name": "Skeleton_Punks"
+              },
+              {
+                "id": "1686871394204721154",
+                "name": "PixeLions DAO",
+                "screen_name": "PixeLionsDAO"
+              },
+              {
+                "id": "1428833597457375235",
+                "name": "Galactic Punks",
+                "screen_name": "galactic_punks"
+              }
+            ]
+          }
+        ]
+      },
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "Boost_DAO/1974065652143943741": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/Boost_DAO/status/1974065652143943741",
+      "id": "1974065652143943741",
+      "text": "Discover $FUEL tokenomics and more...\n\nhttps://www.boostdao.io/ignite/permissionless-terra\n\nWe are excited to join the Terra DAO movement - happy to discuss treasury swaps with fellow DAOs @The_AllianceDAO and @TheLionDAO\n\nWhat other Terra DAOs do we need to know?",
+      "raw_text": {
+        "text": "Discover $FUEL tokenomics and more...\n\nhttps://t.co/gfkzLMSjJi\n\nWe are excited to join the Terra DAO movement - happy to discuss treasury swaps with fellow DAOs @The_AllianceDAO and @TheLionDAO\n\nWhat other Terra DAOs do we need to know?",
+        "display_text_range": [
+          0,
+          236
+        ],
+        "facets": [
+          {
+            "type": "symbol",
+            "indices": [
+              9,
+              14
+            ],
+            "original": "FUEL"
+          },
+          {
+            "type": "url",
+            "indices": [
+              39,
+              62
+            ],
+            "original": "https://t.co/gfkzLMSjJi",
+            "replacement": "https://www.boostdao.io/ignite/permissionless-terra",
+            "display": "boostdao.io/ignite/permiss…"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              161,
+              177
+            ],
+            "original": "The_AllianceDAO",
+            "id": "1719448279568539648"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              182,
+              193
+            ],
+            "original": "TheLionDAO",
+            "id": "1641580164621512705"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Boost_DAO",
+        "url": "https://x.com/Boost_DAO",
+        "id": "1851493298646437888",
+        "followers": 242,
+        "following": 17,
+        "likes": 199,
+        "media_count": 77,
+        "name": "Boost DAO",
+        "description": "Ignite OTC desk & token launchpad:  https://www.boostdao.io/ignite",
+        "raw_description": {
+          "text": "Ignite OTC desk & token launchpad:  https://t.co/c8JCOcYRA7",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                36,
+                59
+              ],
+              "original": "https://t.co/c8JCOcYRA7",
+              "replacement": "https://www.boostdao.io/ignite",
+              "display": "boostdao.io/ignite"
+            }
+          ]
+        },
+        "location": "Cosmos",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1851493298646437888/1737726073",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1853235104241664000/g1qv-s8r_200x200.jpg",
+        "joined": "Wed Oct 30 05:17:08 +0000 2024",
+        "protected": false,
+        "website": {
+          "url": "https://www.boostdao.io/",
+          "display_url": "boostdao.io"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 0,
+      "likes": 5,
+      "bookmarks": 0,
+      "quotes": 0,
+      "created_at": "Fri Oct 03 10:55:02 +0000 2025",
+      "created_timestamp": 1759488902,
+      "possibly_sensitive": false,
+      "views": 252,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": "Boost_DAO",
+      "replying_to_status": "1974065647656317135",
+      "source": "Twitter Web App",
+      "twitter_card": "tweet",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "Boost_DAO/1974065647656317135": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/Boost_DAO/status/1974065647656317135",
+      "id": "1974065647656317135",
+      "text": "Boost DAO is joining the Terra Liquidity Alliance.\n\n- Earn bribes: vote for LUNA-FUEL LP\n- Buy FUEL: available OTC on Ignite\n- Earn rewards: Provide LUNA-FUEL LP\n- DAO governance: stake FUEL and decide\n\nLearn more below...",
+      "raw_text": {
+        "text": "Boost DAO is joining the Terra Liquidity Alliance.\n\n- Earn bribes: vote for LUNA-FUEL LP\n- Buy FUEL: available OTC on Ignite\n- Earn rewards: Provide LUNA-FUEL LP\n- DAO governance: stake FUEL and decide\n\nLearn more below... https://t.co/ApHS6sUGMr",
+        "display_text_range": [
+          0,
+          222
+        ],
+        "facets": [
+          {
+            "type": "media",
+            "indices": [
+              223,
+              246
+            ],
+            "id": "1974023463036768256",
+            "display": "pic.x.com/ApHS6sUGMr",
+            "original": "https://t.co/ApHS6sUGMr",
+            "replacement": "https://x.com/Boost_DAO/status/1974065647656317135/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "Boost_DAO",
+        "url": "https://x.com/Boost_DAO",
+        "id": "1851493298646437888",
+        "followers": 242,
+        "following": 17,
+        "likes": 199,
+        "media_count": 77,
+        "name": "Boost DAO",
+        "description": "Ignite OTC desk & token launchpad:  https://www.boostdao.io/ignite",
+        "raw_description": {
+          "text": "Ignite OTC desk & token launchpad:  https://t.co/c8JCOcYRA7",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                36,
+                59
+              ],
+              "original": "https://t.co/c8JCOcYRA7",
+              "replacement": "https://www.boostdao.io/ignite",
+              "display": "boostdao.io/ignite"
+            }
+          ]
+        },
+        "location": "Cosmos",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1851493298646437888/1737726073",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1853235104241664000/g1qv-s8r_200x200.jpg",
+        "joined": "Wed Oct 30 05:17:08 +0000 2024",
+        "protected": false,
+        "website": {
+          "url": "https://www.boostdao.io/",
+          "display_url": "boostdao.io"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 3,
+      "retweets": 3,
+      "likes": 24,
+      "bookmarks": 2,
+      "quotes": 2,
+      "created_at": "Fri Oct 03 10:55:01 +0000 2025",
+      "created_timestamp": 1759488901,
+      "possibly_sensitive": false,
+      "views": 6192,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1974023463036768256",
+            "url": "https://pbs.twimg.com/media/G2Uj4XyX0AAfkwD.jpg?name=orig",
+            "width": 3200,
+            "height": 1600,
+            "tagged_users": [
+              {
+                "id": "1801589309461368832",
+                "name": "Terra Phoenix",
+                "screen_name": "phoenix_dir"
+              },
+              {
+                "id": "1514135029588402179",
+                "name": "Eris Protocol",
+                "screen_name": "eris_protocol"
+              },
+              {
+                "id": "1884976120098873344",
+                "name": "Votion 🌊",
+                "screen_name": "votion_money"
+              }
+            ]
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1974023463036768256",
+            "url": "https://pbs.twimg.com/media/G2Uj4XyX0AAfkwD.jpg?name=orig",
+            "width": 3200,
+            "height": 1600,
+            "tagged_users": [
+              {
+                "id": "1801589309461368832",
+                "name": "Terra Phoenix",
+                "screen_name": "phoenix_dir"
+              },
+              {
+                "id": "1514135029588402179",
+                "name": "Eris Protocol",
+                "screen_name": "eris_protocol"
+              },
+              {
+                "id": "1884976120098873344",
+                "name": "Votion 🌊",
+                "screen_name": "votion_money"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "phoenix_dir/2088611737029476546": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/phoenix_dir/status/2088611737029476546",
+      "id": "2088611737029476546",
+      "text": "Not an NFT marketplace but an OTC desk.\n\nList NFTs. Browse NFTs. Buy NFTs - on Ignite, by Boost DAO",
+      "raw_text": {
+        "text": "Not an NFT marketplace but an OTC desk.\n\nList NFTs. Browse NFTs. Buy NFTs - on Ignite, by Boost DAO",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "facets": []
+      },
+      "author": {
+        "screen_name": "phoenix_dir",
+        "url": "https://x.com/phoenix_dir",
+        "id": "1801589309461368832",
+        "followers": 3263,
+        "following": 11,
+        "likes": 182,
+        "media_count": 152,
+        "name": "Terra Phoenix",
+        "description": "Infrastructure for Decentralized Economies. Powered by $LUNA",
+        "raw_description": {
+          "text": "Infrastructure for Decentralized Economies. Powered by $LUNA",
+          "facets": []
+        },
+        "location": "Global",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1801589309461368832/1772018757",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2026619666337042432/WQnxOUVP_200x200.jpg",
+        "joined": "Fri Jun 14 12:15:55 +0000 2024",
+        "protected": false,
+        "website": {
+          "url": "https://phoenix.money/",
+          "display_url": "phoenix.money"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 1,
+      "retweets": 5,
+      "likes": 28,
+      "bookmarks": 2,
+      "quotes": 0,
+      "created_at": "Sat Aug 15 13:00:17 +0000 2026",
+      "created_timestamp": 1786798817,
+      "views": 5643,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "quote": {
+        "url": "https://x.com/Boost_DAO/status/2087873300504478001",
+        "id": "2087873300504478001",
+        "text": "Permissionless OTC trading for NFTs and tokens.\n\nBuy, sell, or create your own deals directly through Boost DAO.\n\nSee a deal you like? Take it. Got an NFT to sell? Create one.\n\n🌐 https://boostdao.io/ignite",
+        "raw_text": {
+          "text": "Permissionless OTC trading for NFTs and tokens.\n\nBuy, sell, or create your own deals directly through Boost DAO.\n\nSee a deal you like? Take it. Got an NFT to sell? Create one.\n\n🌐 https://t.co/qINuu3UCGD https://t.co/yCfUgFZfzg",
+          "display_text_range": [
+            0,
+            202
+          ],
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                179,
+                202
+              ],
+              "original": "https://t.co/qINuu3UCGD",
+              "replacement": "https://boostdao.io/ignite",
+              "display": "boostdao.io/ignite"
+            },
+            {
+              "type": "media",
+              "indices": [
+                203,
+                226
+              ],
+              "id": "2087782779367071744",
+              "display": "pic.x.com/yCfUgFZfzg",
+              "original": "https://t.co/yCfUgFZfzg",
+              "replacement": "https://x.com/Boost_DAO/status/2087873300504478001/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Boost_DAO",
+          "url": "https://x.com/Boost_DAO",
+          "id": "1851493298646437888",
+          "followers": 242,
+          "following": 17,
+          "likes": 199,
+          "media_count": 77,
+          "name": "Boost DAO",
+          "description": "Ignite OTC desk & token launchpad:  https://www.boostdao.io/ignite",
+          "raw_description": {
+            "text": "Ignite OTC desk & token launchpad:  https://t.co/c8JCOcYRA7",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  36,
+                  59
+                ],
+                "original": "https://t.co/c8JCOcYRA7",
+                "replacement": "https://www.boostdao.io/ignite",
+                "display": "boostdao.io/ignite"
+              }
+            ]
+          },
+          "location": "Cosmos",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1851493298646437888/1737726073",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1853235104241664000/g1qv-s8r_200x200.jpg",
+          "joined": "Wed Oct 30 05:17:08 +0000 2024",
+          "protected": false,
+          "website": {
+            "url": "https://www.boostdao.io/",
+            "display_url": "boostdao.io"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "avatar_color": null
+        },
+        "replies": 3,
+        "retweets": 4,
+        "likes": 13,
+        "bookmarks": 5,
+        "quotes": 4,
+        "created_at": "Thu Aug 13 12:06:00 +0000 2026",
+        "created_timestamp": 1786622760,
+        "possibly_sensitive": false,
+        "views": 13021,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "replying_to_status": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "2087782779367071744",
+              "url": "https://pbs.twimg.com/media/HPlLYFRaIAAX1Gw.jpg?name=orig",
+              "width": 3840,
+              "height": 2160
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "2087782779367071744",
+              "url": "https://pbs.twimg.com/media/HPlLYFRaIAAX1Gw.jpg?name=orig",
+              "width": 3840,
+              "height": 2160
+            }
+          ]
+        },
+        "twitter_card": "summary_large_image",
+        "color": null,
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "phoenix_dir/2099876174587724072": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/phoenix_dir/status/2099876174587724072",
+      "id": "2099876174587724072",
+      "text": "The @Boost_DAO LUNA–FUEL LP moves above 130% APR this week.\n\nHere are the top Liquidity Alliance APRs on Terra.",
+      "raw_text": {
+        "text": "The @Boost_DAO LUNA–FUEL LP moves above 130% APR this week.\n\nHere are the top Liquidity Alliance APRs on Terra. https://t.co/IuYis93NoG",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              4,
+              14
+            ],
+            "original": "Boost_DAO",
+            "id": "1851493298646437888"
+          },
+          {
+            "type": "media",
+            "indices": [
+              112,
+              135
+            ],
+            "id": "2099876166895325184",
+            "display": "pic.x.com/IuYis93NoG",
+            "original": "https://t.co/IuYis93NoG",
+            "replacement": "https://x.com/phoenix_dir/status/2099876174587724072/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "phoenix_dir",
+        "url": "https://x.com/phoenix_dir",
+        "id": "1801589309461368832",
+        "followers": 3263,
+        "following": 11,
+        "likes": 182,
+        "media_count": 152,
+        "name": "Terra Phoenix",
+        "description": "Infrastructure for Decentralized Economies. Powered by $LUNA",
+        "raw_description": {
+          "text": "Infrastructure for Decentralized Economies. Powered by $LUNA",
+          "facets": []
+        },
+        "location": "Global",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1801589309461368832/1772018757",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2026619666337042432/WQnxOUVP_200x200.jpg",
+        "joined": "Fri Jun 14 12:15:55 +0000 2024",
+        "protected": false,
+        "website": {
+          "url": "https://phoenix.money/",
+          "display_url": "phoenix.money"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 4,
+      "retweets": 7,
+      "likes": 38,
+      "bookmarks": 1,
+      "quotes": 0,
+      "created_at": "Tue Sep 15 15:01:08 +0000 2026",
+      "created_timestamp": 1789484468,
+      "possibly_sensitive": false,
+      "views": 6125,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2099876166895325184",
+            "url": "https://pbs.twimg.com/media/HSRCP4ga0AAz53V.jpg?name=orig",
+            "width": 3200,
+            "height": 1600,
+            "tagged_users": [
+              {
+                "id": "1686871394204721154",
+                "name": "PixeLions DAO",
+                "screen_name": "PixeLionsDAO"
+              },
+              {
+                "id": "1410977953203302405",
+                "name": "Astroport ✦",
+                "screen_name": "astroport_fi"
+              }
+            ]
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2099876166895325184",
+            "url": "https://pbs.twimg.com/media/HSRCP4ga0AAz53V.jpg?name=orig",
+            "width": 3200,
+            "height": 1600,
+            "tagged_users": [
+              {
+                "id": "1686871394204721154",
+                "name": "PixeLions DAO",
+                "screen_name": "PixeLionsDAO"
+              },
+              {
+                "id": "1410977953203302405",
+                "name": "Astroport ✦",
+                "screen_name": "astroport_fi"
+              }
+            ]
+          }
+        ]
+      },
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "phoenix_dir/2102745095539957810": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/phoenix_dir/status/2102745095539957810",
+      "id": "2102745095539957810",
+      "text": "Terra Liquidity Alliance has some strong APRs across the board.\n\nThe $LUNA - $FUEL LP from @Boost_DAO takes top position this week.",
+      "raw_text": {
+        "text": "Terra Liquidity Alliance has some strong APRs across the board.\n\nThe $LUNA - $FUEL LP from @Boost_DAO takes top position this week. https://t.co/HIdEJORn9c",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "facets": [
+          {
+            "type": "symbol",
+            "indices": [
+              69,
+              74
+            ],
+            "original": "LUNA"
+          },
+          {
+            "type": "symbol",
+            "indices": [
+              77,
+              82
+            ],
+            "original": "FUEL"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              91,
+              101
+            ],
+            "original": "Boost_DAO",
+            "id": "1851493298646437888"
+          },
+          {
+            "type": "media",
+            "indices": [
+              132,
+              155
+            ],
+            "id": "2102745088170618881",
+            "display": "pic.x.com/HIdEJORn9c",
+            "original": "https://t.co/HIdEJORn9c",
+            "replacement": "https://x.com/phoenix_dir/status/2102745095539957810/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "phoenix_dir",
+        "url": "https://x.com/phoenix_dir",
+        "id": "1801589309461368832",
+        "followers": 3263,
+        "following": 11,
+        "likes": 182,
+        "media_count": 152,
+        "name": "Terra Phoenix",
+        "description": "Infrastructure for Decentralized Economies. Powered by $LUNA",
+        "raw_description": {
+          "text": "Infrastructure for Decentralized Economies. Powered by $LUNA",
+          "facets": []
+        },
+        "location": "Global",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1801589309461368832/1772018757",
+        "avatar_url": "https://pbs.twimg.com/profile_images/2026619666337042432/WQnxOUVP_200x200.jpg",
+        "joined": "Fri Jun 14 12:15:55 +0000 2024",
+        "protected": false,
+        "website": {
+          "url": "https://phoenix.money/",
+          "display_url": "phoenix.money"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 3,
+      "retweets": 10,
+      "likes": 55,
+      "bookmarks": 2,
+      "quotes": 2,
+      "created_at": "Wed Sep 23 13:01:12 +0000 2026",
+      "created_timestamp": 1790168472,
+      "possibly_sensitive": false,
+      "views": 9863,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "2102745088170618881",
+            "url": "https://pbs.twimg.com/media/HS5zhFGbcAEzxxp.jpg?name=orig",
+            "width": 3200,
+            "height": 1600,
+            "tagged_users": [
+              {
+                "id": "1686871394204721154",
+                "name": "PixeLions DAO",
+                "screen_name": "PixeLionsDAO"
+              },
+              {
+                "id": "1410977953203302405",
+                "name": "Astroport ✦",
+                "screen_name": "astroport_fi"
+              }
+            ]
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "2102745088170618881",
+            "url": "https://pbs.twimg.com/media/HS5zhFGbcAEzxxp.jpg?name=orig",
+            "width": 3200,
+            "height": 1600,
+            "tagged_users": [
+              {
+                "id": "1686871394204721154",
+                "name": "PixeLions DAO",
+                "screen_name": "PixeLionsDAO"
+              },
+              {
+                "id": "1410977953203302405",
+                "name": "Astroport ✦",
+                "screen_name": "astroport_fi"
+              }
+            ]
+          }
+        ]
+      },
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "0xphilipp/1998742989867299246": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/0xphilipp/status/1998742989867299246",
+      "id": "1998742989867299246",
+      "text": "@phoenix_dir @Boost_DAO",
+      "raw_text": {
+        "text": "@phoenix_dir @Boost_DAO https://t.co/VdyZhVyYjD",
+        "display_text_range": [
+          23,
+          23
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              0,
+              12
+            ],
+            "original": "phoenix_dir",
+            "id": "1801589309461368832"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              13,
+              23
+            ],
+            "original": "Boost_DAO",
+            "id": "1851493298646437888"
+          },
+          {
+            "type": "media",
+            "indices": [
+              24,
+              47
+            ],
+            "id": "1998742982392983552",
+            "display": "pic.x.com/VdyZhVyYjD",
+            "original": "https://t.co/VdyZhVyYjD",
+            "replacement": "https://x.com/0xphilipp/status/1998742989867299246/photo/1"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "0xphilipp",
+        "url": "https://x.com/0xphilipp",
+        "id": "348708884",
+        "followers": 365,
+        "following": 193,
+        "likes": 1569,
+        "media_count": 51,
+        "name": "philipp",
+        "description": "",
+        "raw_description": {
+          "text": "",
+          "facets": []
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/348708884/1766748294",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1798022006438244352/H8mQpYbY_200x200.jpg",
+        "joined": "Thu Aug 04 21:39:35 +0000 2011",
+        "protected": false,
+        "website": null,
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 0,
+      "retweets": 1,
+      "likes": 5,
+      "bookmarks": 0,
+      "quotes": 0,
+      "created_at": "Wed Dec 10 13:13:58 +0000 2025",
+      "created_timestamp": 1765372438,
+      "possibly_sensitive": false,
+      "views": 316,
+      "is_note_tweet": false,
+      "community_note": null,
+      "lang": null,
+      "replying_to": "phoenix_dir",
+      "replying_to_status": "1998709345811575012",
+      "media": {
+        "all": [
+          {
+            "id": "1998742982392983552",
+            "url": "https://video.twimg.com/tweet_video/G7z2JxbWsAA768c.mp4",
+            "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/G7z2JxbWsAA768c.jpg",
+            "duration": 0,
+            "width": 400,
+            "height": 224,
+            "format": "video/mp4",
+            "type": "gif",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/tweet_video/G7z2JxbWsAA768c.mp4",
+                "bitrate": 0,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null,
+            "variants": [
+              {
+                "url": "https://video.twimg.com/tweet_video/G7z2JxbWsAA768c.mp4",
+                "bitrate": 0,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ],
+        "videos": [
+          {
+            "id": "1998742982392983552",
+            "url": "https://video.twimg.com/tweet_video/G7z2JxbWsAA768c.mp4",
+            "thumbnail_url": "https://pbs.twimg.com/tweet_video_thumb/G7z2JxbWsAA768c.jpg",
+            "duration": 0,
+            "width": 400,
+            "height": 224,
+            "format": "video/mp4",
+            "type": "gif",
+            "formats": [
+              {
+                "url": "https://video.twimg.com/tweet_video/G7z2JxbWsAA768c.mp4",
+                "bitrate": 0,
+                "container": "mp4",
+                "codec": "h264"
+              }
+            ],
+            "publisher": null,
+            "variants": [
+              {
+                "url": "https://video.twimg.com/tweet_video/G7z2JxbWsAA768c.mp4",
+                "bitrate": 0,
+                "content_type": "video/mp4"
+              }
+            ]
+          }
+        ]
+      },
+      "source": "Twitter Web App",
+      "twitter_card": "player",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "AirdropGlideApp/1859220158327234895": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/AirdropGlideApp/status/1859220158327234895",
+      "id": "1859220158327234895",
+      "text": "#DeFi101: $ASTRO Yield\n\nDid you know you can get up to 37.4% APR on your ASTRO with @Boost_DAO?\n\nVote for the BOOST-YIELD LP on @astroport_fi, and the ASTRO rewards emissions are redistributed to voters by the DAO!\n\nGuide:\n\n1) Get #vxASTRO by staking your $ASTRO for $xASTRO first, and then locking it at:\n\nhttps://app.astroport.fi/governance\n\n2) Vote for the BOOST-YIELD LP:\n\nhttps://app.astroport.fi/governance\n\n3) IMPORTANT: Join my team for a 20% boost:\n\nSend any amount of ASTRO from your Neutron wallet to yourself on the same wallet with the memo:\n\nboost: glide\n\nThis registers you as part of the team, for the boost!\n\n4) Wait for rewards to be airdropped to your wallet!\n\nMore info: https://www.boostdao.io/\n\nGood luck!\n\nDisclaimer:\nDon’t invest unless you’re prepared to lose all the money you invest. This is a high-risk investment and you should not expect to be protected if something goes wrong. Take 2 mins to learn more.",
+      "raw_text": {
+        "text": "#DeFi101: $ASTRO Yield\n\nDid you know you can get up to 37.4% APR on your ASTRO with @Boost_DAO?\n\nVote for the BOOST-YIELD LP on @astroport_fi, and the ASTRO rewards emissions are redistributed to voters by the DAO!\n\nGuide:\n\n1) Get #vxASTRO by staking your $ASTRO for $xASTRO first, and then locking it at:\n\nhttps://t.co/1L4n7nvCH9\n\n2) Vote for the BOOST-YIELD LP:\n\nhttps://t.co/1L4n7nvCH9\n\n3) IMPORTANT: Join my team for a 20% boost:\n\nSend any amount of ASTRO from your Neutron wallet to yourself on the same wallet with the memo:\n\nboost: glide\n\nThis registers you as part of the team, for the boost!\n\n4) Wait for rewards to be airdropped to your wallet!\n\nMore info: https://t.co/MG6N79y2ey\n\nGood luck!\n\nDisclaimer:\nDon’t invest unless you’re prepared to lose all the money you invest. This is a high-risk investment and you should not expect to be protected if something goes wrong. Take 2 mins to learn more.",
+        "display_text_range": [
+          0,
+          910
+        ],
+        "facets": [
+          {
+            "type": "hashtag",
+            "indices": [
+              0,
+              8
+            ],
+            "original": "DeFi101"
+          },
+          {
+            "type": "symbol",
+            "indices": [
+              10,
+              16
+            ],
+            "original": "ASTRO"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              84,
+              94
+            ],
+            "original": "Boost_DAO",
+            "id": "1851493298646437888"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              128,
+              141
+            ],
+            "original": "astroport_fi",
+            "id": "1410977953203302405"
+          },
+          {
+            "type": "hashtag",
+            "indices": [
+              231,
+              239
+            ],
+            "original": "vxASTRO"
+          },
+          {
+            "type": "symbol",
+            "indices": [
+              256,
+              262
+            ],
+            "original": "ASTRO"
+          },
+          {
+            "type": "symbol",
+            "indices": [
+              267,
+              274
+            ],
+            "original": "xASTRO"
+          },
+          {
+            "type": "media",
+            "indices": [
+              275,
+              298
+            ],
+            "id": "1859218760747388928",
+            "display": "pic.x.com/uib6YgA2EM",
+            "original": "https://t.co/uib6YgA2EM",
+            "replacement": "https://x.com/AirdropGlideapp/status/1859220158327234895/photo/1"
+          },
+          {
+            "type": "url",
+            "indices": [
+              307,
+              330
+            ],
+            "original": "https://t.co/1L4n7nvCH9",
+            "replacement": "https://app.astroport.fi/governance",
+            "display": "app.astroport.fi/governance"
+          },
+          {
+            "type": "url",
+            "indices": [
+              365,
+              388
+            ],
+            "original": "https://t.co/1L4n7nvCH9",
+            "replacement": "https://app.astroport.fi/governance",
+            "display": "app.astroport.fi/governance"
+          },
+          {
+            "type": "url",
+            "indices": [
+              667,
+              690
+            ],
+            "original": "https://t.co/MG6N79y2ey",
+            "replacement": "https://www.boostdao.io/",
+            "display": "boostdao.io"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "AirdropGlideApp",
+        "url": "https://x.com/AirdropGlideApp",
+        "id": "1529095175569608704",
+        "followers": 32216,
+        "following": 2978,
+        "likes": 51366,
+        "media_count": 3499,
+        "name": "Ed | AirdropGlideApp",
+        "description": "I'm Ed. I made https://airdropbeta.glide.page/ to track all the airdrops.",
+        "raw_description": {
+          "text": "I'm Ed. I made https://t.co/l38Ae5P00G to track all the airdrops.",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                15,
+                38
+              ],
+              "original": "https://t.co/l38Ae5P00G",
+              "replacement": "https://airdropbeta.glide.page/",
+              "display": "airdropbeta.glide.page"
+            }
+          ]
+        },
+        "location": "",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1529095175569608704/1754835377",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1954547345963593728/auQMlDH__200x200.jpg",
+        "joined": "Tue May 24 13:41:35 +0000 2022",
+        "protected": false,
+        "website": {
+          "url": "https://linktr.ee/airdropglideapp",
+          "display_url": "linktr.ee/airdropglideapp"
+        },
+        "verification": {
+          "verified": true,
+          "verified_at": null,
+          "type": "individual"
+        },
+        "avatar_color": null
+      },
+      "replies": 2,
+      "retweets": 1,
+      "likes": 14,
+      "bookmarks": 3,
+      "quotes": 0,
+      "created_at": "Wed Nov 20 13:00:03 +0000 2024",
+      "created_timestamp": 1732107603,
+      "possibly_sensitive": false,
+      "views": 3013,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "media": {
+        "all": [
+          {
+            "type": "photo",
+            "id": "1859218760747388928",
+            "url": "https://pbs.twimg.com/media/Gc1FnMIXEAAIsJ5.jpg?name=orig",
+            "width": 1768,
+            "height": 1807
+          }
+        ],
+        "photos": [
+          {
+            "type": "photo",
+            "id": "1859218760747388928",
+            "url": "https://pbs.twimg.com/media/Gc1FnMIXEAAIsJ5.jpg?name=orig",
+            "width": 1768,
+            "height": 1807
+          }
+        ]
+      },
+      "twitter_card": "summary_large_image",
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  },
+  "NucleusCouncil/1858533606769000925": {
+    "code": 200,
+    "message": "OK",
+    "tweet": {
+      "url": "https://x.com/NucleusCouncil/status/1858533606769000925",
+      "id": "1858533606769000925",
+      "text": "Boost DAO is formed by a committed group of @astroport_fi enthusiasts interested in locking up  $astro supply long term.\n\nTheir model forms a new style of AstroWars voting, in which voters are rewarded for incentivizing their closed liquidity pool; BOOST-YIELD.\n\nSome members of NCoS have aligned themselves with @Boost_DAO, and thus we have been given a team code: ncos.\n\nFor more info on this $astro strategy & others, come to our tg and chat with some of the most experienced Astroport users in Cosmos.",
+      "raw_text": {
+        "text": "Boost DAO is formed by a committed group of @astroport_fi enthusiasts interested in locking up  $astro supply long term.\n\nTheir model forms a new style of AstroWars voting, in which voters are rewarded for incentivizing their closed liquidity pool; BOOST-YIELD.\n\nSome members of NCoS have aligned themselves with @Boost_DAO, and thus we have been given a team code: ncos.\n\nFor more info on this $astro strategy & others, come to our tg and chat with some of the most experienced Astroport users in Cosmos.",
+        "display_text_range": [
+          0,
+          505
+        ],
+        "facets": [
+          {
+            "type": "mention",
+            "indices": [
+              44,
+              57
+            ],
+            "original": "astroport_fi",
+            "id": "1410977953203302405"
+          },
+          {
+            "type": "symbol",
+            "indices": [
+              96,
+              102
+            ],
+            "original": "astro"
+          },
+          {
+            "type": "mention",
+            "indices": [
+              313,
+              323
+            ],
+            "original": "Boost_DAO",
+            "id": "1851493298646437888"
+          },
+          {
+            "type": "symbol",
+            "indices": [
+              395,
+              401
+            ],
+            "original": "astro"
+          }
+        ]
+      },
+      "author": {
+        "screen_name": "NucleusCouncil",
+        "url": "https://x.com/NucleusCouncil",
+        "id": "1696821734966513665",
+        "followers": 1242,
+        "following": 294,
+        "likes": 5968,
+        "media_count": 676,
+        "name": "Nucleus - Council of Scientists",
+        "description": "Nucleus is a collection of Scientists that have a passion to govern |Pixel Art NFT| Stake to vote & learn. 🧬🧪 https://t.me/NucleusCouncil #AstroWars $astro",
+        "raw_description": {
+          "text": "Nucleus is a collection of Scientists that have a passion to govern |Pixel Art NFT| Stake to vote & learn. 🧬🧪 https://t.co/yxu3pQO5Mp #AstroWars $astro",
+          "facets": [
+            {
+              "type": "url",
+              "indices": [
+                110,
+                133
+              ],
+              "original": "https://t.co/yxu3pQO5Mp",
+              "replacement": "https://t.me/NucleusCouncil",
+              "display": "t.me/NucleusCouncil"
+            }
+          ]
+        },
+        "location": "Laboratory 01",
+        "banner_url": "https://pbs.twimg.com/profile_banners/1696821734966513665/1695752040",
+        "avatar_url": "https://pbs.twimg.com/profile_images/1766876513050177536/ltRMi1QV_200x200.jpg",
+        "joined": "Wed Aug 30 09:47:00 +0000 2023",
+        "protected": false,
+        "website": {
+          "url": "https://www.stargaze.zone/m/nucleuscouncil/tokens?sort=price_asc",
+          "display_url": "stargaze.zone/m/nucleuscounc…"
+        },
+        "verification": {
+          "verified": false,
+          "verified_at": null,
+          "type": null
+        },
+        "avatar_color": null
+      },
+      "replies": 2,
+      "retweets": 3,
+      "likes": 17,
+      "bookmarks": 0,
+      "quotes": 0,
+      "created_at": "Mon Nov 18 15:31:56 +0000 2024",
+      "created_timestamp": 1731943916,
+      "views": 950,
+      "is_note_tweet": true,
+      "community_note": null,
+      "lang": "en",
+      "replying_to": null,
+      "replying_to_status": null,
+      "quote": {
+        "url": "https://x.com/Boost_DAO/status/1858415627741876633",
+        "id": "1858415627741876633",
+        "text": "As dedicated supporters of the Astroport ecosystem, we have completed an initial acquisition of ten @NucleusCouncil NFTs.\n\nWe are currently in discussions with the Nucleus Council DAO regarding an OTC trade, utilizing $xASTRO, for an additional batch of Scientist NFTs.",
+        "raw_text": {
+          "text": "As dedicated supporters of the Astroport ecosystem, we have completed an initial acquisition of ten @NucleusCouncil NFTs.\n\nWe are currently in discussions with the Nucleus Council DAO regarding an OTC trade, utilizing $xASTRO, for an additional batch of Scientist NFTs. https://t.co/zx00NEkfRU",
+          "display_text_range": [
+            0,
+            269
+          ],
+          "facets": [
+            {
+              "type": "mention",
+              "indices": [
+                100,
+                115
+              ],
+              "original": "NucleusCouncil",
+              "id": "1696821734966513665"
+            },
+            {
+              "type": "symbol",
+              "indices": [
+                218,
+                225
+              ],
+              "original": "xASTRO"
+            },
+            {
+              "type": "media",
+              "indices": [
+                270,
+                293
+              ],
+              "id": "1858414442565779456",
+              "display": "pic.x.com/zx00NEkfRU",
+              "original": "https://t.co/zx00NEkfRU",
+              "replacement": "https://x.com/Boost_DAO/status/1858415627741876633/photo/1"
+            }
+          ]
+        },
+        "author": {
+          "screen_name": "Boost_DAO",
+          "url": "https://x.com/Boost_DAO",
+          "id": "1851493298646437888",
+          "followers": 242,
+          "following": 17,
+          "likes": 199,
+          "media_count": 77,
+          "name": "Boost DAO",
+          "description": "Ignite OTC desk & token launchpad:  https://www.boostdao.io/ignite",
+          "raw_description": {
+            "text": "Ignite OTC desk & token launchpad:  https://t.co/c8JCOcYRA7",
+            "facets": [
+              {
+                "type": "url",
+                "indices": [
+                  36,
+                  59
+                ],
+                "original": "https://t.co/c8JCOcYRA7",
+                "replacement": "https://www.boostdao.io/ignite",
+                "display": "boostdao.io/ignite"
+              }
+            ]
+          },
+          "location": "Cosmos",
+          "banner_url": "https://pbs.twimg.com/profile_banners/1851493298646437888/1737726073",
+          "avatar_url": "https://pbs.twimg.com/profile_images/1853235104241664000/g1qv-s8r_200x200.jpg",
+          "joined": "Wed Oct 30 05:17:08 +0000 2024",
+          "protected": false,
+          "website": {
+            "url": "https://www.boostdao.io/",
+            "display_url": "boostdao.io"
+          },
+          "verification": {
+            "verified": true,
+            "verified_at": null,
+            "type": "individual"
+          },
+          "avatar_color": null
+        },
+        "replies": 2,
+        "retweets": 1,
+        "likes": 12,
+        "bookmarks": 0,
+        "quotes": 1,
+        "created_at": "Mon Nov 18 07:43:08 +0000 2024",
+        "created_timestamp": 1731915788,
+        "possibly_sensitive": false,
+        "views": 1293,
+        "is_note_tweet": false,
+        "community_note": null,
+        "lang": "en",
+        "replying_to": null,
+        "replying_to_status": null,
+        "media": {
+          "all": [
+            {
+              "type": "photo",
+              "id": "1858414442565779456",
+              "url": "https://pbs.twimg.com/media/GcpqFtaWwAAB2V0.jpg?name=orig",
+              "width": 1600,
+              "height": 900,
+              "tagged_users": [
+                {
+                  "id": "1410977953203302405",
+                  "name": "Astroport ✦",
+                  "screen_name": "astroport_fi"
+                }
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "type": "photo",
+              "id": "1858414442565779456",
+              "url": "https://pbs.twimg.com/media/GcpqFtaWwAAB2V0.jpg?name=orig",
+              "width": 1600,
+              "height": 900,
+              "tagged_users": [
+                {
+                  "id": "1410977953203302405",
+                  "name": "Astroport ✦",
+                  "screen_name": "astroport_fi"
+                }
+              ]
+            }
+          ]
+        },
+        "twitter_card": "summary_large_image",
+        "color": null,
+        "provider": "twitter",
+        "reposted_by": null
+      },
+      "color": null,
+      "provider": "twitter",
+      "reposted_by": null
+    }
+  }
+}
