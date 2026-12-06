@@ -1,0 +1,277 @@
+{
+  "captured_utc": "2026-12-06",
+  "identical_bytecode_pairs": [
+    {
+      "terra_code_id": 3391,
+      "terra_creator": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
+      "neutron_code_id": 2596,
+      "neutron_creator": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "contract": "ve3-zapper 1.6.1",
+      "sha256": "95fa41fce3c18881a30b054ec3eb575d874c93d5063d45154a21b83ba1ccb837"
+    },
+    {
+      "terra_code_id": 3453,
+      "terra_creator": "terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z",
+      "neutron_code_id": 2934,
+      "neutron_creator": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "sha256": "4cac4ebe2627f72ec8ef35f88ac4ae75f8783e7e1b05e36c3a21665f78ce79ff"
+    },
+    {
+      "terra_code_id": 3455,
+      "terra_creator": "terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z",
+      "neutron_code_id": 2976,
+      "neutron_creator": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "sha256": "5c4941123149b75760d3569cb6886ed9b7ca0130eb9ba1a0f2b66788824c0677"
+    },
+    {
+      "terra_code_id": 3456,
+      "terra_creator": "terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z",
+      "neutron_code_id": 2975,
+      "neutron_creator": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "sha256": "2b7a849a8b4b32a898f1bb5f52d247e245c7f6e8d84f6d946ebd1fbf15aef77b"
+    },
+    {
+      "terra_code_id": 3487,
+      "terra_creator": "terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z",
+      "neutron_code_id": 3048,
+      "neutron_creator": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "sha256": "044a0fffe83fcc42ab099c0f7be2d721bc8a3b4c8eb887bfd14cdb2bbeac74dc"
+    },
+    {
+      "terra_code_id": 3488,
+      "terra_creator": "terra18xcx0vq9szk4kczgk289g3l9t9yt70t4ygkg9z",
+      "neutron_code_id": 3049,
+      "neutron_creator": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "sha256": "b75aae96ebc403d5e8e4bb3b9c280df62f7ee2ac264be8162f1f4340678d81f2"
+    },
+    {
+      "terra_code_id": 3787,
+      "terra_creator": "terra1rppeahhmtvy4fs9xr9zkjrf4xs9ak4ygy62slq",
+      "neutron_code_id": 4982,
+      "neutron_creator": "neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy",
+      "sha256": "a9f295919d5155bc2e7444df0a712e9f3bb4a94172d3c9521d668e3b641793b0"
+    }
+  ],
+  "all_archived_wasm_binaries": {
+    "neutron_2596.wasm": {
+      "size_bytes": 604136,
+      "sha256": "95fa41fce3c18881a30b054ec3eb575d874c93d5063d45154a21b83ba1ccb837"
+    },
+    "neutron_2597.wasm": {
+      "size_bytes": 243453,
+      "sha256": "c887cd491835c56ba9717c40b0ca3ec77c367bc3140b3a55d0c9ae055d453a9a"
+    },
+    "neutron_2598.wasm": {
+      "size_bytes": 651528,
+      "sha256": "032327899bc9c6c74732c54a12e378488705d9bb0483eac8d97fbb904b43e974"
+    },
+    "neutron_2643.wasm": {
+      "size_bytes": 653238,
+      "sha256": "eaeb7b3eb24ff61a14af82b9b5dea7cf1b6a1aa0c6c9fc766df4d1bd30290249"
+    },
+    "neutron_2655.wasm": {
+      "size_bytes": 653314,
+      "sha256": "4e9c522a0bd6ea91bb2c0612764dbc784054f0b3b0753cdfae3c3569d58455d9"
+    },
+    "neutron_2661.wasm": {
+      "size_bytes": 657004,
+      "sha256": "4ef936465ceacf5cc430a4089d945e11d410e26182b5765f684793e7496d5b8e"
+    },
+    "neutron_2760.wasm": {
+      "size_bytes": 657722,
+      "sha256": "1a330ec2ceb799cf4b57d56d4901e34b51382d65e25b1da88089078536447eaf"
+    },
+    "neutron_2882.wasm": {
+      "size_bytes": 360585,
+      "sha256": "52cd21212c4753afa6fba2b775721945b47ad21d3e8af7ced55b44d0d1fcb8d5"
+    },
+    "neutron_2883.wasm": {
+      "size_bytes": 361133,
+      "sha256": "06ab463e8c319bcb55c21bd75cf28a9108bcba2d52a0b520ad5edfae7e033d08"
+    },
+    "neutron_2886.wasm": {
+      "size_bytes": 361081,
+      "sha256": "b980777459e6ba04a027c949c451db67956014f979e2b66f969799fc1ff2cf8f"
+    },
+    "neutron_2887.wasm": {
+      "size_bytes": 361393,
+      "sha256": "0db75ff1205775a9405e8408712af919456c9cbb51b380a3e89a292b3a80183c"
+    },
+    "neutron_2934.wasm": {
+      "size_bytes": 434795,
+      "sha256": "4cac4ebe2627f72ec8ef35f88ac4ae75f8783e7e1b05e36c3a21665f78ce79ff"
+    },
+    "neutron_2975.wasm": {
+      "size_bytes": 658392,
+      "sha256": "2b7a849a8b4b32a898f1bb5f52d247e245c7f6e8d84f6d946ebd1fbf15aef77b"
+    },
+    "neutron_2976.wasm": {
+      "size_bytes": 435547,
+      "sha256": "5c4941123149b75760d3569cb6886ed9b7ca0130eb9ba1a0f2b66788824c0677"
+    },
+    "neutron_3048.wasm": {
+      "size_bytes": 685290,
+      "sha256": "044a0fffe83fcc42ab099c0f7be2d721bc8a3b4c8eb887bfd14cdb2bbeac74dc"
+    },
+    "neutron_3049.wasm": {
+      "size_bytes": 480168,
+      "sha256": "b75aae96ebc403d5e8e4bb3b9c280df62f7ee2ac264be8162f1f4340678d81f2"
+    },
+    "neutron_4314.wasm": {
+      "size_bytes": 243744,
+      "sha256": "beb0bed33f177078681826629663c729ef0a5d61b34447be9f6d8c58309ac026"
+    },
+    "neutron_4982.wasm": {
+      "size_bytes": 691153,
+      "sha256": "a9f295919d5155bc2e7444df0a712e9f3bb4a94172d3c9521d668e3b641793b0"
+    },
+    "terra_1160.wasm": {
+      "size_bytes": 556585,
+      "sha256": "da06868a5558526b1afcdf4270f9d0b5a7477186c663ac3d10d1112f8170b293"
+    },
+    "terra_2726.wasm": {
+      "size_bytes": 558942,
+      "sha256": "97ce00513d6913bc78470f85032854c034e6785967c530f168ed1895cba711a1"
+    },
+    "terra_3121.wasm": {
+      "size_bytes": 241551,
+      "sha256": "99bebb1ea63e2eca916ea3a16e87ea3a2147126b8755b29530a766bd3142b06b"
+    },
+    "terra_3223.wasm": {
+      "size_bytes": 617146,
+      "sha256": "3410f9f4c5a8f62b796df9d3bf25a06fe8bcd6c80e1ddd0aed82d6decb820f82"
+    },
+    "terra_3347.wasm": {
+      "size_bytes": 636389,
+      "sha256": "65caae5710378845a21477c4285fb28ef6e0fc9eef02350242b4fca6df2f54cd"
+    },
+    "terra_3390.wasm": {
+      "size_bytes": 601934,
+      "sha256": "cf4aaadf96e4f63b98c7c7f5ea3d93d041d25640bb589bc4ccc019c66408c0b6"
+    },
+    "terra_3391.wasm": {
+      "size_bytes": 604136,
+      "sha256": "95fa41fce3c18881a30b054ec3eb575d874c93d5063d45154a21b83ba1ccb837"
+    },
+    "terra_3452.wasm": {
+      "size_bytes": 657100,
+      "sha256": "e6287c79ffa076723c5dc35e7ceddcafdb9ca4384f94fa90cc3c60982b2d7b21"
+    },
+    "terra_3453.wasm": {
+      "size_bytes": 434795,
+      "sha256": "4cac4ebe2627f72ec8ef35f88ac4ae75f8783e7e1b05e36c3a21665f78ce79ff"
+    },
+    "terra_3455.wasm": {
+      "size_bytes": 435547,
+      "sha256": "5c4941123149b75760d3569cb6886ed9b7ca0130eb9ba1a0f2b66788824c0677"
+    },
+    "terra_3456.wasm": {
+      "size_bytes": 658392,
+      "sha256": "2b7a849a8b4b32a898f1bb5f52d247e245c7f6e8d84f6d946ebd1fbf15aef77b"
+    },
+    "terra_3487.wasm": {
+      "size_bytes": 685290,
+      "sha256": "044a0fffe83fcc42ab099c0f7be2d721bc8a3b4c8eb887bfd14cdb2bbeac74dc"
+    },
+    "terra_3488.wasm": {
+      "size_bytes": 480168,
+      "sha256": "b75aae96ebc403d5e8e4bb3b9c280df62f7ee2ac264be8162f1f4340678d81f2"
+    },
+    "terra_3675.wasm": {
+      "size_bytes": 243744,
+      "sha256": "beb0bed33f177078681826629663c729ef0a5d61b34447be9f6d8c58309ac026"
+    },
+    "terra_3677.wasm": {
+      "size_bytes": 488559,
+      "sha256": "f06c1eaf363f41950fcdd94006f92d367b442417cf37c3b33ec3892e476b4a68"
+    },
+    "terra_3745.wasm": {
+      "size_bytes": 253363,
+      "sha256": "d77f1bc1601df8657e5db0531293192a91846a15ab4d09e15adf7ce7e53ab641"
+    },
+    "terra_3778.wasm": {
+      "size_bytes": 559194,
+      "sha256": "4120ac051446134526d1896d79ce4e6268bf369b8f05b6def0d47003fe747c23"
+    },
+    "terra_3787.wasm": {
+      "size_bytes": 691153,
+      "sha256": "a9f295919d5155bc2e7444df0a712e9f3bb4a94172d3c9521d668e3b641793b0"
+    },
+    "terra_3843.wasm": {
+      "size_bytes": 286061,
+      "sha256": "16af6ea249def8d44d85e74aa77ef8c0656d004ce68a3aeb596612d935b7c870"
+    },
+    "terra_3844.wasm": {
+      "size_bytes": 354956,
+      "sha256": "58d985f62be733f71011e90016024a2a2e3265524191888d8e97c1917768d9f9"
+    },
+    "terra_3845.wasm": {
+      "size_bytes": 614707,
+      "sha256": "2ec66c22ad202992fc892c771ea46e707b7065a6d1b09e456974ce8fbdcb41b2"
+    },
+    "terra_3995.wasm": {
+      "size_bytes": 724155,
+      "sha256": "5346b4e3ad03e2abecda8ea745689fc526bef06449666a47ad383a2fae40a20c"
+    },
+    "terra_3997.wasm": {
+      "size_bytes": 390103,
+      "sha256": "db3fd14bb0b21d55afb6cd49fd93bd1ae3c7b5b3f985a70dc29d7d9b4ed80124"
+    },
+    "terra_4006.wasm": {
+      "size_bytes": 271496,
+      "sha256": "a494c0e156758db8b349149a1d2dbfa86177b7faa737b6f0f0e4803105d1a4f5"
+    },
+    "terra_4009.wasm": {
+      "size_bytes": 332670,
+      "sha256": "51827cc29ed8262329b289b799b731c919dd4f57d3bb16555b9a9f5eac72fafc"
+    },
+    "terra_4012.wasm": {
+      "size_bytes": 369444,
+      "sha256": "13c5f26fa3a0b885184557485cdd40b9198329508b5573a86d4718dee8fb54df"
+    },
+    "terra_4014.wasm": {
+      "size_bytes": 422444,
+      "sha256": "162ad82316093a0786323480267e2b0cf1face2b76af65ce05c6e79f260b0fb4"
+    },
+    "terra_4017.wasm": {
+      "size_bytes": 440298,
+      "sha256": "47407676e7d58a5d2716e585148d528f3a7121badaa2e1fee611c9f2333ac08c"
+    },
+    "terra_4020.wasm": {
+      "size_bytes": 516002,
+      "sha256": "a13ae297e976a98ac966120f5c85908b34c47c6247e86fa79f12fa9353688a5d"
+    },
+    "terra_4036.wasm": {
+      "size_bytes": 333760,
+      "sha256": "595d13688f8df6038ee546891e7e658ad8aa0544265feb57978aced917c8dcc3"
+    },
+    "terra_4051.wasm": {
+      "size_bytes": 640699,
+      "sha256": "8463d28acfa67b57e78b8830d41a04bc0059cb1abc49926114e2fe41c9e1f1aa"
+    },
+    "terra_4066.wasm": {
+      "size_bytes": 503921,
+      "sha256": "55b65d8bfca0a040e0f1d34bd8b379c5011b888fa140ee6f30191caef2a3af4b"
+    },
+    "terra_4091.wasm": {
+      "size_bytes": 551064,
+      "sha256": "75d3d58869149f7fecdf8d31bd56f897a288460567c5329e5167a13de3061a3c"
+    },
+    "terra_4092.wasm": {
+      "size_bytes": 633661,
+      "sha256": "1b5ca4004c4e2ef8596a7b6007aa0dd55d161331c0943f6fa149f61f77c704ae"
+    },
+    "terra_4093.wasm": {
+      "size_bytes": 390693,
+      "sha256": "a3842f92bc25b014061c36c876bd6f17bfcde7a1328ed3f77111c3d07f3e815f"
+    },
+    "terra_4094.wasm": {
+      "size_bytes": 419354,
+      "sha256": "8a1d998d3bc75008d1ec0fb3b3e402c1792cfe7db25e000539554852183de9f8"
+    },
+    "terra_4095.wasm": {
+      "size_bytes": 707066,
+      "sha256": "dc49524ac6e479d6b10cc0681c60dea5d7d6a1a81c136c0d7090616a2babf758"
+    }
+  }
+}

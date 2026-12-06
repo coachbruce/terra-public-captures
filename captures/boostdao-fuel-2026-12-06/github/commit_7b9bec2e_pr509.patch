@@ -1,0 +1,123 @@
+From 7b9bec2eb4bd3eb18103bedcc4023db79c5a9827 Mon Sep 17 00:00:00 2001
+From: Boost DAO <boost.dao@gmail.com>
+Date: Wed, 30 Oct 2024 17:39:29 +0900
+Subject: [PATCH] integrate Boost DAO tokens
+
+---
+ img/boost.png           | Bin 0 -> 5518 bytes
+ img/fuel.png            | Bin 0 -> 5523 bytes
+ img/yield.png           | Bin 0 -> 5519 bytes
+ tokenLists/neutron.json |  21 +++++++++++++++++++++
+ 4 files changed, 21 insertions(+)
+ create mode 100644 img/boost.png
+ create mode 100644 img/fuel.png
+ create mode 100644 img/yield.png
+
+diff --git a/img/boost.png b/img/boost.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..8bb84fd269eb124c7535b3165c37ccfffd45a0ed
+GIT binary patch
+literal 5518
+zcmeHKK~EDw6rO5>*a*R!fy7M0VHMJDyHK=iTPQ6^)e=*h2sgI71KqIQU3aH;!GlB(
+z#HjILylG<m0Y+{n9_+z`(SwN>Nc8SOj6XmUe6y`BMGr<VLbl0f_RW0r&Aj)$H`}>=
+zdHQ@;pf`XJ>dH=K@(3Nq?CI=)o{wfn37Vtk)SQh__iOg}9u9W*A>_ZP7G~*e?vf}Q
+z<&dNpMG|t#CZG|Dk2<C#FA<81WKq=<+_#snIIJoO?n*Ql&Y5XaQm0ldGP5#WkXM%E
+zn8J-F193+Lf-<2JcFLM=i%x=bc|~|<-8=^%OIZ-}naKtOtOQr0)D(HXTCIkvLm|Uj
+z<Rh_Ij1LREAOrysw3l@%IYHg-2ZjK4IWokSE!Cu|p<~7=6^#l_a9jX4s8f_$YO%?#
+z+abyAsjw*_aGIACn~#LTY+D$|>v%Dx*vzaiGDEJqM%~g>cO_G@Y*JV@NrKB0+o)JF
+zaT(a821(i?5+zDf2n)l(NH{nYj`Mql*cz<~6AsNP$w(7bx7#t3MSw(ws4x<ZMTR41
+zV$riLT6eG=Uoa|iiS08fG<jQnE;i1y&}nMjW7lZ7+?-L5M;*8;=6|k(A~!WKE0*T!
+ztH?ajNSWxADG+HWpvWRssYY7yPieG0{*YLrCh3a_&Iu}HL8@q!OOE3phS2@uN@I4M
+z-$ncnj+nc0m1UD#GAxf^0K6D#cmbA}s?d^QB~!YxjMGL{(&G&Dvl}wl-Rxh56H2TZ
+z&$eASlDR9J0VcXxXjlcq(2{9Mzb4^Rd7>-CBG&0RzZdb_UDY=V^$L~CH|raW<_Q6W
+z3C@E0U%#;S389|%*-Wb7Jlfib_-Yu{!khO`ZV$?#x2dO3jL);*k0G>LtDb{H##!_E
+z5E4542)#McgAkU-VC=5fxt{{E4MOhhY;CMVi)#4Bm$|KhJAUwBv$GSS=f^?U`F;#T
+zlVc$6y;VT<F@;AC9YRR+fd6%PKt@m71DdFwwg>kR^0f7|^}e_J?_Y*jw_e?Pb-PdN
+y_N#XXI*1oKzwh0VTQ9CZ?uDCcH<`^Y<Z@^L-r;uZ{yxk+U~P6{I`eFN{^k#J<RbL|
+
+literal 0
+HcmV?d00001
+
+diff --git a/img/fuel.png b/img/fuel.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..8030d1162f3b304566f1adb8c4789e1e777af353
+GIT binary patch
+literal 5523
+zcmeHKzi-n(6u$mYR3f!16NnC+)WJ}cIB}aojFS?QhDIU*wUJ0C>e$!Ds$(1b+_)W}
+zVndV(v4Mox5E6o!fes7^AtYEpu&^M87J<YcP~JHq{Q(1lg;tK_*zfMU&+onOy-V)e
+z`O=x*@S!k5sJAeYn?$G!v#TcrBOk0#4Q~6aiD?I+zGv*}xOJ>=0HN-ZR<6)W@vNwr
+z^{A|xRTA~;7N8N5#ym?_<_X1BGN&0S?(37M9M;qncOg-X6|F3(X%kB}nOZ89m8E$l
+zsd8iKu;htAP$yKzUR^gF(MxeYuL#d<nCAdwtFz){F5iNHmEvlYS|ZOk8jWaUIBME+
+zd_0*<@-cxIga{xa&Z0qOFJd@@z!1hhM~*m(tyxqv4a_*@s_D`c$Axi=Izy?gRom=_
+z6P5iDmo14x(7dcVd^{RsZec7n@nS}GnAv>E6uIOZO-tAOH(9dnkn*BMQrskQOxIS3
+z&%hS7NU}DODN)lxOc;s8W0B#Q#P675@7P>0?$Lspj<-=wdpjmy1xP|j2&0K)d?bE6
+znK-dY>rZaSmrYlxF+bBnn|E`}$4Wd)ovt+__KjA^?G?>@G=W=k{^vTVN?QZVwRK-#
+zRpE(F>cpT-fp|*+RS~I1b+VcNj83=b9|}v<Wn(VIc@dS&%C1hiblxR8j$p{%FVVCJ
+zBz_C`Kg42fDOXlde%G*4f(Zy@xD^OkV#cL4(@tj$brEOHhHOX-^m7=B*mw4?G74SR
+zPU$u;JlWb(&;S$tLNx8NY3k{$Y%Iw5$RsgTViWtQ#P3A>)~lwY(6Z3He7nWLXm1ig
+znBr{M0`8xC=_1tsx{%A1z1!<=;~lFQt;Sa0OCK+Gg+>p2s@%J4e!l$bB<wMrYYXuG
+z?Qp0Yq2~wt5yHwTgqBx2IuH_q!QGUQ?;zR6#`@dGAShbJSJtN2hpu;nuJ3w!5PGy9
+zVwoAlFqLNt-&h9J0F!yNvlAgb0RGqM0T}~r_h_L8+V0&=D9|?0Hu$~Weg86oz76^|
+z=-XY|w_k!Y&|W;ybx*JKycjU<Jb;sHAE^{(i$yd9&v3f+KX0aPvU_2?lzVu3=IReN
+Cha`Le
+
+literal 0
+HcmV?d00001
+
+diff --git a/img/yield.png b/img/yield.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..fa90b6a73a7aa39d675f61a6a0b8e81692f6f09d
+GIT binary patch
+literal 5519
+zcmeHK&rj1(9Djp_z#@o8B_=Q7P(`+`gQ2V2U~V8&M|3O^ZglM%Yv|hAzPZ9h^kS5l
+zn5ZW``3D&F;=zL)jAvqE(0Dc;#CY(cC;YaZ`+**eUW9Z>_xk<5&-=XZ&$qoB=Vwm$
+z1`Y)fLcQ7POdg?5Y(L#ypn0!%m0{@7r{_(C`d-?P@7}S#0fhW#<-#1D%bnvztr8L>
+ztw=&vMF%uO@o`HR#3e#;ku1t;g8B0N1%qWN!CZ{y!Z|%n%JTGzL1tHG3gXI=7?YUs
+zWFT(wKu{r6z*a?3P2Nf{4lfVywwh%CWJo1GpP8ydKuR!WN_C!PYqeUaHWJc|MV5=j
+zVr)3VMj}B#1kGiY3RX}x2Z14g9gYk!MMKu9tf|=M6pC7vCKx7w>(nVq4Y}B0SIv;%
+zXsY&-5ID^WlF4$Rux%E`aTm|0B-0k%O=ig@M{p%Yc6QPQ!z6`eog|n%F}1285{JQF
+zR3}LrM4&`UM#7QNAQujfgyZavDSMCRf=P>Jr6kutxpF&ZstAy1BpMlu#<)@Lcr1FN
+zN$X6u;|p3<EZcS_BMsiB&cVi6J9LWddh7^wmm4eGc(}lpnE!bmB(aeLy=o{<ekGA5
+z3aJp4+8N;L8IVMt%2XlE_@@-w9)Bn-UJ=yA1Y-pyQWB~PWs>tah#_>pxKdvoXIqH>
+z!4bWsR_$tXTE?y;m;f(E>Ry1vr>eB98Of9?E#tIS6V$j3`l*Hrc8vY2a6*eU;@M_}
+zCFm{H3^3lQLd_^>nvzTl>SX~R$rDu~1~HDt*`0{rTICuF{R*ASHu@Wc#t8w03C4i_
+z_g_Er6rui&Y$jE(9&BxLzIBY&!|NaJKI{tKUo(a;Y&`q=?&D!NU#?b9!uPlRogD~C
+z`??Xj&0&NlUaf-mpr_nT0r?Io+uq*Vd;%j{$5%ehZw;;a{RqA71~(ob=tpQ_5X02e
+z1VXE~Rsl8O^C2|W0l8N^;C~$+NTZkAJzA(<ZujmX<mJ}Ot@nGo`~GEkee3nD*SEX0
+yZ$Eo?puKpZ^RM0P87^_=8@Rdlk-2OsmqSDF4!2w9^LqA<J!U6oGLKFzT>AmB!Xl*r
+
+literal 0
+HcmV?d00001
+
+diff --git a/tokenLists/neutron.json b/tokenLists/neutron.json
+index 419ff22f..6f19405f 100644
+--- a/tokenLists/neutron.json
++++ b/tokenLists/neutron.json
+@@ -2368,6 +2368,27 @@
+     "icon": "/img/amATOM.svg",
+     "decimals": 6
+   },
++  {
++    "protocol": "Boost DAO",
++    "symbol": "BOOST",
++    "token": "factory/neutron1469px4vwyxraetx7u75r8uud3s2tsla4rgnv7rxdxkvcv0d8wejscvmjkf/boost",
++    "icon": "/img/boost.png",
++    "decimals": 6
++  },
++  {
++    "protocol": "Boost DAO",
++    "symbol": "YIELD",
++    "token": "factory/neutron1vqkzsmthv5w5zt349ylpnr9n6jkw6dqx0s2fge6dldp2eawhuahskj0fwm/yield",
++    "icon": "/img/yield.png",
++    "decimals": 6
++  },
++  {
++    "protocol": "Boost DAO",
++    "symbol": "FUEL",
++    "token": "factory/neutron1zl2htquajn50vxu5ltz0y5hf2qzvkgnjaaza2rssef268xplq6vsjuruxm/fuel",
++    "icon": "/img/fuel.png",
++    "decimals": 6
++  },
+   {
+     "protocol": "Monerium",
+     "symbol": "EURe",
