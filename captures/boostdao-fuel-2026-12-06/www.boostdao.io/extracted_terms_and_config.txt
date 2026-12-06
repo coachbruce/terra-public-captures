@@ -1,0 +1,153 @@
+=== CONFIG ===
+tion error",e);const n=[["Query failed with (6): rpc error: code = Unknown desc = failed to execute message; message index: 0: ",""],["Query failed with (6): rpc error: code = Unknown desc = ",""]];for(const a of Mr)n.push([a.base," "+(((o=a.display)==null?void 0:o.toUpperCase())||a.symbol)]);for(const[a,i]of n)e=Fg(e,a,i);e=P5(e);const r=[": execute wasm contract failed","[cosmos/cosmos-sdk@v0.47.15/x/bank/keeper/send.go:252]","[CosmWasm/wasmd@v0.53.0/x/wasm/types/tx.go:128]"];for(const a of r){const i=e.indexOf(a);i>=0&&(e=e.substring(0,i))}return e}var Tg=Object.defineProperty,D5=Object.getOwnPropertyDescriptor,E5=(e,t,n)=>t in e?Tg(e,t,{enumerable:!0,configurable:!0,writable:!0,value:n}):e[t]=n,F5=(e,t,n,r)=>{for(var o=r>1?void 0:r?D5(t,n):t,a=e.length-1,i;a>=0;a--)(i=e[a])&&(o=(r?i(t,n,o):i(o))||o);return r&&o&&Tg(t,n,o),o},Ng=(e,t,n)=>E5(e,typeof t!="symbol"?t+"":t,n);const ys={nftEndpoint:"https://nft.boostdao.io",cdnEndpoint:"https://nft-storage.b-cdn.net",apiEndpoint:"https://api.boostdao.io",admins:["neutron1j9m24k34u9tnwzawxjp7z3mw43ccmv6ewh4rmy","neutron18xh5pl605r53lv2dca3v8p2z5w3jk628t00zx8","neutron18yz597w0pmvn6uh3x3jpmn584ujlg06j2t3p7y","neutron1vwysfe5hhh8xyawgdmx4m42f0q6u795yheq0fy","neutron13ues4s9k53a35qqu2k2hqk5fqjyzuqx7k0e6jj"],mockData:!1},Vc=new Na;let Ze=class{constructor(){ie(this,"neutron",Ze.chains[Te.Neutron])}static getByChain(e){return Ze.chains[e]}static getByContract(e){const t=Object.values(Ze.chains).find(n=>{var r;return e==null?void 0:e.startsWith(((r=n.config.network.bech32Config)==null?void 0:r.bech32PrefixAccAddr)??"wrong")});if(!t)throw new Error(`Chain not found for contract ${e}`);return t}static getConfigByContract(e){const t=Object.values(Ze.configs).find(n=>{var r;return e==null?void 0:e.startsWith(((r=n.network.bech32Config)==null?void 0:r.bech32PrefixAccAddr)??"wrong")});if(!t)throw new Error(`Chain not found for contract ${e}`);return t}static getConfigByContractOptional(e){return Object.values(Ze.configs).find(n=>{var r;return e==null?void 0:e.startsWith(((r=n.network.bech32Config)==null?void 0:r.bech32PrefixAccAddr)??"wrong")})}static prefix(e){var t;return((t=this.configs[e].network.bech32Config)==null?void 0:t.bech32PrefixAccAddr)??"unknown"}static prepare(e){var l;const t=Ze.configs[e],n=new ux.HttpBatchClient(t.network.rpc,{batchSizeLimit:10}),r=jh.Tendermint34Client.create(n),o=r.then(d=>new Ln.CosmWasmClient(d)),a=r.then(d=>At.QueryClient.withExtensions(d,At.setupStakingExtension,At.setupBankExtension,At.setupTxExtension,At.setupAuthExtension,At.setupAuthzExtension)),i={chainId:e,config:t,wasmClient:o,queryClient:a,global:ys,linkToken:d=>ua(t.links.token,{token:d,chain:e}),linkContract:d=>ua(t.links.contract,{contract:d,chain:e}),linkTx:d=>ua(t.links.tx,{tx:d,chain:e}),linkAddress:d=>ua(t.links.address,{address:d,chain:e}),linkAstroport:{}},c=new j5(Vc,i);return{...i,read:c,write:new T5(e,c),prefix:((l=t.network.bech32Config)==null?void 0:l.bech32PrefixAccAddr)??"unknown"}}};Ng(Ze,"configs",{[Te.Neutron]:{chain:Te.Neutron,icon:"https://raw.githubusercontent.com/cosmos/chain-registry/master/neutron/images/neutron-raw.svg",network:_g,gasAdjustment:1.3,links:{tx:"https://www.mintscan.io/neutron/tx/{tx}",contract:"https://neutron.celat.one/neutron-1/contracts/{contract}",address:"https://www.mintscan.io/neutron/account/{address}",token:""},contracts:{astroport_vxastro:"neutron17tr94hgtjrd0ehexc7lau9e0vk9y5v6a4qs0q4lu6yy2zyshymtqtrfxt8",astroport_vote:"neutron1pcy54ah2hx3679wdpvcy8z2usqwaqeqxp37k7mvd4fvqahfcfsfszag2sn",by:"factory/neutron15f9tpw9rpxnxkklzezhr5v40kyayfzzzfm2awmss3vn7dxjhsxzs07nul6/astroport/share",astroport_factory:"neutron1hptk0k5kng7hjy35vmh009qd5m6l33609nypgf2yc6nqnewduqasxplt4e",treasury:"neutron1th9pqj2an2uyu80qwk0w9uvm0funyw679fj48u3vaqkv89vg3ttsn6eugz",dao:"neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43",daoStaking:"neutron19740eh6mqdmgudy0y9at3a3sr54juu0p4lurt7asd5yx74wslycqrsdpy2"},assets:bg.assets},[Te.Terra]:{chain:Te.Terra,icon
+
+=== TERMS ===
+t be fully prepared for the possibility of losing **all capital invested**.
+
+## Website Terms and Conditions
+
+\`\`\`subtitle
+Last Updated: 2024-12-17
+\`\`\`
+
+\`\`\`space
+
+\`\`\`
+
+**PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY BEFORE USING THE WEBSITES (AS DEFINED BELOW).** NOTHING HEREIN CONSTITUTES LEGAL, FINANCIAL, BUSINESS, OR TAX ADVICE. YOU SHOULD CONSULT YOUR OWN LEGAL, FINANCIAL, TAX, OR OTHER PROFESSIONAL ADVISORS BEFORE ENGAGING IN ANY ACTIVITY IN CONNECTION WITH BOOST DAO. THE SITE OPERATOR SHALL NOT BE LIABLE FOR ANY DIRECT OR INDIRECT DAMAGE OR LOSS ARISING FROM YOUR ACCESS TO ANY MATERIALS RELATING TO BOOST DAO, INCLUDING SOCIAL MEDIA CONTENT OR OTHER PUBLISHED DOCUMENTATION (COLLECTIVELY REFERRED TO AS "TOKEN DOCUMENTATION") AVAILABLE AT **<HTTPS://WWW.BOOSTDAO.IO>** (THE "WEBSITES," INCLUDING ALL SUB-DOMAINS).
+
+By accessing or using the Websites, you confirm that you accept these Terms and agree to comply with them. If you do not agree, you must refrain from using the Websites.
+
+### 1. About the Website
+
+The Websites are operated by the Site Operator ("we," "us," or "our"). The user of the Websites is referred to as "you" or "your."
+
+The Websites provide an interface to interact with the BOOST DAO Smart Contract (defined below) and aggregate publicly available third-party information about it. Users may initiate transactions (e.g., token swaps) through draft transaction messages generated by the Websites. These messages can be executed independently using third-party wallet applications or devices on Cosmos blockchains.
+
+**Key Points:**
+
+- All user interactions via the BOOST DAO Smart Contract are **peer-to-peer**.
+- The Site Operator is not a party to any user transactions, does not control funds, tokens, or private keys, and assumes no financial, contractual, or commercial risks.
+- You are solely responsible for verifying transaction accuracy before executing them.
+
+BOOST DAO Smart Contract means the source code at [https://github.com/BOOSTDAO](https://github.com/BOOSTDAO), a launchpad built on Neutron.
+
+### 2. Rights of the Site Operator and Related Risks
+
+#### 2.1 Changes to these Terms
+
+We may amend these Terms at any time. Please review them regularly to ensure you understand the latest version. We will not provide advance notice of changes.
+
+#### 2.2 Changes to the Websites and Token Documentation
+
+We may update or change the Websites and Token Documentation at our sole discretion without notice.
+
+#### 2.3 Suspension or Withdrawal of the Websites
+
+The Websites are provided free of charge and are maintained at our sole discretion. We may suspend, withdraw, or restrict access to the Websites without notice or liability.
+
+#### 2.4 No Advice or Inducement
+
+The content on the Websites and Token Documentation is for general information only and does not constitute legal, financial, tax, or investment advice. You should seek independent professional advice before taking action.
+
+#### 2.5 Disclaimer of Warranties
+
+The Websites and Token Documentation are provided **"as is"** without any representations, warranties, or guarantees regarding their accuracy, completeness, or timeliness.
+
+#### 2.6 No Promise of Fund Usage
+
+We make no assurances regarding the use of any revenue associated with the Websites or BOOST DAO platform.
+
+#### 2.7 No Partnership or Agency
+
+Nothing in these Terms shall create a partnership, joint venture, or agency relationship between you and us.
+
+#### 2.8 No Legal Contracts
+
+Tokens associated with BOOST DAO do not represent legally binding obligations, equity, shares, or securities.
+
+#### 2.9 No Regulatory Oversight
+
+Neither the Site Operator nor the Websites are registered, licensed, or supervised by any regulatory authority.
+
+#### 2.10 Restricted Jurisdictions
+
+The BOOST DAO Smart Contract is **not offered** to persons or entities in Restricted Territories (including the U.S., U.K., and others listed in Section 5.5). Access through VPNs or similar methods is prohibited.
+
+#### 2.11 Technological Risks
+
+Blockchain technologies are experimental and subject to hacking or other risks. You assume all risks associated with using the Websites, BOOST DAO, or blockchain technologies.
+
+### 3. Intellectual Property
+
+#### 3.1 Licence to Use the Websites
+
+Subject to your compliance with these Terms, you are granted a personal, revocable, non-exclusive, and non-transferable licence to access and use the Websites.
+
+#### 3.2 Code Licence
+
+The BOOST DAO Smart Contract source code is licensed under the terms specified at [https://github.com/BOOSTDAO](https://github.com/BOOSTDAO).
+
+### 4. Permitted and Prohibited Uses of the Websites
+
+#### 4.1 Permitted Use
+
+The Websites are intended for users with sufficient knowledge of cryptocurrency and blockchain technologies.
+
+#### 4.2 Prohibited Uses
+
+You agree not to:
+
+- Violate these Terms or applicable laws.
+- Use the Websites as financial, legal, or investment advice.
+- Engage in hacking, fraudulent activities, or attempts to mislead others.
+- Facilitate deceptive or manipulative trading activities.
+
+### 5. Representations and Warranties
+
+By using the Websites, you represent and warrant that:
+
+#### 5.1 Capacity and Authority
+
+- You are at least 18 years old (or meet legal age requirements in your jurisdiction).
+- If acting on behalf of a business, it is validly organized and authorized to use the Websites.
+
+#### 5.2 Requisite Knowledge
+
+You possess sufficient expertise in cryptocurrencies and blockchain technologies to assess risks.
+
+#### 5.3 Legal Compliance
+
+You comply with all applicable laws and sanctions.
+
+#### 5.4 Restricted Territories
+
+You are not accessing the Websites from a Restricted Territory.
+
+### 6. Limitation of Liability
+
+To the fullest extent permitted by law:
+
+- We are not liable for any indirect, consequential, or punitive damages arising from your use of the Websites.
+- All disclaimers extend to our affiliates, team members, directors, and agents.
+
+### 7. Privacy Policy
+
+We may collect and store personal information for legitimate business purposes. We reserve the right to disclose such information as required by law.
+
+### 8. Governing Law and Jurisdiction
+
+These Terms are governed by the laws of British Virgin Islands.
+
+**Dispute Resolution**: All disputes arising out of or in connection with these Terms shall be resolved through individual arbitration conducted in the United Kingdom under the jurisdiction of the appropriate UK court, in accordance with its applicable rules and procedures. The language of arbitration shall be English, and each party shall bear its own costs.
+
+We may seek injunctive relief in any court of competent jurisdiction.
+
+## Attribution
+
+### StreamSwap
+
+Certain components of the smart contracts incorporate code originally derived from StreamSwap. Modifications include transitioning from a timestamp-based system to a seconds-based system, restructuring the data storage for stream runtime information, and altering the process for launching a stream.
+
+[WEBSITE](https://app.streamswap.io/), [LICENSE](https://github.com/StreamSwapProtocol/streamswap-contracts/blob/5cd01ade8b707172d52a0591e5f930bc2794917b/LICENSE), [NOTICE](https://github.com/StreamSwapProtocol/streamswap-contracts/blob/5cd01ade8b707172d52a0591e5f930bc2794917b/NOTICE)
+`,LA=[{level:"1",content:"Legal Notices"},{level:"2",content:"Disclaimers and Disclosures"},{level:"3",content:"Platform Tokens"},{level:"3",content:"Information Purposes Only"},{level:"3",content:"No Warranties"},{level:"3",content:"No Liability"},{level:"3",content:"No Legal Obligations"},{level:"3",content:"No Ongoing Management"},{level:"3",content:"Use of Funds"},{level:"3",content:"No Partnership or Joint Venture"},{level:"3",content:"Technological Risks"},{level:"3",content:"Price Volatility and Investment Risk"},{level:"2",content:"Website Terms and Conditions"},{level:"3",content:"1. About the Website"},{level:"3",content:"2. Rights of the Site Operator and Related Risks"},{level:"4",content:"2.1 Changes to these Terms"},{level:"4",content:"2.2 Changes to the Websites and Token Documentation"},{level:"4",content:"2.3 Suspension or Withdrawal of the Websites"},{level:"4",content:"2.4 No Advice or Inducement"},{level:"4",content:"2.5 Disclaimer of Warranties"},{level:"4",content:"2.6 No Promise of Fund Usage"},{level:"4",content:"2.7 No Partnership or Agency"},{level:"4",content:"2.8 No Legal Contracts"},{level:"4",content:"2.9 No Regulatory Oversight"},{level:"4",content:"2.10 Restricted Jurisdictions"},{level:"4",content:"2.11 Technological Risks"},{level:"3",content:"3. Intellectual Property"},{level:"4",content:"3.1 Licence to Use the Websites"},{level:"4",content:"3.2 Code Licence"},{level:"3",content:"4. Permitted and Prohibited Uses of the Websites"},{level:"4",content:"4.1 Permitted Use"},{level:"4",content:"4.2 Prohibited Uses"},{level:"3",content:"5. Representations and Warranties"},{level:"4",content:"5.1 Capacity and Authority"},{level:"4",content:"5.2 Requisite Knowledge"},{level:"4",content:"5.3 Legal Compliance"},{level:"4",content:"5.4 Restricted Territories"},{level:"3",content:"6. Limitation of Liability"},{level:"3",content:"7. Privacy Policy"},{level:"3",content:"8. Governing Law and Jurisdiction"},{level:"2",content:"Attribution"},{level:"3",content:"StreamSwap"}],BA="_container_1r5rb_1",qA={container:BA},MA=({})=>s.jsxs(jt,{className:qA.container,pos:"relative",children:[s.jsx(P,{pos:"absolute",right:-250,w:250,children:s.jsx(P,{pos:"fixed",w:250,children:s.jsx(uy,{toc:LA})})}),s.jsx(el,{md:RA})]}),dh=({})=>{var S,j,A,v,C,E,F;Ne();const e=tn(),t=ms(e.chainId,"fuel"),[n]=hl(),r=n.get("amount")??"200",o=xs(e.chainId,t.denom),a=No(),i=$e(+r),c=ot(),l=Ys(e.chainId,()=>{if(!i.value)throw new Error("requires amount");const N=(i.value*t.factor).toFixed(0);return mt(e.config.contracts.treasury,{burn:{}},[{denom:t.denom,amount:N}])},[i.value]),u=(S=o.data.value)==null?void 0:S.amount,m=((j=o.data.value)==null?void 0:j.amount)!==0,h=(A=l.data.value)==null?void 0:A.reader.getByAction("wasm","treasury/burn"),p=(v=l.data.value)==null?void 0:v.reader.getByEvent("tf_burn"),g=(C=zt.readBalance((p==null?void 0:p.amount)??"")[0])==null?void 0:C.amount,x=g/t.factor,w=zt.readBalanceNew((h==null?void 0:h.assets)??"");let b;if(w.length){const N=w.map(q=>q.info.format(q.amount)+" "+q.info.displayNoDots).join(", ");b=s.jsx(s.Fragment,{children:N})}else b=s.jsx(s.Fragment,{children:"-"});const _={closed:!1},k=()=>{if(!_.closed)return _.closed=!0,a("..",{replace:!0})};return s.jsxs(Ce.Root,{opened:!0,onClose:k,size:"xl",centered:!0,children:[s.jsx(Ce.Overlay,{backgroundOpacity:.55,blur:2}),s.jsxs(Ce.Content,{children:[s.jsxs(Ce.Header,{children:[s.jsx(J,{gap:"xs",wrap:"nowrap",children:s.jsx(D,{fz:"h3",c:"dimmed",children:"Burn $FUEL"})}),s.jsx(Ce.CloseButton,{})]}),s.jsxs(Ce.Body,{mih:300,children:[s.jsx(_t,{signals:o}),o.loading.value&&s.jsx(ce,{h:270,children:s.jsx(dt,{size:"lg"})}),!!o.data.value&&!o.loading.value&&s.jsxs(me,{children:[s.jsx(D,{children:"Burn $FUEL to claim your share of the Boost DAO treasury and boost your contribution score for the current active AstroBoost Epoch."}),s.jsx(Se,{href:"https://app.astroport.fi/swap?to=factory/neutron1zl2htquajn50vxu5ltz0y5hf2qzvkgnjaaza2rssef268xplq6vsjuruxm/fuel",target:"_blank",size:"sm",children:"Buy FUEL on Astroport"}),!m&&s.jsx(qn,{variant:"light",color:"blue",title:`You dont have any ${t.displayNoDots} to burn.`,icon:s.jsx(Ps,{})}),((((E=o.data.value)==null?void 0:E.amount)??0)>0||o.loading.value)&&s.jsx(Vo,{loading:o.loading.value,signal:i,label:"Burn Amount",error:(F=l.error.value)==null?void 0:F.message,max:u,suffix:" "+t.displayNoDots,allowNegative:!1,thousandSeparator:",",decimalSeparator:"."}),m&&s.jsxs(s.Fragment,{children:[s.jsxs(J,{gap:"lg",children:[s.jsx(kr,{label:"burnt",text:t.formatu(g)+" "+t.displayNoDots}),s.jsx(kr,{label:"received",text:b})]}),s.jsx(Ut,{loading:l.loading.value,disabled:!g,asyncFunction:async()=>{if(x>5e3){const q=new Sg;console.log("opening modal"),Ur.openConfirmModal({title:"Please confirm your burn",children:s.jsxs(
