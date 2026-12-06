@@ -1,0 +1,100 @@
+{
+  "sha": "b2952cbdc6376f818042aa5daa8fd4df995a1e1d",
+  "node_id": "C_kwDONeVu49oAKGIyOTUyY2JkYzYzNzZmODE4MDQyYWE1ZGFhOGZkNGRmOTk1YTFlMWQ",
+  "commit": {
+    "author": {
+      "name": "Boost Dev",
+      "email": "boost.dao@gmail.com",
+      "date": "2024-12-16T13:44:46Z"
+    },
+    "committer": {
+      "name": "Boost Dev",
+      "email": "boost.dao@gmail.com",
+      "date": "2024-12-16T13:44:46Z"
+    },
+    "message": "Update fuel.png",
+    "tree": {
+      "sha": "1487a8dba37acba369385fa1c9aa1208bb2a0827",
+      "url": "https://api.github.com/repos/boostdao/astroport-token-lists/git/trees/1487a8dba37acba369385fa1c9aa1208bb2a0827"
+    },
+    "url": "https://api.github.com/repos/boostdao/astroport-token-lists/git/commits/b2952cbdc6376f818042aa5daa8fd4df995a1e1d",
+    "comment_count": 0,
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "url": "https://api.github.com/repos/boostdao/astroport-token-lists/commits/b2952cbdc6376f818042aa5daa8fd4df995a1e1d",
+  "html_url": "https://github.com/boostdao/astroport-token-lists/commit/b2952cbdc6376f818042aa5daa8fd4df995a1e1d",
+  "comments_url": "https://api.github.com/repos/boostdao/astroport-token-lists/commits/b2952cbdc6376f818042aa5daa8fd4df995a1e1d/comments",
+  "author": {
+    "login": "boostdao",
+    "id": 186801790,
+    "node_id": "U_kgDOCyJefg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/186801790?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/boostdao",
+    "html_url": "https://github.com/boostdao",
+    "followers_url": "https://api.github.com/users/boostdao/followers",
+    "following_url": "https://api.github.com/users/boostdao/following{/other_user}",
+    "gists_url": "https://api.github.com/users/boostdao/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/boostdao/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/boostdao/subscriptions",
+    "organizations_url": "https://api.github.com/users/boostdao/orgs",
+    "repos_url": "https://api.github.com/users/boostdao/repos",
+    "events_url": "https://api.github.com/users/boostdao/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/boostdao/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "boostdao",
+    "id": 186801790,
+    "node_id": "U_kgDOCyJefg",
+    "avatar_url": "https://avatars.githubusercontent.com/u/186801790?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/boostdao",
+    "html_url": "https://github.com/boostdao",
+    "followers_url": "https://api.github.com/users/boostdao/followers",
+    "following_url": "https://api.github.com/users/boostdao/following{/other_user}",
+    "gists_url": "https://api.github.com/users/boostdao/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/boostdao/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/boostdao/subscriptions",
+    "organizations_url": "https://api.github.com/users/boostdao/orgs",
+    "repos_url": "https://api.github.com/users/boostdao/repos",
+    "events_url": "https://api.github.com/users/boostdao/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/boostdao/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "cdc35d35eb7cf17e393327a997441e338fdff9c3",
+      "url": "https://api.github.com/repos/boostdao/astroport-token-lists/commits/cdc35d35eb7cf17e393327a997441e338fdff9c3",
+      "html_url": "https://github.com/boostdao/astroport-token-lists/commit/cdc35d35eb7cf17e393327a997441e338fdff9c3"
+    }
+  ],
+  "stats": {
+    "total": 0,
+    "additions": 0,
+    "deletions": 0
+  },
+  "files": [
+    {
+      "sha": "4857f2dcc18fd38cfed413843086e967af197b6b",
+      "filename": "img/fuel.png",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "blob_url": "https://github.com/boostdao/astroport-token-lists/blob/b2952cbdc6376f818042aa5daa8fd4df995a1e1d/img%2Ffuel.png",
+      "raw_url": "https://github.com/boostdao/astroport-token-lists/raw/b2952cbdc6376f818042aa5daa8fd4df995a1e1d/img%2Ffuel.png",
+      "contents_url": "https://api.github.com/repos/boostdao/astroport-token-lists/contents/img%2Ffuel.png?ref=b2952cbdc6376f818042aa5daa8fd4df995a1e1d"
+    }
+  ]
+}

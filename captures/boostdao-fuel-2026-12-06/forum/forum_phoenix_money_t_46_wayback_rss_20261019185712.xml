@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Add dedi̇cated lst category</title>
+    <link>https://forum.phoenix.money/t/add-dedi-cated-lst-category/46</link>
+    <description>**Title: Proposal: Addition of a Dedicated &quot;LST Section&quot; and Optimizing Stake Reward Allocation to 40%**
+Hello Phoenix Community,
+I would like to propose a structural update aimed at accelerating our platform&#39;s growth, significantly increasing Total Value Locked (TVL), and maximizing capital efficiency within the ecosystem.
+
+
+**Current Situation:**
+Currently, 28% of the staking rewards are allocated to TLA pools. While this supports existing liquidity, it leaves a significant amount of potential untapped.
+
+
+**My Proposal:**
+I propose increasing the staking reward allocation to **40%** and establishing a dedicated **&quot;LST (Liquid Staking Token) Section&quot;** on the platform. A substantial portion of these increased rewards should be directly routed to these new LST liquidity pools.
+
+
+**Benefits to the Platform:**
+1. **Massive TVL Growth:** Having a dedicated and well-incentivized section for LSTs will attract dormant liquidity across the ecosystem to Phoenix, driving a substantial increase in the platform&#39;s Total Value Locked (TVL).
+
+
+2. **Diversification of LST Utility:** Instead of simply holding LSTs (like ampLUNA), users will have lucrative opportunities to deploy them across various trading pairs. This will boost trading volume and variety on the platform.
+
+
+3. **Ecosystem Synergy:** Expanding the utility of LSTs will enhance the platform&#39;s long-term sustainability and strengthen integration with other protocols.
+**Suggested Pool Pairs for the LST Section:**
+To deepen LST liquidity, I recommend supporting and incentivizing the following liquidity pools within this new section:
+
+
+ ampLUNA - arbLUNA
+ ampLUNA - LUNA
+ ampLUNA - SOLID
+ ampLUNA - USDC
+ ampLUNA - USDT
+
+
+I firmly believe this update will bring immense dynamism to the TERRA ecosystem. I look forward to your thoughts, feedback, and support on this proposal.</description>
+    
+    <lastBuildDate>Mon, 19 Oct 2026 13:53:09 +0000</lastBuildDate>
+    <category>Proposals</category>
+    <atom:link href="https://forum.phoenix.money/t/add-dedi-cated-lst-category/46.rss" rel="self" type="application/rss+xml" />
+    <atom:link href="https://forum.phoenix.money/t/add-dedi-cated-lst-category/46.md" rel="alternate" type="text/markdown" />
+      <item>
+        <title>Add dedi̇cated lst category</title>
+        <dc:creator><![CDATA[cryptobull]]></dc:creator>
+        <description><![CDATA[
+            <p>The proposal to create a dedicated LST section makes sense. <a class="mention" href="https://forum.phoenix.money/u/rebel_defi">@Rebel_Defi</a>  raised fair points about the 17.9% actual allocation and the risk of recycled liquidity. Those concerns matter. We need to address them directly.</p>
+<p>LSTs are not passive assets. They are productive collateral. A dedicated LST section is about creating deep liquidity for assets users leverage.</p>
+<p>When someone deposits an ampLUNA-USDC LP into a lending protocol, borrows stablecoins, and redeposits into TLA, you get a loop. This loop drives real demand. Passive liquidity sitting in a pool does little. Collateral powering leverage changes the game.</p>
+<p>The current ve(3,3) gauge system works for directing emissions. But this fragments liquidity. We need concentrated depth in LST pairs to make them usable as collateral across the ecosystem.</p>
+<p>Rebel_Defi asks where the liquidity comes from. The answer is leverage. Yield farmers from other Cosmos chains look at net yields. If we push Amplified APY to 45% and route more rewards to LST pairs, the net yield on a leveraged loop hits 70% to 80%. This attracts external capital. Not recycled TVL.</p>
+<p><strong>Amendments I suggest for this proposal:</strong></p>
+<ul>
+<li>
+<p>First, do not raise allocation to 40% without conditions. Use a growth-conditioned model. The additional 12% goes only to LST pools if TVL in those pools hits a specific target within 30 days.</p>
+</li>
+<li>
+<p>Second, prioritize the pairs with actual leverage utility. ampLUNA-LUNA and ampLUNA-USDC <strong>ampLUNA-WBTC</strong> are top priority. These feed into lending protocols and stablecoin loops.</p>
+</li>
+<li>
+<p>Third, integrate the LST section with the existing gauge system. Let voters direct emissions within the category. This keeps the ve(3,3) model intact while giving LSTs a dedicated runway.</p>
+</li>
+<li>
+<p>Fourth, monitor net yield, not raw TVL. Raw TVL gets inflated by emissions. Net yield after borrowing costs is the true signal. If net yield stays below 30%, the loop stalls.</p>
+</li>
+</ul>
+<p>Rebel_Defi mentioned trading volume. Deep LST liquidity reduces slippage. Lower slippage makes LSTs more attractive for large trades and liquidations. This supports volume over time.</p>
+<p>Start with a smaller increase. Measure the net yield impact. Scale up if the loop proves self-sustaining. Here is the structural argument for LSTs. When you deposit an LST-LP token as collateral, you are not locking capital in a dead pool. You are creating a productive asset. This asset generates yield from swap fees and emissions. This also serves as collateral for stablecoin loans.</p>
+<p>A loop starts when a user deposits ampLUNA-LUNA, borrows SOLID at a low rate, and swaps back into ampLUNA. Each cycle increases the user’s exposure to the underlying yield. This cycle drives buy pressure for LUNA and ampLUNA.</p>
+<p>Right now, amplified APY sits at 39.19%. TLA yearly rewards are around $785,970. If we push amplified APY to 45%, TLA rewards jump to roughly $902,300. This is a 14.8% increase in USD-denominated incentives.</p>
+<p>At a 45% amplified APY, the net yield on a leveraged loop reaches 70% to 80%. This is the tipping point. Once net yields cross 65%, external capital starts flowing in. This is when TVL grows organically.</p>
+<p>Rebel_Defi wants evidence of new capital. The evidence is the net yield spread. If the spread is wide enough, capital flows from other chains. This is how every ve(3,3) ecosystem bootstraps.</p>
+<p>Now, about the 40% allocation. I agree with Rebel_Defi. A blind jump to 40% risks diluting standard stakers without guaranteed returns. Here is the fix. Tie the additional 12% to specific LST pool growth.</p>
+<p>Define a TVL threshold for the LST section. For example, $2 million in combined LST pool TVL. Route the extra rewards only after the section hits this target. This makes the proposal self-funding.</p>
+<p>Also, focus the LST section on pairs with real leverage demand. ampLUNA-LUNA and ampLUNA-USDC <strong>ampLUNA-WBTC</strong> are top priority. These pairs feed directly into lending protocols like SolidCapa and Creda. This integration turns passive LSTs into active collateral.</p>
+<p>Integration with the gauge system is key. The ve(3,3) model lets voters direct emissions. A dedicated LST category gives voters a concentrated space to signal demand. This is more efficient than spreading emissions across random pools.</p>
+<p>The final piece is monitoring. Do not measure success by raw TVL. Emissions inflate TVL. Measure net yield after borrowing costs. If net yield stays above 60% for two consecutive epochs, the loop is working. If net yield falls below 50%, adjust the allocation.</p>
+<p>I support the LST section with these conditions. Build depth in the right pairs. Enable the leverage loop. Let the yield do the rest.</p>
+<p>Supporting these pairs:<br>
+ampLUNA-USDC</p>
+<p>ampLUNA-LUNA</p>
+<p>ampLUNA-WBTC</p>
+<p>ampLUNA - arbLUNA</p>
+<p>ampLUNA - SOLID</p>
+          <p><a href="https://forum.phoenix.money/t/add-dedi-cated-lst-category/46/3">Read full topic</a></p>
+        ]]></description>
+        <link>https://forum.phoenix.money/t/add-dedi-cated-lst-category/46/3</link>
+        <pubDate>Mon, 19 Oct 2026 13:53:09 +0000</pubDate>
+        <guid isPermaLink="false">forum.phoenix.money-post-46-3</guid>
+        <source url="https://forum.phoenix.money/t/add-dedi-cated-lst-category/46.rss">Add dedi̇cated lst category</source>
+      </item>
+      <item>
+        <title>Add dedi̇cated lst category</title>
+        <dc:creator><![CDATA[Rebel_Defi]]></dc:creator>
+        <description><![CDATA[
+            <p>I support improving LST liquidity and expanding its utility within Terra. However, I have several concerns about the assumptions and proposed reward allocation.</p>
+<p><strong>1. Current staking reward allocation</strong></p>
+<p>The proposal states that TLA currently receives 28% of LUNA staking rewards. This is incorrect.</p>
+<p>Based on current on-chain Alliance reward weights, TLA receives approximately <strong>17.9%</strong>, distributed across four buckets: Stable, Project, Bluechip and Single.</p>
+<p>The 28% figure appears to represent allocations to <em>all</em> Alliances, including the Phoenix Foundation (10%).</p>
+<p>Before proposing an increase to 40%, we need clarity on the actual allocation being requested.</p>
+<p><strong>2. Claims of massive TVL growth</strong></p>
+<p>The proposal assumes additional incentives will attract substantial liquidity, but provides no evidence supporting this.</p>
+<p>Where would this liquidity come from? Would it represent new capital entering Terra, or existing liquidity simply moving between pools?</p>
+<p>With LUNA’s declining price, increasing incentives does not necessarily translate into sustainable USD-denominated TVL growth.</p>
+<p><strong>3. More liquidity doesn’t necessarily mean more trading volume</strong></p>
+<p>Additional LST pools may be useful, particularly where existing liquidity is insufficient. However, creating more trading pairs doesn’t automatically generate trading demand.</p>
+<p>We should first examine existing trading volumes, liquidity depth and slippage to establish whether these additional pools are needed.</p>
+<p><strong>4. TLA already has a mechanism for directing incentives</strong></p>
+<p>TLA operates through a ve(3,3)-style gauge voting system, allowing participants to direct rewards towards pools they consider valuable.</p>
+<p>Protocols can also offer voting incentives to attract additional emissions.</p>
+<p>If deeper LST liquidity is valuable, the existing system already provides a mechanism for incentivising it. We should establish why that mechanism is insufficient before proposing additional allocations.</p>
+<p><strong>Conclusion</strong></p>
+<p>I support improving LST accessibility and considering additional pools where there is genuine demand.</p>
+<p>However, increasing the proportion of staking rewards directed towards liquidity incentives comes at the expense of conventional LUNA stakers.</p>
+<p>I would like to see evidence that existing LST liquidity is insufficient, alongside a clear economic justification for increasing emissions.</p>
+<p><strong>The objective should be productive, sustainable liquidity—not simply increasing TVL through higher incentives.</strong></p>
+          <p><a href="https://forum.phoenix.money/t/add-dedi-cated-lst-category/46/2">Read full topic</a></p>
+        ]]></description>
+        <link>https://forum.phoenix.money/t/add-dedi-cated-lst-category/46/2</link>
+        <pubDate>Sun, 18 Oct 2026 00:27:20 +0000</pubDate>
+        <guid isPermaLink="false">forum.phoenix.money-post-46-2</guid>
+        <source url="https://forum.phoenix.money/t/add-dedi-cated-lst-category/46.rss">Add dedi̇cated lst category</source>
+      </item>
+      <item>
+        <title>Add dedi̇cated lst category</title>
+        <dc:creator><![CDATA[terra1529udnr992z5qc856t5ng0hx6ay4jxjry47mxx]]></dc:creator>
+        <description><![CDATA[
+            <p><strong>Title: Proposal: Addition of a Dedicated “LST Section” and Optimizing Stake Reward Allocation to 40%</strong><br>
+Hello Phoenix Community,<br>
+I would like to propose a structural update aimed at accelerating our platform’s growth, significantly increasing Total Value Locked (TVL), and maximizing capital efficiency within the ecosystem.</p>
+<p><strong>Current Situation:</strong><br>
+Currently, 28% of the staking rewards are allocated to TLA pools. While this supports existing liquidity, it leaves a significant amount of potential untapped.</p>
+<p><strong>My Proposal:</strong><br>
+I propose increasing the staking reward allocation to <strong>40%</strong> and establishing a dedicated <strong>“LST (Liquid Staking Token) Section”</strong> on the platform. A substantial portion of these increased rewards should be directly routed to these new LST liquidity pools.</p>
+<p><strong>Benefits to the Platform:</strong></p>
+<ol>
+<li>
+<p><strong>Massive TVL Growth:</strong> Having a dedicated and well-incentivized section for LSTs will attract dormant liquidity across the ecosystem to Phoenix, driving a substantial increase in the platform’s Total Value Locked (TVL).</p>
+</li>
+<li>
+<p><strong>Diversification of LST Utility:</strong> Instead of simply holding LSTs (like ampLUNA), users will have lucrative opportunities to deploy them across various trading pairs. This will boost trading volume and variety on the platform.</p>
+</li>
+<li>
+<p><strong>Ecosystem Synergy:</strong> Expanding the utility of LSTs will enhance the platform’s long-term sustainability and strengthen integration with other protocols.<br>
+<strong>Suggested Pool Pairs for the LST Section:</strong><br>
+To deepen LST liquidity, I recommend supporting and incentivizing the following liquidity pools within this new section:</p>
+</li>
+</ol>
+<p>ampLUNA - arbLUNA<br>
+ampLUNA - LUNA<br>
+ampLUNA - SOLID<br>
+ampLUNA - USDC<br>
+ampLUNA - USDT</p>
+<p>I firmly believe this update will bring immense dynamism to the TERRA ecosystem. I look forward to your thoughts, feedback, and support on this proposal.</p>
+          <p><a href="https://forum.phoenix.money/t/add-dedi-cated-lst-category/46/1">Read full topic</a></p>
+        ]]></description>
+        <link>https://forum.phoenix.money/t/add-dedi-cated-lst-category/46/1</link>
+        <pubDate>Mon, 12 Oct 2026 06:07:03 +0000</pubDate>
+        <guid isPermaLink="false">forum.phoenix.money-post-46-1</guid>
+        <source url="https://forum.phoenix.money/t/add-dedi-cated-lst-category/46.rss">Add dedi̇cated lst category</source>
+      </item>
+  </channel>
+</rss>

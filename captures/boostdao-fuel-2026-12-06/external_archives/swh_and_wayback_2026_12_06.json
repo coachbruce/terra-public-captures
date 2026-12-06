@@ -1,0 +1,147 @@
+{
+  "captured_utc": "2026-12-06",
+  "software_heritage": {
+    "https://github.com/boostdao/astroport-token-lists": {
+      "status": 200,
+      "response": {
+        "id": 2732823,
+        "origin_url": "https://github.com/boostdao/astroport-token-lists",
+        "visit_type": "git",
+        "save_request_date": "2026-12-06",
+        "save_request_status": "accepted",
+        "save_task_status": "pending",
+        "visit_status": null,
+        "visit_date": null,
+        "loading_task_id": 422785852,
+        "note": "",
+        "from_webhook": false,
+        "webhook_origin": "",
+        "snapshot_swhid": null,
+        "next_run": "2026-12-06T11:53:27.141564Z",
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2732823/"
+      }
+    },
+    "https://github.com/boostdao/chain-registry": {
+      "status": 200,
+      "response": {
+        "id": 2732825,
+        "origin_url": "https://github.com/boostdao/chain-registry",
+        "visit_type": "git",
+        "save_request_date": "2026-12-06",
+        "save_request_status": "accepted",
+        "save_task_status": "pending",
+        "visit_status": null,
+        "visit_date": null,
+        "loading_task_id": 422785854,
+        "note": "",
+        "from_webhook": false,
+        "webhook_origin": "",
+        "snapshot_swhid": null,
+        "next_run": "2026-12-06T11:53:29.890942Z",
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2732825/"
+      }
+    },
+    "https://github.com/astroport-fi/astroport-token-lists": {
+      "status": 200,
+      "response": {
+        "id": 2732826,
+        "origin_url": "https://github.com/astroport-fi/astroport-token-lists",
+        "visit_type": "git",
+        "save_request_date": "2026-12-06",
+        "save_request_status": "accepted",
+        "save_task_status": "pending",
+        "visit_status": null,
+        "visit_date": null,
+        "loading_task_id": 422785855,
+        "note": "",
+        "from_webhook": false,
+        "webhook_origin": "",
+        "snapshot_swhid": null,
+        "next_run": "2026-12-06T11:53:32.529282Z",
+        "request_url": "https://archive.softwareheritage.org/api/1/origin/save/2732826/"
+      }
+    }
+  },
+  "wayback": {
+    "https://github.com/astroport-fi/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9": {
+      "save_http": 200,
+      "archived_url": "https://web.archive.org/web/20261206115343/https://github.com/astroport-fi/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9"
+    },
+    "https://github.com/astroport-fi/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9.patch": {
+      "save_http": 200,
+      "archived_url": "https://web.archive.org/web/20261206115408/https://github.com/astroport-fi/astroport-token-lists/commit/a923d66a3060e1913762a06a568b92e2b95716a9.patch"
+    },
+    "https://github.com/astroport-fi/astroport-token-lists/pull/570": {
+      "save_http": 200,
+      "archived_url": ""
+    },
+    "https://github.com/astroport-fi/astroport-token-lists/pull/509": {
+      "save_http": 200,
+      "archived_url": "https://web.archive.org/web/20261206115512/https://github.com/astroport-fi/astroport-token-lists/pull/509"
+    },
+    "https://github.com/astroport-fi/astroport-token-lists/pull/530": {
+      "save_http": 0,
+      "archived_url": ""
+    },
+    "https://github.com/cosmos/chain-registry/pull/5711": {
+      "save_http": 200,
+      "archived_url": "https://web.archive.org/web/20261206115635/https://github.com/cosmos/chain-registry/pull/5711"
+    },
+    "https://github.com/boostdao": {
+      "save_http": 0,
+      "archived_url": ""
+    },
+    "https://github.com/boostdao/astroport-token-lists": {
+      "save_http": 200,
+      "archived_url": "https://web.archive.org/web/20261206115754/https://github.com/boostdao/astroport-token-lists"
+    },
+    "https://github.com/boostdao/astroport-token-lists/commit/b2952cbdc6376f818042aa5daa8fd4df995a1e1d.patch": {
+      "save_http": 0,
+      "archived_url": "https://web.archive.org/web/20261206115821/https://github.com/boostdao/astroport-token-lists/commit/b2952cbdc6376f818042aa5daa8fd4df995a1e1d.patch"
+    },
+    "https://github.com/boostdao/chain-registry": {
+      "save_http": 200,
+      "archived_url": "https://web.archive.org/web/20261206115925/https://github.com/boostdao/chain-registry"
+    },
+    "https://www.boostdao.io/ignite/permissionless-terra": {
+      "save_http": 0,
+      "archived_url": "https://web.archive.org/web/20261206115958/https://www.boostdao.io/ignite/permissionless-terra"
+    },
+    "https://www.boostdao.io/dao": {
+      "save_http": 0,
+      "archived_url": ""
+    },
+    "https://www.boostdao.io/legal": {
+      "save_http": 200,
+      "archived_url": "https://web.archive.org/web/20261206120155/https://www.boostdao.io/legal"
+    },
+    "https://t.me/s/boost_dao": {
+      "save_http": 200,
+      "archived_url": "https://web.archive.org/web/20261206120222/https://t.me/s/boost_dao"
+    },
+    "https://t.me/boost_dao": {
+      "save_http": 0,
+      "archived_url": "https://web.archive.org/web/20261206120314/https://t.me/boost_dao"
+    },
+    "https://t.me/boost_intern": {
+      "save_http": 0,
+      "archived_url": "https://web.archive.org/web/20261206120423/https://t.me/boost_intern"
+    },
+    "https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58": {
+      "save_http": 429,
+      "archived_url": "https://web.archive.org/web/20261202220812/https://forum.phoenix.money/t/phoenix-foundation-permissioned-cosmwasm-uploads-on-terra/58"
+    },
+    "https://forum.phoenix.money/t/58.json": {
+      "save_http": 429,
+      "archived_url": ""
+    },
+    "https://medium.com/@boost.dao": {
+      "save_http": 200,
+      "archived_url": ""
+    },
+    "https://daodao.zone/dao/neutron1ej43fvrmw40dg6xj40mmh822a8xz98rt5ad2p9tj2tgtgxw0zalsvvzm43": {
+      "save_http": 200,
+      "archived_url": ""
+    }
+  }
+}

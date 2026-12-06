@@ -1,0 +1,38 @@
+{
+  "boostdao.io": {
+    "A": "188.114.97.3\n188.114.96.3",
+    "CNAME": "",
+    "NS": "kai.ns.cloudflare.com.\ngwen.ns.cloudflare.com.",
+    "TXT": "\"ca228440-757f-4528-9aba-dfeebbdb2863=9764f960890b2fb9907b8b0f14341ee115398267de8d08c6c6d3c16457ad0ff3\""
+  },
+  "www.boostdao.io": {
+    "A": "188.114.96.3\n188.114.97.3",
+    "CNAME": "",
+    "NS": "",
+    "TXT": ""
+  },
+  "api.boostdao.io": {
+    "A": "188.114.97.3\n188.114.96.3",
+    "CNAME": "",
+    "NS": "",
+    "TXT": ""
+  },
+  "nft.boostdao.io": {
+    "A": "188.114.97.3\n188.114.96.3",
+    "CNAME": "",
+    "NS": "",
+    "TXT": ""
+  },
+  "phoenix-lcd.boostdao.io": {
+    "A": "188.114.97.3\n188.114.96.3",
+    "CNAME": "",
+    "NS": "",
+    "TXT": ""
+  },
+  "phoenix-rpc.boostdao.io": {
+    "A": "188.114.96.3\n188.114.97.3",
+    "CNAME": "",
+    "NS": "",
+    "TXT": ""
+  }
+}

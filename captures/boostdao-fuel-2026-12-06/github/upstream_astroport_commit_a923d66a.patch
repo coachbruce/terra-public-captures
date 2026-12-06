@@ -1,0 +1,30 @@
+From a923d66a3060e1913762a06a568b92e2b95716a9 Mon Sep 17 00:00:00 2001
+From: Philipp <boost.dao@gmail.com>
+Date: Sat, 27 Sep 2025 11:09:19 +0200
+Subject: [PATCH] add fuel on Terra
+
+---
+ tokenLists/terra2.json | 11 ++++++++++-
+ 1 file changed, 10 insertions(+), 1 deletion(-)
+
+diff --git a/tokenLists/terra2.json b/tokenLists/terra2.json
+index 936e1f5..5f24feb 100644
+--- a/tokenLists/terra2.json
++++ b/tokenLists/terra2.json
+@@ -917,5 +917,14 @@
+     "coingeckoId": "wbnb",
+     "originDenom": "wbnb-wei",
+     "originChainId": "axelar-dojo-1"
++  },
++  {
++    "protocol": "Boost DAO",
++    "symbol": "FUEL",
++    "token": "ibc/4B44179AC2F0BEE50C16A673B3B886398988692885B2848A1C8AEF27148B3961",
++    "icon": "https://raw.githubusercontent.com/astroport-fi/astroport-token-lists/main/img/fuel.png",
++    "decimals": 6,
++    "originDenom": "factory/neutron1zl2htquajn50vxu5ltz0y5hf2qzvkgnjaaza2rssef268xplq6vsjuruxm/fuel",
++    "originChainId": "neutron-1"
+   }
+-]
++]
+\ No newline at end of file
